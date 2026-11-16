@@ -498,5 +498,19 @@
         "url": "/trends/view-article.html?article=ai-bubble-stock-scare-explained"
       }
     ]
+  },
+  {
+    "date": "2026-11-16",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "New AI Fake Stores node added to the What Else Matters branch."
+      },
+      {
+        "area": "Trends",
+        "text": "New article: When You Ask ChatGPT Where to Buy Something, It Might Send You to a Fake Store.",
+        "url": "/trends/view-article.html?article=chatgpt-shopping-fake-stores"
+      }
+    ]
   }
 ]

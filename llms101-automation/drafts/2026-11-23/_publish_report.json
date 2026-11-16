@@ -1,0 +1,69 @@
+{
+  "week": "2026-11-23",
+  "generatedAt": "2026-11-16T00:50:57.959Z",
+  "dryRun": false,
+  "plannedBy": "auto",
+  "planRationale": "A fresh, independently-reported study (Nov 12-14, 2026) shows the single most common way non-technical people touch AI — asking a chatbot where to buy something — can quietly steer them to fake or counterfeit stores, landing right as Black Friday shopping peaks. It's directly actionable for our audience and fills a real gap: the site covers agents with payment access, but not the everyday risk of trusting plain product recommendations. The verify-the-link advice stays useful well beyond a month, keeping it evergreen.",
+  "items": [
+    {
+      "filename": "ai-shopping-fake-stores.json",
+      "contentType": "node",
+      "targetPath": "content/nodes/ai-shopping-fake-stores.json",
+      "note": null,
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Source labeled 'BBB Investigation: How AI Helps Scammers Fool Online Shoppers (2026)' linked to https://www.bbb.org/",
+            "issue": "The URL is just the BBB homepage, not a specific page for the cited investigation, so it does not directly substantiate the label. Also, the investigation described ('How AI is helping scammers fool online shoppers with fake stores') is primarily a Scripps News / John Matarese piece that draws on BBB Scam Tracker data, rather than a standalone BBB investigation. Consider linking the specific BBB Scam Tracker source (e.g., the 2024 BBB Scam Tracker Risk Report, which reports 30.3% of reports were online purchase scams and 87.5% of those victims lost money) or the actual Scripps News article, and relabeling accordingly. The underlying statistics ('nearly a third' of reports, 'almost 9 in 10' victims losing money) are accurate."
+          },
+          {
+            "severity": "note",
+            "claim": "Only about half of consumers feel confident they could spot an AI-generated shopping scam.",
+            "issue": "This matches a 2025 RBC poll (50% confident they could spot an AI-generated shopping scam), so 'about half' is defensible. However, other recent surveys report notably lower figures (Barclays/Opinium 34%, Checkr 37% for AI-driven scams generally). The claim is not wrong, but it rests on a single survey; consider attributing the figure to its source for clarity since estimates vary by study."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": {
+        "branch": "themes",
+        "before": "3/3",
+        "after": "3/3/1"
+      },
+      "liveUrl": "https://llms101.com/"
+    },
+    {
+      "filename": "chatgpt-shopping-fake-stores.json",
+      "contentType": "trends-article",
+      "targetPath": "content/articles/chatgpt-shopping-fake-stores.json",
+      "note": "Upload this single file to content/articles/. The existing indexing.yml workflow rebuilds articles_index.json automatically, and the article becomes visible on /trends within a minute or two.",
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Only 34 per cent are confident they could spot an AI-generated scam when shopping online ... only around a third (36%) said they would check whether a website is genuine before committing to a purchase.",
+            "issue": "Both Barclays figures are individually accurate per the Nov 2026 Barclays/Opinium research (34% confident they could spot an AI-generated scam, down from 36% in 2025; 36% say they take steps to check a site is genuine). However, the two '36%' and '34%' figures are easy to conflate, since 36% is also the prior-year confidence number. The article's usage is defensible and correctly attributed, but the proximity of two different '~a third' stats invites reader confusion. Worth a copy-edit for clarity, not a factual error."
+          },
+          {
+            "severity": "note",
+            "claim": "In November 2026, The Verge reported on research from Podqi ... conducted in partnership with AI search analytics company Gauge.",
+            "issue": "Accurate. The Verge reported the Podqi/Gauge study on November 12, 2026; fieldwork ran in two waves in September 2026. Chronology, partnership, and attribution all check out. No correction needed."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": null,
+      "liveUrl": "https://llms101.com/trends/view-article.html?article=chatgpt-shopping-fake-stores"
+    }
+  ]
+}
