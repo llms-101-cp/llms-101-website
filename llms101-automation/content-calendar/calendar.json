@@ -312,6 +312,21 @@
       "_planned_by": "auto",
       "rationale": "The AI 'bubble' jumped from Wall Street jargon to kitchen-table conversation this week — a University of Michigan survey found the phrase reaching average households right as a ~$2.3 trillion tech selloff hit on Nov 5. Non-technical readers are anxious about retirement savings, jobs, and whether their favorite AI tools will survive, but the existing map covers only energy bills and banking, not the economics of the AI boom itself. The underlying 'is this a bubble?' question is structural and will still be debated a month from now, making the explainer durable rather than disposable news.",
       "_completed_at": "2026-11-09T00:37:28.594Z"
+    },
+    {
+      "week_of": "2026-11-23",
+      "node": {
+        "id": "ai-shopping-fake-stores",
+        "parentContext": "Consumer-facing AI risks and everyday use — joins the themes branch alongside safety, scams, and AI in daily life",
+        "theme": "theme"
+      },
+      "trendsArticle": {
+        "topic": "When You Ask ChatGPT Where to Buy Something, It Might Send You to a Fake Store",
+        "notes": "Angle: a plain-language holiday-season warning that regular chatbot shopping advice (not autonomous payment agents) can point you to counterfeit, impersonator, or dead retail sites — then give 4-5 simple verify-before-you-buy habits. Ground via live search: the November 2026 Podqi study reported by The Verge (9% of ~6,795 shopping answers surfaced a risky site; Perplexity 15%, ChatGPT 8%, Gemini 4%; 151 brands tested; ChatGPT warned in only ~24% of risky cases; smaller brands and regional 'where to buy internationally' queries were riskiest), plus the parallel Barclays/Veriff holiday-scam findings on how few shoppers verify sites. Avoid: overlap with the site's existing agent-in-your-bank-account / ChatGPT Wallet pieces — this is about ordinary recommendations, so explicitly distinguish it. Note the study is from a brand-protection vendor and is a one-month snapshot, so frame percentages as a snapshot, not a fixed rate. Keep it non-technical; do not reproduce any source text verbatim."
+      },
+      "_planned_by": "auto",
+      "rationale": "A fresh, independently-reported study (Nov 12-14, 2026) shows the single most common way non-technical people touch AI — asking a chatbot where to buy something — can quietly steer them to fake or counterfeit stores, landing right as Black Friday shopping peaks. It's directly actionable for our audience and fills a real gap: the site covers agents with payment access, but not the everyday risk of trusting plain product recommendations. The verify-the-link advice stays useful well beyond a month, keeping it evergreen.",
+      "_completed_at": "2026-11-16T00:50:03.451Z"
     }
   ]
 }
