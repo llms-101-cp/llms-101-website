@@ -1,5 +1,19 @@
 [
   {
+    "title": "When You Ask ChatGPT Where to Buy Something, It Might Send You to a Fake Store",
+    "slug": "chatgpt-shopping-fake-stores",
+    "date": "2026-11-16",
+    "category": "Trend Spotlight",
+    "read_time": "5 min read",
+    "summary": "A new study found risky retail sites in roughly 9% of AI shopping answers. Here is what the research shows and how to protect yourself this holiday season.",
+    "before_label": "What many shoppers assume",
+    "before": "If ChatGPT or another chatbot recommends a store, it is probably safe to buy there.",
+    "after_label": "What a recent study found",
+    "after": "About 9% of shopping answers pointed to risky sites, and the chatbot only warned users a fraction of the time.",
+    "file": "content/articles/chatgpt-shopping-fake-stores.json",
+    "url": "/trends/view-article.html?article=chatgpt-shopping-fake-stores"
+  },
+  {
     "title": "Is the 'AI Bubble' About to Pop? What It Means for You",
     "slug": "ai-bubble-stock-scare-explained",
     "date": "2026-11-09",
