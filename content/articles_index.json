@@ -1,5 +1,19 @@
 [
   {
+    "title": "Can AI Do Your Black Friday Shopping? A Reality Check",
+    "slug": "ai-black-friday-shopping-reality-check",
+    "date": "2026-11-23",
+    "category": "Trend Spotlight",
+    "read_time": "6 min read",
+    "summary": "AI assistants are great at finding deals, but very few people let them click 'buy.' Here is what actually works this Black Friday and who is on the hook when it goes wrong.",
+    "before_label": "What people assume",
+    "before": "AI can browse, compare, and buy gifts for you while you do something else.",
+    "after_label": "What actually happens",
+    "after": "AI handles research well, but roughly 90% of shoppers still want to approve the final purchase themselves.",
+    "file": "content/articles/ai-black-friday-shopping-reality-check.json",
+    "url": "/trends/view-article.html?article=ai-black-friday-shopping-reality-check"
+  },
+  {
     "title": "When You Ask ChatGPT Where to Buy Something, It Might Send You to a Fake Store",
     "slug": "chatgpt-shopping-fake-stores",
     "date": "2026-11-16",
