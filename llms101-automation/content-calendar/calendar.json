@@ -327,6 +327,21 @@
       "_planned_by": "auto",
       "rationale": "A fresh, independently-reported study (Nov 12-14, 2026) shows the single most common way non-technical people touch AI — asking a chatbot where to buy something — can quietly steer them to fake or counterfeit stores, landing right as Black Friday shopping peaks. It's directly actionable for our audience and fills a real gap: the site covers agents with payment access, but not the everyday risk of trusting plain product recommendations. The verify-the-link advice stays useful well beyond a month, keeping it evergreen.",
       "_completed_at": "2026-11-16T00:50:03.451Z"
+    },
+    {
+      "week_of": "2026-11-30",
+      "node": {
+        "id": "ai-shopping-agents",
+        "parentContext": "Everyday consumer impact of AI (themes branch), alongside ai-shopping-fake-stores and ai-banking-money — about AI that acts on your behalf when you shop",
+        "theme": "theme"
+      },
+      "trendsArticle": {
+        "topic": "Can You Let AI Do Your Black Friday Shopping? What It Can Buy, What It Can't, and Who Pays If It Goes Wrong",
+        "notes": "Angle: a plain-language reality check for the exact moment readers are asking it — Black Friday 2026 falls on Nov 27. Explain the honest split: AI is great at researching and shortlisting deals, but very few people actually trust it to click 'buy' (survey numbers cluster around 4-16% comfortable letting an agent finish a purchase). Ground via live search: which assistants can actually check out right now (Google AI Mode/Gemini + Universal Commerce Protocol, Perplexity, Copilot, Amazon's Alexa for Shopping/'Buy for Me') and the key fact that ChatGPT retired its standalone Instant Checkout in March 2026 and now mostly sends you to the merchant — readers may remember 'buying in ChatGPT' and be confused. Cover the 'who pays when it's wrong' question practically (merchant of record, returns/refunds, tokenized cards) without legal overreach. AVOID: duplicating the fake-stores article (that's about bad recommendation links/scams) — this is about delegating the actual purchase; avoid the bank-agent liability piece's framing; avoid merchant/SEO 'how to optimize your store' advice since the audience is shoppers, not sellers; don't present survey percentages as precise truth — attribute and round."
+      },
+      "_planned_by": "auto",
+      "rationale": "Black Friday 2026 is days away and millions of non-technical shoppers are being nudged to let AI research or even buy gifts for them, making this the single most relevant consumer-AI question this week. The site has nothing on delegating actual purchases (only fake-store recommendations and bank-account agents), so it fills a real gap without duplicating. It stays useful well past Black Friday because agentic shopping is a season-long and growing behavior, and the 'what can it really do vs. the hype' framing won't go stale in a month.",
+      "_completed_at": "2026-11-23T01:27:57.237Z"
     }
   ]
 }

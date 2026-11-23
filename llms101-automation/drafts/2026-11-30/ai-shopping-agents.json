@@ -1,0 +1,27 @@
+{
+  "label": "AI Shopping Agents",
+  "sub": "Assistants that buy for you",
+  "tag": "Theme",
+  "theme": "theme",
+  "hasChildren": false,
+  "title": "AI Shopping Agents: Automated Purchasing on Your Behalf",
+  "body": "<p><strong>AI shopping agents</strong> are software assistants that can research, compare, and even complete purchases for you. Rather than clicking through dozens of tabs yourself, you tell an agent what you want — \"find a gift for a new baker under $75\" — and it handles the legwork: scanning retailers, checking prices and availability, applying coupons, and presenting options or buying outright if you've authorised it to.</p><p>These agents work by combining large language models with real-time access to product catalogues and payment systems. You set constraints (budget limits, preferred brands, shipping deadlines), and the agent reasons through the options within those boundaries. Low-risk purchases can be fully automated, while bigger decisions typically require your approval before checkout.</p><p><strong>Why it matters:</strong> Over half of US shoppers already use AI tools during purchasing, and that share is climbing fast. For consumers, agents promise time savings and better deals. The trade-off? You're trusting software to make decisions you used to make yourself — and those agents may be influenced by factors you can't always see.</p>",
+  "examples": [
+    "Agentic commerce",
+    "Comparison shopping",
+    "Automated reordering",
+    "Price monitoring",
+    "Delegated payments",
+    "Preference learning"
+  ],
+  "sources": [
+    {
+      "label": "IBM – What is Agentic Commerce?",
+      "url": "https://ibm.com/think/topics/agentic-commerce"
+    },
+    {
+      "label": "AWS – What is Agentic Commerce?",
+      "url": "https://aws.amazon.com/what-is/agentic-commerce/"
+    }
+  ]
+}
