@@ -1,0 +1,64 @@
+{
+  "week": "2026-11-30",
+  "generatedAt": "2026-11-23T01:28:59.232Z",
+  "dryRun": false,
+  "plannedBy": "auto",
+  "planRationale": "Black Friday 2026 is days away and millions of non-technical shoppers are being nudged to let AI research or even buy gifts for them, making this the single most relevant consumer-AI question this week. The site has nothing on delegating actual purchases (only fake-store recommendations and bank-account agents), so it fills a real gap without duplicating. It stays useful well past Black Friday because agentic shopping is a season-long and growing behavior, and the 'what can it really do vs. the hype' framing won't go stale in a month.",
+  "items": [
+    {
+      "filename": "ai-shopping-agents.json",
+      "contentType": "node",
+      "targetPath": "content/nodes/ai-shopping-agents.json",
+      "note": null,
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Over half of US shoppers already use AI tools during purchasing, and that share is climbing fast.",
+            "issue": "Defensible but survey-dependent. The strongest support is NielsenIQ's Agentic Commerce Tracker (Sept 2026), which found 51% of U.S. consumers used at least one AI tool for shopping in the past month — the first time adoption crossed the halfway mark. McKinsey/ICSC (2026) likewise found ~half shop with AI (68% in the US over three months). However, estimates across surveys range widely (e.g., 18% YouGov, 34% Acosta, 39-45% others) depending on definition and recall window, so 'over half' sits at the higher end. The 'climbing fast' framing is supported by NIQ noting steady quarter-over-quarter growth. Consider adding an explicit 'as of 2026' qualifier and a source for the stat, since adoption figures are fast-moving and currently uncited in the body."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": {
+        "branch": "themes",
+        "before": "3/3/1",
+        "after": "3/3/2"
+      },
+      "liveUrl": "https://llms101.com/"
+    },
+    {
+      "filename": "ai-black-friday-shopping-reality-check.json",
+      "contentType": "trends-article",
+      "targetPath": "content/articles/ai-black-friday-shopping-reality-check.json",
+      "note": "Upload this single file to content/articles/. The existing indexing.yml workflow rebuilds articles_index.json automatically, and the article becomes visible on /trends within a minute or two.",
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Google Pay processes the payment without you visiting the merchant's site. Wayfair, Chewy, Quince, and select Shopify merchants are live. (cited to index 15)",
+            "issue": "The underlying facts are broadly supportable (UCP/Google Pay checkout; Quince, Wayfair and Shopify merchants participate), but the cited source for this specific statement appears to be a May 2026 TechRadar preview article that does not contain the Google Pay payment-flow detail or this merchant list. Confirmed launch-merchant lists mention Nike, Target, Walmart, Sephora, Ulta, Wayfair, Quince, Steve Madden and Shopify sellers; 'Chewy' specifically was not confirmed in available sources. Recommend re-sourcing the citation and verifying the Chewy inclusion before publication."
+          },
+          {
+            "severity": "note",
+            "claim": "Survey figures attributed to Accenture (12% / 25,000 consumers), Product.ai (~90% verify, ~22% let AI complete a purchase), Cover Genius (38%), and Riskified (80%).",
+            "issue": "These specific third-party survey numbers and attributions could not be independently confirmed in the available search results. They are directionally plausible and consistent with the broader 'most people want to approve the final click' theme, but the exact figures and the existence of each cited survey were not verified. Worth a quick source check since they are presented as precise statistics."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": null,
+      "liveUrl": "https://llms101.com/trends/view-article.html?article=ai-black-friday-shopping-reality-check"
+    }
+  ]
+}

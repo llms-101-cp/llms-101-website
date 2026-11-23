@@ -512,5 +512,19 @@
         "url": "/trends/view-article.html?article=chatgpt-shopping-fake-stores"
       }
     ]
+  },
+  {
+    "date": "2026-11-23",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "New AI Shopping Agents node added to the What Else Matters branch."
+      },
+      {
+        "area": "Trends",
+        "text": "New article: Can AI Do Your Black Friday Shopping? A Reality Check.",
+        "url": "/trends/view-article.html?article=ai-black-friday-shopping-reality-check"
+      }
+    ]
   }
 ]
