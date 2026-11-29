@@ -192,14 +192,16 @@ const sleep = retrySleep;
 // `roles` is deliberately absent: TREE.roles is hardcoded in index.html and
 // excluded from loadCMSData()'s fetch list, so a dynamically published roles
 // node would never load — the publisher must refuse it, not guess.
+// `theme` → `themes` is deliberately absent: the What Else Matters branch is
+// frozen at 6 foundational nodes; plan-week.js will never emit theme:"theme"
+// and the publisher will reject it if it somehow appears in a stale draft.
 // If the calendar entry's theme isn't in this map, targetBranch is null and
 // validate-and-publish.js treats that as a validation failure for the node.
 const THEME_TO_TREE_BRANCH = {
   math: 'math',
   train: 'training',
   arch: 'arch',
-  prompt: 'prompting',
-  theme: 'themes'
+  prompt: 'prompting'
 };
 
 async function runTrack1(weekOf, calendarEntry) {

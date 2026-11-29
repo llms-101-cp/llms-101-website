@@ -114,9 +114,10 @@ const REQUIRED_NODE_FIELDS = ['label', 'sub', 'tag', 'theme', 'hasChildren', 'ti
 const FETCHED_TREE_BRANCHES = ['root', 'math', 'training', 'arch', 'prompting', 'themes'];
 
 // Branches a node may be spliced into. 'root' is excluded (adding a new
-// top-level branch is a design decision, not a weekly content publish) and
-// 'roles' is excluded per the note above.
-const VALID_TARGET_BRANCHES = ['math', 'training', 'arch', 'prompting', 'themes'];
+// top-level branch is a design decision, not a weekly content publish),
+// 'roles' is excluded per the note above, and 'themes' (What Else Matters)
+// is frozen at 6 foundational nodes — no new weekly content may be added.
+const VALID_TARGET_BRANCHES = ['math', 'training', 'arch', 'prompting'];
 
 // Human-readable branch names for the changelog — kept in manual sync with
 // the branch header NODE_DATA entries in index.html.

@@ -43,12 +43,13 @@ const CALENDAR_PATH = path.join(AUTOMATION_ROOT, 'content-calendar', 'calendar.j
 const DRAFTS_DIR = path.join(AUTOMATION_ROOT, 'drafts');
 
 // Mirrors THEME_TO_TREE_BRANCH in generate.js — keep in manual sync.
+// 'theme' → 'themes' is intentionally absent: the What Else Matters branch
+// is locked to its 6 foundational nodes and must not receive new weekly content.
 const THEME_TO_TREE_BRANCH = {
   math: 'math',
   train: 'training',
   arch: 'arch',
-  prompt: 'prompting',
-  theme: 'themes'
+  prompt: 'prompting'
 };
 
 function log(msg) {
@@ -235,6 +236,10 @@ ${coverage.recentCompleted.map(w => `- node: ${w.nodeId ?? '—'} | article: ${w
 
 VALID node.theme VALUES and the map branch each one targets:
 ${Object.entries(THEME_TO_TREE_BRANCH).map(([t, b]) => `- "${t}" → TREE.${b}`).join('\n')}
+
+NOTE: the "What Else Matters" branch (TREE.themes) is FROZEN and not listed above.
+Do NOT assign theme "theme". If a topic would belong there, set node to null and
+publish only the article.
 
 Return ONLY valid JSON, no markdown fences, in exactly this shape (omit
 "node" entirely — set it to null — if no sensible new map node exists for
