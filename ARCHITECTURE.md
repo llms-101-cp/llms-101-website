@@ -1,7 +1,9 @@
 # LLMs101.com — Architecture Reference
 
 **Read this file FIRST before making any changes to content systems.**
-**Last verified: 2026-11-14 — What Else Matters branch pruned; model card auto-apply
+**Last verified: 2026-11-29 — Pipeline freeze enforced for What Else Matters branch;
+orphaned shopping nodes deleted; editorial-override flag added to publisher.
+Previously: 2026-11-14 — What Else Matters branch pruned; model card auto-apply
 added; pre-commit changelog hook added; factCheck JSON parse fallback fix.
 Previously: 2026-10-17 — Q3 2026 quarterly report authored and live.
 Previously split 2026-08-31 into current-state reference (this file) +
@@ -300,16 +302,20 @@ content type is what caused most of today's problems.
   with identical labels. The pipeline's `plan-week.js` plan-validation
   catches duplicates for self-planned topics, but does NOT validate
   hand-queued `calendar.json` entries — that check is manual-only.
-- **SCOPE RULE — `themes` branch is LOCKED (2026-11-14):** The "What Else
-  Matters" branch holds exactly six foundational structural topics: open vs
-  closed, safety & alignment, hardware, evaluation & benchmarks, AI
-  regulation, cost of AI. These are stable. **Do NOT add new nodes to
-  `TREE.themes` via the self-planner, backlog, or automation.** New nodes
-  for `themes` require an explicit hand-queued `calendar.json` entry AND a
-  deliberate editorial decision. Background: the branch grew from 6 to 18
-  nodes (July–November 2026) by accumulating consumer/news topics that
-  belong in Trends articles, not on a mind map about understanding LLMs.
-  All 12 additions were removed 2026-11-14 (commit `4fc19be`).
+- **SCOPE RULE — `themes` branch is LOCKED (2026-11-14, enforced in code
+  2026-11-29):** The "What Else Matters" branch holds exactly six
+  foundational structural topics: open vs closed, safety & alignment,
+  hardware, evaluation & benchmarks, AI regulation, cost of AI. These are
+  stable. **The pipeline hard-blocks any new addition to `TREE.themes`:**
+  `theme` is removed from `THEME_TO_TREE_BRANCH` in `plan-week.js` and
+  `generate.js` (self-planner can never target it), and `themes` is in
+  `FROZEN_BRANCHES` in `validate-and-publish.js` (publisher refuses a
+  splice unless the manifest carries `editorialOverride: true`). To add a
+  node deliberately: hand-queue a `calendar.json` entry with
+  `"editorialOverride": true` and a clear rationale. Background: branch
+  grew from 6 to 18 nodes (July–November 2026) by accumulating
+  consumer/news topics. All additions removed across commits `4fc19be`,
+  `a94ac82`, `b5932e2`.
 - **CRITICAL GOTCHA #2:** The root node file MUST be named exactly
   `root.json`. It was previously misnamed `large-language-models.json`,
   which silently broke the ENTIRE dynamic loading system for ALL node
@@ -756,9 +762,12 @@ goes in the report email:
 
 **`targetBranch` manifest field (nodes only, added 2026-07-04):**
 generate.js derives it deterministically from the calendar entry's theme
-(`math→math, train→training, arch→arch, prompt→prompting, theme→themes`).
-If no branch can be derived it emits `targetBranch: null`, and the
-publisher holds the node back — it never guesses.
+(`math→math, train→training, arch→arch, prompt→prompting`).
+`theme→themes` mapping was removed 2026-11-29 — the themes branch is
+frozen (see SCOPE RULE above). If no branch can be derived it emits
+`targetBranch: null`, and the publisher holds the node back — it never
+guesses. A manifest may carry `editorialOverride: true` to bypass the
+frozen-branch check in `validate-and-publish.js`.
 
 **The roles exclusion, mirrored everywhere:** `loadCMSData()` fetches ids
 from every TREE branch EXCEPT `TREE.roles` (roles are hardcoded inline).
