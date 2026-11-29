@@ -4,7 +4,7 @@
     "items": [
       {
         "area": "Mind Map",
-        "text": "Removed two AI shopping nodes (ai-shopping-fake-stores, ai-shopping-agents) that were added to the What Else Matters branch by the weekly pipeline after it was pruned to 6 foundational nodes. The pipeline now blocks further additions to this branch."
+        "text": "Removed three orphaned AI shopping mind map nodes (ai-shopping, ai-shopping-fake-stores, ai-shopping-agents) — their topics are covered by existing Trends articles. The pipeline now hard-blocks any new additions to the What Else Matters branch; a human editorial override flag is required to add a node there deliberately."
       }
     ]
   },

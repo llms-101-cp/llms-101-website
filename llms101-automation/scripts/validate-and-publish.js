@@ -116,8 +116,11 @@ const FETCHED_TREE_BRANCHES = ['root', 'math', 'training', 'arch', 'prompting', 
 // Branches a node may be spliced into. 'root' is excluded (adding a new
 // top-level branch is a design decision, not a weekly content publish),
 // 'roles' is excluded per the note above, and 'themes' (What Else Matters)
-// is frozen at 6 foundational nodes — no new weekly content may be added.
-const VALID_TARGET_BRANCHES = ['math', 'training', 'arch', 'prompting'];
+// is frozen at 6 foundational nodes — the weekly pipeline cannot target it.
+// A human-authored manifest may still splice into 'themes' by carrying
+// editorialOverride: true (see guardedTreeSplice for the check).
+const VALID_TARGET_BRANCHES = ['math', 'training', 'arch', 'prompting', 'themes'];
+const FROZEN_BRANCHES = ['themes']; // require editorialOverride: true
 
 // Human-readable branch names for the changelog — kept in manual sync with
 // the branch header NODE_DATA entries in index.html.
@@ -298,7 +301,7 @@ export function spliceTreeBranch(html, branch, id) {
  * newHtml } — newHtml is only meaningful when ok is true. index.html on
  * disk is NOT touched here; the caller writes it only after ok.
  */
-export async function guardedTreeSplice(html, branch, id) {
+export async function guardedTreeSplice(html, branch, id, { editorialOverride = false } = {}) {
   const problems = [];
 
   // Guard 0: the PR #17 min-height clamp must still be present. If it is
@@ -318,6 +321,10 @@ export async function guardedTreeSplice(html, branch, id) {
   }
   if (!VALID_TARGET_BRANCHES.includes(branch)) {
     problems.push(`targetBranch '${branch}' is not a valid splice target (${VALID_TARGET_BRANCHES.join(', ')}) — roles is hardcoded/never fetched, root is not a content decision`);
+    return { ok: false, problems };
+  }
+  if (FROZEN_BRANCHES.includes(branch) && !editorialOverride) {
+    problems.push(`targetBranch '${branch}' is frozen — set editorialOverride: true in the manifest to bypass`);
     return { ok: false, problems };
   }
   if (!Array.isArray(before.tree[branch])) {
@@ -985,6 +992,10 @@ async function main() {
           result.reasons.push(`targetBranch '${entry.targetBranch}' is not a publishable branch (${VALID_TARGET_BRANCHES.join(', ')})`);
           continue;
         }
+        if (FROZEN_BRANCHES.includes(entry.targetBranch) && !entry.editorialOverride) {
+          result.reasons.push(`targetBranch '${entry.targetBranch}' is frozen — set editorialOverride: true in the manifest to bypass`);
+          continue;
+        }
       }
 
       // publishData/publishedViaRepair track which form of the item goes
@@ -1106,7 +1117,7 @@ async function main() {
           result._dryRunPlacedFile = targetAbs;
         }
 
-        const splice = await guardedTreeSplice(indexHtml, entry.targetBranch, nodeId);
+        const splice = await guardedTreeSplice(indexHtml, entry.targetBranch, nodeId, { editorialOverride: !!entry.editorialOverride });
         if (!splice.ok) {
           result.reasons.push(...splice.problems.map(p => `TREE splice guard: ${p}`));
           // Roll back the placed node file so a failed splice leaves nothing behind.
