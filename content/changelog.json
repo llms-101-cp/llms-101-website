@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-29",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "Removed two AI shopping nodes (ai-shopping-fake-stores, ai-shopping-agents) that were added to the What Else Matters branch by the weekly pipeline after it was pruned to 6 foundational nodes. The pipeline now blocks further additions to this branch."
+      }
+    ]
+  },
+  {
     "date": "2026-07-21",
     "items": [
       {
