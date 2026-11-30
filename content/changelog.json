@@ -535,5 +535,19 @@
         "url": "/trends/view-article.html?article=ai-black-friday-shopping-reality-check"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "New Real-Time Deepfakes node added to the Architectures branch."
+      },
+      {
+        "area": "Trends",
+        "text": "New article: That Video Call Might Not Be Real: How AI Fakes Faces and Voices Live.",
+        "url": "/trends/view-article.html?article=real-time-deepfake-video-calls"
+      }
+    ]
   }
 ]

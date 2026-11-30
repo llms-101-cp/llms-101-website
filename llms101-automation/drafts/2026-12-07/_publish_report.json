@@ -1,0 +1,58 @@
+{
+  "week": "2026-12-07",
+  "generatedAt": "2026-11-30T02:32:15.963Z",
+  "dryRun": false,
+  "plannedBy": "auto",
+  "planRationale": "In the last few weeks multiple concrete, non-technical hooks landed at once: police issued fresh warnings that even a live video call can't be trusted, the FBI dismantled a deepfake-video-meeting scheme, and prosecutors charged a $129M voice-and-video CEO fraud. The site covers political deepfakes and content-labeling rules but has nothing on the newer, personal threat of real-time face/voice impersonation on calls, which is exactly the kind of practical, self-protective knowledge a smart non-technical reader needs. The defenses (verify on a second channel, safe words, distrust urgency) stay useful well beyond a month, making it evergreen.",
+  "items": [
+    {
+      "filename": "realtime-deepfake-calls.json",
+      "contentType": "node",
+      "targetPath": "content/nodes/realtime-deepfake-calls.json",
+      "note": null,
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "a mid-range gaming GPU is enough",
+            "issue": "Defensible but slightly optimistic. Real-time tools like DeepFaceLive typically recommend an NVIDIA RTX 2070+ (or ~35 TFLOPS / 6-8GB VRAM) for smooth ~25 fps performance, which is arguably upper-mid-range rather than solidly mid-range. Not misleading enough to block; the core point (consumer, not datacenter, hardware) is correct."
+          },
+          {
+            "severity": "note",
+            "claim": "DeepFaceLive (listed as a current example tool)",
+            "issue": "Still the canonical real-time face-swap tool and correctly current as a capability example, but its GitHub repository was archived in November 2024 with no further updates. Content does not claim active maintenance, so this is informational only; newer tools like Deep-Live-Cam are also now commonly cited."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": {
+        "branch": "arch",
+        "before": "3/3/2",
+        "after": "3/3/3"
+      },
+      "liveUrl": "https://llms101.com/"
+    },
+    {
+      "filename": "real-time-deepfake-video-calls.json",
+      "contentType": "trends-article",
+      "targetPath": "content/articles/real-time-deepfake-video-calls.json",
+      "note": "Upload this single file to content/articles/. The existing indexing.yml workflow rebuilds articles_index.json automatically, and the article becomes visible on /trends within a minute or two.",
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": []
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": null,
+      "liveUrl": "https://llms101.com/trends/view-article.html?article=real-time-deepfake-video-calls"
+    }
+  ]
+}
