@@ -342,6 +342,21 @@
       "_planned_by": "auto",
       "rationale": "Black Friday 2026 is days away and millions of non-technical shoppers are being nudged to let AI research or even buy gifts for them, making this the single most relevant consumer-AI question this week. The site has nothing on delegating actual purchases (only fake-store recommendations and bank-account agents), so it fills a real gap without duplicating. It stays useful well past Black Friday because agentic shopping is a season-long and growing behavior, and the 'what can it really do vs. the hype' framing won't go stale in a month.",
       "_completed_at": "2026-11-23T01:27:57.237Z"
+    },
+    {
+      "week_of": "2026-12-07",
+      "node": {
+        "id": "realtime-deepfake-calls",
+        "parentContext": "Joins the architecture/multimodal branch (TREE.arch) as a consumer-facing consequence of generative video and voice models: AI that can now fake a live face and voice in real time, not just pre-recorded clips.",
+        "theme": "arch"
+      },
+      "trendsArticle": {
+        "topic": "That Video Call Might Not Be Real: How AI Fakes Live Faces and Voices Now",
+        "notes": "Angle: the scary-but-practical shift is that deepfakes have moved from pre-recorded clips to REAL-TIME video calls, so 'I saw their face on a video call' is no longer proof of identity. Ground via live search the recent, concrete hooks a non-tech reader will recognize: the late-November RCMP/police warning that a live video call can no longer be trusted, the FBI 'FaceStealer' takedown, and the indicted $129M CEO/attorney deepfake scheme using voice+video. Then give readers plain, durable defenses: call back on a known number, agree on a family/company 'safe word', be suspicious of urgency and wire/crypto requests, verify through a second channel. Avoid: technical model names, how-to-build instructions, political-deepfake framing (already covered), and anything that duplicates the existing AI-labeling-rules or political-ads articles. Keep it about personal and small-business safety, not elections."
+      },
+      "_planned_by": "auto",
+      "rationale": "In the last few weeks multiple concrete, non-technical hooks landed at once: police issued fresh warnings that even a live video call can't be trusted, the FBI dismantled a deepfake-video-meeting scheme, and prosecutors charged a $129M voice-and-video CEO fraud. The site covers political deepfakes and content-labeling rules but has nothing on the newer, personal threat of real-time face/voice impersonation on calls, which is exactly the kind of practical, self-protective knowledge a smart non-technical reader needs. The defenses (verify on a second channel, safe words, distrust urgency) stay useful well beyond a month, making it evergreen.",
+      "_completed_at": "2026-11-30T02:31:32.982Z"
     }
   ]
 }
