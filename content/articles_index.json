@@ -1,5 +1,19 @@
 [
   {
+    "title": "That Video Call Might Not Be Real: How AI Fakes Faces and Voices Live",
+    "slug": "real-time-deepfake-video-calls",
+    "date": "2026-11-30",
+    "category": "Trend Spotlight",
+    "read_time": "5 min read",
+    "summary": "Deepfakes have jumped from pre-recorded clips to live video calls. Police and prosecutors now say seeing someone's face on screen is no longer proof of identity.",
+    "before_label": "What most people assume",
+    "before": "If I see their face moving and hear their voice on a live video call, I know it is really them.",
+    "after_label": "The reality in late 2026",
+    "after": "AI can now fake faces and voices in real time. Police warn that a video call alone no longer proves identity.",
+    "file": "content/articles/real-time-deepfake-video-calls.json",
+    "url": "/trends/view-article.html?article=real-time-deepfake-video-calls"
+  },
+  {
     "title": "Can AI Do Your Black Friday Shopping? A Reality Check",
     "slug": "ai-black-friday-shopping-reality-check",
     "date": "2026-11-23",
