@@ -29,7 +29,7 @@
   "description": "Monthly updated tracking of frontier AI model performance tiers based on human preference rankings, alongside plain-English cost guidance and best use cases.",
   "url": "https://llms101.com/tracker",
   "isPartOf": {"@type":"WebSite","url":"https://llms101.com/","name":"LLMs 101"},
-  "dateModified": "2026-11-01",
+  "dateModified": "2026-12-02",
   "isAccessibleForFree": true,
   "inLanguage": "en-US"
 }
@@ -231,19 +231,19 @@ footer a{color:var(--gold);text-decoration:none}
 
   <div class="tracker-list" id="tracker-list">
 
-    <!-- #1 Claude Fable 5.1 -->
-    <div class="trow" data-tags="top writing coding">
+    <!-- #1 Claude Fable 5.2 -->
+    <div class="trow" data-tags="top coding">
       <div class="rank-col"><span class="rank-num top">1</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">Anthropic</div>
-          <div class="model-name"><a href="https://platform.claude.com/docs/en/models/fable-5-1/overview" target="_blank" rel="noopener">Claude Fable 5.1</a></div>
-          <div class="model-flagship">Most capable general-access Claude</div>
+          <div class="model-name"><a href="https://www.anthropic.com/claude/fable" target="_blank" rel="noopener">Claude Fable 5.2</a></div>
+          <div class="model-flagship">Mythos-class flagship for hard work</div>
           <span class="tier-badge tier-1">🏆 Tier 1 - Top</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">The hardest reasoning and agent jobs that run for hours, like deep research, big coding projects, and finished docs or decks. It's slow and pricey, so use it when Opus 5.5 falls short.</div>
+          <div class="bestfor-mini">Hardest long-running technical work: multi-day coding agents, research and design. Pricey at $8/$40 per million tokens, and its safety filters can occasionally decline borderline requests.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -252,19 +252,19 @@ footer a{color:var(--gold);text-decoration:none}
       </div>
     </div>
 
-    <!-- #2 GPT-6 Astra -->
-    <div class="trow" data-tags="top coding">
+    <!-- #2 GPT-6.2 Astra -->
+    <div class="trow" data-tags="top coding writing">
       <div class="rank-col"><span class="rank-num top">2</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">OpenAI</div>
-          <div class="model-name"><a href="https://developers.openai.com/api/docs/models/gpt-6-astra" target="_blank" rel="noopener">GPT-6 Astra</a></div>
-          <div class="model-flagship">OpenAI's most capable model</div>
+          <div class="model-name"><a href="https://developers.openai.com/api/docs/models/gpt-6.2-astra" target="_blank" rel="noopener">GPT-6.2 Astra</a></div>
+          <div class="model-flagship">OpenAI's frontier flagship</div>
           <span class="tier-badge tier-1">🥈 Tier 1 - Top</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Complex reasoning, coding, and computer use where accuracy matters most. It's strong at operating apps and browsers. It costs $10/$50 per million tokens, the same as Fable 5.1, so use it selectively.</div>
+          <div class="bestfor-mini">OpenAI's pick for the hardest coding, research and computer-use projects, now more concise and token-efficient. Same $8/$40 price tier as Fable; in paid ChatGPT plans and the API.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -273,61 +273,61 @@ footer a{color:var(--gold);text-decoration:none}
       </div>
     </div>
 
-    <!-- #3 Gemini 4 Argon -->
+    <!-- #3 Gemini 4 Carbon -->
     <div class="trow" data-tags="top coding">
       <div class="rank-col"><span class="rank-num top">3</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">Google DeepMind</div>
-          <div class="model-name"><a href="https://ai.google.dev/gemini-api/docs/models/gemini-4-argon" target="_blank" rel="noopener">Gemini 4 Argon</a></div>
-          <div class="model-flagship">Google's new frontier model</div>
+          <div class="model-name"><a href="https://aistudio.google.com/docs/models/gemini-4-carbon" target="_blank" rel="noopener">Gemini 4 Carbon</a></div>
+          <div class="model-flagship">Google's strongest reasoning model</div>
           <span class="tier-badge tier-1">🥉 Tier 1 - Top</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Long, complex software, math, and science work. It also accepts video, audio, and PDF input. The launch price of $2/$10 per million tokens doubles after Nov 30, 2026.</div>
+          <div class="bestfor-mini">Google's strongest model for complex coding, science and long agent runs, with a 1M-token context. Paid API or AI Ultra only; the price doubled to $4/$20 on Dec 1.</div>
         </div>
       </div>
       <div class="trow-meta">
-        <span class="cost-vibe cost-standard">Standard</span>
+        <span class="cost-vibe cost-premium">Premium</span>
         <span class="open-badge">Closed API</span>
       </div>
     </div>
 
     <!-- #4 Claude Opus 5.5 -->
-    <div class="trow" data-tags="top writing coding">
+    <div class="trow" data-tags="top coding writing">
       <div class="rank-col"><span class="rank-num">4</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">Anthropic</div>
-          <div class="model-name"><a href="https://platform.claude.com/docs/en/models/opus-5-5/overview" target="_blank" rel="noopener">Claude Opus 5.5</a></div>
-          <div class="model-flagship">Fable-level work, lower price</div>
-          <span class="tier-badge tier-2">Tier 2 - Best value Claude flagship</span>
+          <div class="model-name"><a href="https://www.anthropic.com/claude/opus" target="_blank" rel="noopener">Claude Opus 5.5</a></div>
+          <div class="model-flagship">Anthropic's everyday frontier model</div>
+          <span class="tier-badge tier-1">Tier 1 - Top</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Anthropic's recommended default for most serious work, including long coding sessions, research, and knowledge work. Anthropic says it matches Fable 5.1 on most work at $4/$20 vs $10/$50.</div>
+          <div class="bestfor-mini">Anthropic's recommended starting point for serious coding, writing and knowledge work at half Fable's price. Move up to Fable only when tasks get truly open-ended.</div>
         </div>
       </div>
       <div class="trow-meta">
-        <span class="cost-vibe cost-standard">Standard</span>
+        <span class="cost-vibe cost-premium">Premium</span>
         <span class="open-badge">Closed API</span>
       </div>
     </div>
 
-    <!-- #5 Muse Wonder -->
+    <!-- #5 Grok 4.7 -->
     <div class="trow" data-tags="top coding">
       <div class="rank-col"><span class="rank-num">5</span></div>
       <div class="trow-main">
         <div class="trow-left">
-          <div class="model-family">Meta</div>
-          <div class="model-name"><a href="https://about.fb.com/news/2026/10/introducing-muse-wonder-models/" target="_blank" rel="noopener">Muse Wonder</a></div>
-          <div class="model-flagship">Meta's new frontier agent model</div>
-          <span class="tier-badge tier-1">Tier 1 - New frontier contender</span>
+          <div class="model-family">xAI</div>
+          <div class="model-name"><a href="https://docs.x.ai/developers/models/grok-4.7" target="_blank" rel="noopener">Grok 4.7</a></div>
+          <div class="model-flagship">xAI flagship for code and agents</div>
+          <span class="tier-badge tier-1">Tier 1 - Best-value frontier</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Multi-step tasks like working through insurance paperwork, leases, or building an app, via Meta Model API or Muse Code. It launched Oct 12, so it's less proven than its rivals.</div>
+          <div class="bestfor-mini">Frontier-level coding and agent work at a low $2/$6 price, with a 500K context. Strong value for a top-tier model, though it trails the top three on the hardest tasks.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -336,19 +336,19 @@ footer a{color:var(--gold);text-decoration:none}
       </div>
     </div>
 
-    <!-- #6 GPT-6.1 Sol -->
-    <div class="trow" data-tags="writing coding">
+    <!-- #6 GPT-6.2 Sol -->
+    <div class="trow" data-tags="coding writing">
       <div class="rank-col"><span class="rank-num">6</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">OpenAI</div>
-          <div class="model-name"><a href="https://developers.openai.com/api/docs/models/gpt-6.1-sol" target="_blank" rel="noopener">GPT-6.1 Sol</a></div>
-          <div class="model-flagship">Near-Astra power, lower price</div>
+          <div class="model-name"><a href="https://developers.openai.com/api/docs/models/gpt-6.2-sol" target="_blank" rel="noopener">GPT-6.2 Sol</a></div>
+          <div class="model-flagship">Efficient everyday GPT model</div>
           <span class="tier-badge tier-2">Tier 2 - Best value GPT</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Everyday heavy lifting like complex coding, documents, and computer use when Astra is overkill. At $2/$10 it costs about a fifth of Astra's API price.</div>
+          <div class="bestfor-mini">OpenAI's everyday workhorse for coding, writing and agents at $2/$10. Now the main ChatGPT chat model for paid users; the sensible default before reaching for Astra.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -357,19 +357,19 @@ footer a{color:var(--gold);text-decoration:none}
       </div>
     </div>
 
-    <!-- #7 Grok 4.7 -->
-    <div class="trow" data-tags="top coding">
+    <!-- #7 Claude Sonnet 5.5 -->
+    <div class="trow" data-tags="coding writing">
       <div class="rank-col"><span class="rank-num">7</span></div>
       <div class="trow-main">
         <div class="trow-left">
-          <div class="model-family">xAI</div>
-          <div class="model-name"><a href="https://docs.x.ai/developers/models/grok-4.7" target="_blank" rel="noopener">Grok 4.7</a></div>
-          <div class="model-flagship">xAI's frontier coding model</div>
-          <span class="tier-badge tier-1">Tier 1 - Frontier at a value price</span>
+          <div class="model-family">Anthropic</div>
+          <div class="model-name"><a href="https://www.anthropic.com/claude/sonnet" target="_blank" rel="noopener">Claude Sonnet 5.5</a></div>
+          <div class="model-flagship">Balanced speed and intelligence</div>
+          <span class="tier-badge tier-2">Tier 2 - Best value Claude</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Coding and multi-step tasks at a low frontier price ($2/$6). It's the default model in Grok Build and is available in Cursor. Its 500K-token context is half the 1M most rivals offer.</div>
+          <div class="bestfor-mini">Best-value Claude for everyday coding, documents, slides and analysis at $2/$10. Faster and cheaper per task than Sonnet 5, and close behind Opus on many coding tests.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -379,186 +379,123 @@ footer a{color:var(--gold);text-decoration:none}
     </div>
 
     <!-- #8 Kimi K3.1 Pro -->
-    <div class="trow" data-tags="coding">
+    <div class="trow" data-tags="coding open">
       <div class="rank-col"><span class="rank-num">8</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">Moonshot AI</div>
           <div class="model-name"><a href="https://platform.kimi.ai/docs/guide/kimi-k3-1-pro-quickstart" target="_blank" rel="noopener">Kimi K3.1 Pro</a></div>
-          <div class="model-flagship">Top Chinese frontier challenger</div>
-          <span class="tier-badge tier-3">Tier 3 - Disruptor (open weights pending)</span>
+          <div class="model-flagship">Leading open-weight flagship</div>
+          <span class="tier-badge tier-3">Tier 3 - Top open-weight</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Coding, financial research, and long agent tasks at lower prices than US frontier models. Available now through the API and Kimi apps. Moonshot says it will release the full weights by Nov 4, 2026.</div>
+          <div class="bestfor-mini">Top open-weight model for long-horizon coding, agents and financial research. Download the weights (2.8T params, needs serious hardware) or use the API at $2/$10.</div>
         </div>
       </div>
       <div class="trow-meta">
         <span class="cost-vibe cost-standard">Standard</span>
-        <span class="open-badge">Closed API</span>
+        <span class="open-badge">Open weights</span>
       </div>
     </div>
 
-    <!-- #9 Claude Sonnet 5.5 -->
-    <div class="trow" data-tags="writing coding">
+    <!-- #9 Muse Wonder -->
+    <div class="trow" data-tags="coding">
       <div class="rank-col"><span class="rank-num">9</span></div>
       <div class="trow-main">
         <div class="trow-left">
-          <div class="model-family">Anthropic</div>
-          <div class="model-name"><a href="https://platform.claude.com/docs/en/models/sonnet-5-5/overview" target="_blank" rel="noopener">Claude Sonnet 5.5</a></div>
-          <div class="model-flagship">Fast, capable Claude all-rounder</div>
-          <span class="tier-badge tier-2">Tier 2 - Balanced Claude</span>
+          <div class="model-family">Meta</div>
+          <div class="model-name"><a href="https://dev.meta.ai/docs/muse-wonder" target="_blank" rel="noopener">Muse Wonder</a></div>
+          <div class="model-flagship">Meta's first frontier model</div>
+          <span class="tier-badge tier-2">Tier 2 - Emerging frontier</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Everyday coding, writing, and bug fixes when you want Claude quality with faster replies, at half of Opus 5.5's price.</div>
+          <div class="bestfor-mini">Meta's first frontier model, aimed at complex coding and long agent runs. Pay-as-you-go API at $4/$20 or a Muse subscription; still labeled preview, so expect changes.</div>
         </div>
       </div>
       <div class="trow-meta">
-        <span class="cost-vibe cost-standard">Standard</span>
+        <span class="cost-vibe cost-premium">Premium</span>
         <span class="open-badge">Closed API</span>
       </div>
     </div>
 
-    <!-- #10 GLM-5.3 -->
+    <!-- #10 DeepSeek V4.1 Flash -->
     <div class="trow" data-tags="coding cheap open">
       <div class="rank-col"><span class="rank-num">10</span></div>
       <div class="trow-main">
         <div class="trow-left">
-          <div class="model-family">Z.ai</div>
-          <div class="model-name"><a href="https://docs.z.ai/guides/llm/glm-5.3" target="_blank" rel="noopener">GLM-5.3</a></div>
-          <div class="model-flagship">Leading open-weight coding model</div>
-          <span class="tier-badge tier-3">Tier 3 - Open-weight leader</span>
+          <div class="model-family">DeepSeek</div>
+          <div class="model-name"><a href="https://api-docs.deepseek.com/news/news261017/" target="_blank" rel="noopener">DeepSeek V4.1 Flash</a></div>
+          <div class="model-flagship">Cheap open-weight workhorse</div>
+          <span class="tier-badge tier-3">Tier 3 - Open-weight value</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Coding agents and long tasks you can host yourself or run cheaply through the API. The weights are on Hugging Face under a custom license that adds a security review for very large AI hosting companies.</div>
+          <div class="bestfor-mini">Cheapest capable all-rounder for chat, coding help, extraction and image input at $0.30/$1.20 peak (half off-peak). MIT-licensed weights; led OpenRouter usage in Nov 2026.</div>
         </div>
       </div>
       <div class="trow-meta">
-        <span class="cost-vibe cost-low">Low</span>
+        <span class="cost-vibe cost-low">Ultra-low</span>
         <span class="open-badge">Open weights</span>
       </div>
     </div>
 
-    <!-- #11 Qwen3.8-Max -->
-    <div class="trow" data-tags="coding open">
+    <!-- #11 Gemini 4 Hydrogen -->
+    <div class="trow" data-tags="coding">
       <div class="rank-col"><span class="rank-num">11</span></div>
       <div class="trow-main">
         <div class="trow-left">
-          <div class="model-family">Alibaba Qwen</div>
-          <div class="model-name"><a href="https://qwen.ai/blog?id=qwen3.8" target="_blank" rel="noopener">Qwen3.8-Max</a></div>
-          <div class="model-flagship">Largest open-weight Qwen yet</div>
-          <span class="tier-badge tier-3">Tier 3 - Open-weight heavyweight</span>
-        </div>
-        <div class="trow-right">
-          <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Coding, multilingual work, and long multimodal tasks (text, image, video). The weights are public, but at 2.4T parameters most people will use the API.</div>
-        </div>
-      </div>
-      <div class="trow-meta">
-        <span class="cost-vibe cost-standard">Standard</span>
-        <span class="open-badge">Open weights</span>
-      </div>
-    </div>
-
-    <!-- #12 Gemini 3.8 Flash -->
-    <div class="trow" data-tags="coding cheap">
-      <div class="rank-col"><span class="rank-num">12</span></div>
-      <div class="trow-main">
-        <div class="trow-left">
           <div class="model-family">Google DeepMind</div>
-          <div class="model-name"><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" target="_blank" rel="noopener">Gemini 3.8 Flash</a></div>
-          <div class="model-flagship">Google's smartest Flash model</div>
+          <div class="model-name"><a href="https://aistudio.google.com/docs/models/gemini-4-hydrogen" target="_blank" rel="noopener">Gemini 4 Hydrogen</a></div>
+          <div class="model-flagship">Everyday coding and agents</div>
           <span class="tier-badge tier-2">Tier 2 - Best value Gemini</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Fast, low-cost coding agents and business workflows, with 1M-token context and image, video, and audio input. A strong default when Argon is more than you need.</div>
-        </div>
-      </div>
-      <div class="trow-meta">
-        <span class="cost-vibe cost-low">Low</span>
-        <span class="open-badge">Closed API</span>
-      </div>
-    </div>
-
-    <!-- #13 DeepSeek V4.1 Flash -->
-    <div class="trow" data-tags="coding cheap open">
-      <div class="rank-col"><span class="rank-num">13</span></div>
-      <div class="trow-main">
-        <div class="trow-left">
-          <div class="model-family">DeepSeek</div>
-          <div class="model-name"><a href="https://deepseek.com/en/news/deepseek-v4-1-flash/" target="_blank" rel="noopener">DeepSeek V4.1 Flash</a></div>
-          <div class="model-flagship">Open model at rock-bottom prices</div>
-          <span class="tier-badge tier-3">Tier 3 - Value disruptor</span>
-        </div>
-        <div class="trow-right">
-          <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">High-volume coding and agent work at very low cost, or self-hosting under the MIT license. Updated Oct 17, 2026, and it now replaces V4-Pro on DeepSeek's API.</div>
-        </div>
-      </div>
-      <div class="trow-meta">
-        <span class="cost-vibe cost-low">Ultra-low</span>
-        <span class="open-badge">Open weights</span>
-      </div>
-    </div>
-
-    <!-- #14 GPT-6.1 Terra -->
-    <div class="trow" data-tags="writing cheap">
-      <div class="rank-col"><span class="rank-num">14</span></div>
-      <div class="trow-main">
-        <div class="trow-left">
-          <div class="model-family">OpenAI</div>
-          <div class="model-name"><a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra" target="_blank" rel="noopener">GPT-6.1 Terra</a></div>
-          <div class="model-flagship">Fast mid-tier for computer use</div>
-          <span class="tier-badge tier-2">Tier 2 - Computer-use specialist</span>
-        </div>
-        <div class="trow-right">
-          <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Automating on-screen office work like reading forms and invoices, matching product photos, using apps, and drafting text. OpenAI says it finishes tasks over 3x faster than Astra or Sol.</div>
-        </div>
-      </div>
-      <div class="trow-meta">
-        <span class="cost-vibe cost-low">Low</span>
-        <span class="open-badge">Closed API</span>
-      </div>
-    </div>
-
-    <!-- #15 Muse Spark Open -->
-    <div class="trow" data-tags="coding open">
-      <div class="rank-col"><span class="rank-num">15</span></div>
-      <div class="trow-main">
-        <div class="trow-left">
-          <div class="model-family">Meta</div>
-          <div class="model-name"><a href="https://research.meta.ai/blog/muse-spark-open" target="_blank" rel="noopener">Muse Spark Open</a></div>
-          <div class="model-flagship">Top US-made open-weight model</div>
-          <span class="tier-badge tier-3">Tier 3 - Open-weight</span>
-        </div>
-        <div class="trow-right">
-          <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Teams that want a US-made open model for multimodal and coding work. It's weaker than Chinese open models on agent tasks, and the license limits commercial use and requires attribution.</div>
+          <div class="bestfor-mini">Google's everyday coding and agent model, available even on free plans. Strong mid-tier pick at $1.50/$7.50 and a natural partner for Carbon in multi-step workflows.</div>
         </div>
       </div>
       <div class="trow-meta">
         <span class="cost-vibe cost-standard">Standard</span>
-        <span class="open-badge">Open weights</span>
+        <span class="open-badge">Closed API</span>
       </div>
     </div>
 
-    <!-- #16 Mistral Large 4 -->
+    <!-- #12 Qwen4-Max -->
+    <div class="trow" data-tags="coding">
+      <div class="rank-col"><span class="rank-num">12</span></div>
+      <div class="trow-main">
+        <div class="trow-left">
+          <div class="model-family">Alibaba Qwen</div>
+          <div class="model-name"><a href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener">Qwen4-Max</a></div>
+          <div class="model-flagship">Alibaba's closed flagship</div>
+          <span class="tier-badge tier-2">Tier 2 - Emerging challenger</span>
+        </div>
+        <div class="trow-right">
+          <div class="bestfor-mini-label">Best for</div>
+          <div class="bestfor-mini">Alibaba's new flagship for coding, office and agent work at $1.50/$4.50. Unlike Qwen3.8-Max it has no open weights, and independent tests rank it outside the top tier.</div>
+        </div>
+      </div>
+      <div class="trow-meta">
+        <span class="cost-vibe cost-standard">Standard</span>
+        <span class="open-badge">Closed API</span>
+      </div>
+    </div>
+
+    <!-- #13 Mistral Large 4 -->
     <div class="trow" data-tags="coding cheap open">
-      <div class="rank-col"><span class="rank-num">16</span></div>
+      <div class="rank-col"><span class="rank-num">13</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">Mistral AI</div>
           <div class="model-name"><a href="https://docs.mistral.ai/models/mistral-large-4-0" target="_blank" rel="noopener">Mistral Large 4</a></div>
-          <div class="model-flagship">Europe's open frontier model</div>
-          <span class="tier-badge tier-3">Tier 3 - Open-weight specialist</span>
+          <div class="model-flagship">Europe's open-weight flagship</div>
+          <span class="tier-badge tier-3">Tier 3 - Open-weight</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Cybersecurity, coding agents, and EU-hosted or regulated deployments. Weights came out Oct 29, 2026. No one has independently checked Mistral's benchmark claims yet.</div>
+          <div class="bestfor-mini">Strongest open-weight model from outside China, good for coding agents, cyber defense and multilingual work. Self-host for data control or use the cheap API at $0.70/$2.10.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -567,19 +504,103 @@ footer a{color:var(--gold);text-decoration:none}
       </div>
     </div>
 
-    <!-- #17 Claude Haiku 5.5 -->
+    <!-- #14 Muse Spark Open -->
+    <div class="trow" data-tags="coding cheap open">
+      <div class="rank-col"><span class="rank-num">14</span></div>
+      <div class="trow-main">
+        <div class="trow-left">
+          <div class="model-family">Meta</div>
+          <div class="model-name"><a href="https://research.meta.ai/blog/muse-spark-open" target="_blank" rel="noopener">Muse Spark Open</a></div>
+          <div class="model-flagship">Open weights that run on a Mac</div>
+          <span class="tier-badge tier-3">Tier 3 - Open-weight</span>
+        </div>
+        <div class="trow-right">
+          <div class="bestfor-mini-label">Best for</div>
+          <div class="bestfor-mini">Meta's 816B open-weight model for coding and agents that can run locally on a high-end Mac Studio. Good for private deployments; the license has limited commercial terms.</div>
+        </div>
+      </div>
+      <div class="trow-meta">
+        <span class="cost-vibe cost-free">Free*</span>
+        <span class="open-badge">Open weights</span>
+      </div>
+    </div>
+
+    <!-- #15 GLM-5.4 -->
+    <div class="trow" data-tags="coding cheap">
+      <div class="rank-col"><span class="rank-num">15</span></div>
+      <div class="trow-main">
+        <div class="trow-left">
+          <div class="model-family">Z.ai</div>
+          <div class="model-name"><a href="https://docs.z.ai/guides/llm/glm-5.4" target="_blank" rel="noopener">GLM-5.4</a></div>
+          <div class="model-flagship">Loop-transformer coding model</div>
+          <span class="tier-badge tier-2">Tier 2 - Coding specialist</span>
+        </div>
+        <div class="trow-right">
+          <div class="bestfor-mini-label">Best for</div>
+          <div class="bestfor-mini">Z.ai's new coding specialist with vision and a 1M context. Only on the GLM Coding Plan for now, with no pay-per-token API or weights yet; GLM-5.3 is still the open-weight option.</div>
+        </div>
+      </div>
+      <div class="trow-meta">
+        <span class="cost-vibe cost-low">Low</span>
+        <span class="open-badge">Closed API</span>
+      </div>
+    </div>
+
+    <!-- #16 GPT-6.1 Terra -->
+    <div class="trow" data-tags="writing cheap">
+      <div class="rank-col"><span class="rank-num">16</span></div>
+      <div class="trow-main">
+        <div class="trow-left">
+          <div class="model-family">OpenAI</div>
+          <div class="model-name"><a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra" target="_blank" rel="noopener">GPT-6.1 Terra</a></div>
+          <div class="model-flagship">Visual reasoning and writing</div>
+          <span class="tier-badge tier-2">Tier 2 - Visual and writing specialist</span>
+        </div>
+        <div class="trow-right">
+          <div class="bestfor-mini-label">Best for</div>
+          <div class="bestfor-mini">OpenAI's fast pick for clear writing, reading charts and screenshots, and computer use at $1/$5. Use it when a task is visual or communication-heavy rather than deep reasoning.</div>
+        </div>
+      </div>
+      <div class="trow-meta">
+        <span class="cost-vibe cost-low">Low</span>
+        <span class="open-badge">Closed API</span>
+      </div>
+    </div>
+
+    <!-- #17 Gemini 3.8 Flash -->
     <div class="trow" data-tags="cheap">
       <div class="rank-col"><span class="rank-num">17</span></div>
       <div class="trow-main">
         <div class="trow-left">
-          <div class="model-family">Anthropic</div>
-          <div class="model-name"><a href="https://platform.claude.com/docs/en/models/haiku-5-5/overview" target="_blank" rel="noopener">Claude Haiku 5.5</a></div>
-          <div class="model-flagship">Anthropic's fastest, cheapest model</div>
+          <div class="model-family">Google DeepMind</div>
+          <div class="model-name"><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash" target="_blank" rel="noopener">Gemini 3.8 Flash</a></div>
+          <div class="model-flagship">Fast, low-cost Flash model</div>
           <span class="tier-badge tier-4">Tier 4 - Speed and cost leader</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Sorting, data extraction, routing, and helper steps for larger agents, at scale. It has a 1M-token context and adjustable effort. Prompts over 100K tokens cost 5x more.</div>
+          <div class="bestfor-mini">Google's fast, cheap workhorse for high-volume agents and coding at $0.75/$3.75. Note: the price doubles on Jan 1, 2027, and Gemini 4 has no Flash sibling yet.</div>
+        </div>
+      </div>
+      <div class="trow-meta">
+        <span class="cost-vibe cost-low">Low</span>
+        <span class="open-badge">Closed API</span>
+      </div>
+    </div>
+
+    <!-- #18 Claude Haiku 5.5 -->
+    <div class="trow" data-tags="cheap">
+      <div class="rank-col"><span class="rank-num">18</span></div>
+      <div class="trow-main">
+        <div class="trow-left">
+          <div class="model-family">Anthropic</div>
+          <div class="model-name"><a href="https://www.anthropic.com/claude/haiku" target="_blank" rel="noopener">Claude Haiku 5.5</a></div>
+          <div class="model-flagship">Fastest, cheapest Claude</div>
+          <span class="tier-badge tier-4">Tier 4 - Speed and cost leader</span>
+        </div>
+        <div class="trow-right">
+          <div class="bestfor-mini-label">Best for</div>
+          <div class="bestfor-mini">Anthropic's fastest, cheapest model for summaries, classification, routing and sub-agents, from $0.10/$0.50. Adjustable effort; best value on prompts under 100K tokens.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -588,9 +609,9 @@ footer a{color:var(--gold);text-decoration:none}
       </div>
     </div>
 
-    <!-- #18 GPT-6 Luna -->
+    <!-- #19 GPT-6 Luna -->
     <div class="trow" data-tags="cheap">
-      <div class="rank-col"><span class="rank-num">18</span></div>
+      <div class="rank-col"><span class="rank-num">19</span></div>
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">OpenAI</div>
@@ -600,28 +621,7 @@ footer a{color:var(--gold);text-decoration:none}
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">High-volume tagging, data extraction, and quick answers at $0.10/$0.50. It's becoming the free ChatGPT model, but some accounts still get GPT-5.6 Luna.</div>
-        </div>
-      </div>
-      <div class="trow-meta">
-        <span class="cost-vibe cost-low">Ultra-low</span>
-        <span class="open-badge">Closed API</span>
-      </div>
-    </div>
-
-    <!-- #19 Gemini 3.5 Flash-Lite -->
-    <div class="trow" data-tags="cheap">
-      <div class="rank-col"><span class="rank-num">19</span></div>
-      <div class="trow-main">
-        <div class="trow-left">
-          <div class="model-family">Google DeepMind</div>
-          <div class="model-name"><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite" target="_blank" rel="noopener">Gemini 3.5 Flash-Lite</a></div>
-          <div class="model-flagship">Google's fastest low-cost model</div>
-          <span class="tier-badge tier-4">Tier 4 - Speed and cost leader</span>
-        </div>
-        <div class="trow-right">
-          <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Document parsing, translation, and small helper steps in agent workflows, where speed and cost matter more than depth. Accepts text, images, video, audio, and PDFs.</div>
+          <div class="bestfor-mini">OpenAI's cheapest model at $0.10/$0.50 for extraction, classification and repeatable automations. Also the default model for ChatGPT Free and Go users.</div>
         </div>
       </div>
       <div class="trow-meta">
@@ -636,17 +636,17 @@ footer a{color:var(--gold);text-decoration:none}
       <div class="trow-main">
         <div class="trow-left">
           <div class="model-family">Cohere</div>
-          <div class="model-name"><a href="https://docs.cohere.com/docs/command-a-plus" target="_blank" rel="noopener">Command A+</a></div>
-          <div class="model-flagship">Open model for business search</div>
-          <span class="tier-badge tier-3">Tier 3 - Enterprise specialist</span>
+          <div class="model-name"><a href="https://cohere.com/blog/command-a-plus" target="_blank" rel="noopener">Command A+</a></div>
+          <div class="model-flagship">Open enterprise RAG model</div>
+          <span class="tier-badge tier-3">Tier 3 - Enterprise open-weight</span>
         </div>
         <div class="trow-right">
           <div class="bestfor-mini-label">Best for</div>
-          <div class="bestfor-mini">Private, self-hosted business assistants that search company documents and cite sources, in 48 languages. Runs on two H100 GPUs. It's not a frontier model in raw ability.</div>
+          <div class="bestfor-mini">Enterprise-friendly open model (Apache 2.0) for private document search with citations, agents and 48 languages. Runs on two H100s; weaker than frontier models on hard reasoning.</div>
         </div>
       </div>
       <div class="trow-meta">
-        <span class="cost-vibe cost-low">Low</span>
+        <span class="cost-vibe cost-free">Free*</span>
         <span class="open-badge">Open weights</span>
       </div>
     </div>

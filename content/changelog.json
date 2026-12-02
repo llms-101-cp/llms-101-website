@@ -604,5 +604,15 @@
         "url": "/models.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "items": [
+      {
+        "area": "Tracker",
+        "text": "Monthly Model Tracker updated — top models include Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Carbon and 17 more.",
+        "url": "/tracker"
+      }
+    ]
   }
 ]
