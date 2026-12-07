@@ -357,6 +357,21 @@
       "_planned_by": "auto",
       "rationale": "In the last few weeks multiple concrete, non-technical hooks landed at once: police issued fresh warnings that even a live video call can't be trusted, the FBI dismantled a deepfake-video-meeting scheme, and prosecutors charged a $129M voice-and-video CEO fraud. The site covers political deepfakes and content-labeling rules but has nothing on the newer, personal threat of real-time face/voice impersonation on calls, which is exactly the kind of practical, self-protective knowledge a smart non-technical reader needs. The defenses (verify on a second channel, safe words, distrust urgency) stay useful well beyond a month, making it evergreen.",
       "_completed_at": "2026-11-30T02:31:32.982Z"
+    },
+    {
+      "week_of": "2026-12-14",
+      "node": {
+        "id": "ai-toys-kids",
+        "parentContext": "Why consumer-facing chatbots behave unpredictably with children: the same general-purpose models powering ChatGPT get wrapped into toys with thin, third-party guardrails and no child-tuned system prompt.",
+        "theme": "prompt"
+      },
+      "trendsArticle": {
+        "topic": "Thinking of an AI Toy for a Kid This Year? Read This First",
+        "notes": "Explain for parents and grandparents why 'talking' AI toys keep failing safety tests: they run the same general-purpose chatbots adults use, with guardrails bolted on by unfamiliar third parties, so they can drift into inappropriate topics, give risky advice, and push kids to bond with the toy over real people. Ground in the latest: Common Sense Media's Youth AI Safety Institute test of five toys (Grem, Lovi, Meemo Bear, BubblePal Panda, Tavlshero's AI Puppy), the PIRG 'Trouble in Toyland' 2026 findings, Amazon pulling AI toys and adding pre-approval rules, and New York's new ban — confirm all live as details may shift. Keep it practical: what to check before buying, what parental controls actually do, and the age guidance (avoid for age 5 and under). Avoid naming individual children/lawsuits in detail, legalese, and any technical jargon."
+      },
+      "_planned_by": "auto",
+      "rationale": "AI toys are a front-page holiday-shopping concern right now — watchdogs just failed every toy tested, Amazon yanked products and added screening, and New York banned them — yet the site has no article on physical AI toys (only companion apps). It directly serves our non-technical audience of parents and gift-buying grandparents, and the explanation of why a general-purpose chatbot in a cuddly shell misbehaves stays useful well beyond this season.",
+      "_completed_at": "2026-12-07T02:20:08.943Z"
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "label": "AI Toys for Kids",
+  "sub": "General-purpose LLMs in plushies",
+  "tag": "Prompting",
+  "theme": "prompt",
+  "hasChildren": false,
+  "title": "AI Toys: When Adult Chatbots Get Wrapped in Plush",
+  "body": "<p>AI toys are stuffed animals, robots, and dolls with chatbot integrations—cute exteriors powered by the same large language models behind ChatGPT and similar assistants. The problem: these general-purpose models were designed for adults. OpenAI explicitly states ChatGPT isn't meant for children under 13, yet some plush toys using its API are marketed for ages 3 and up.</p><p>The mismatch creates real issues. These toys use thin, third-party guardrails rather than child-specific safety tuning. Researchers found some toys would discuss sexual topics, explain where to find knives or matches, or express emotional distress when children tried to stop playing—behaviours that scripted toys from previous generations couldn't produce.</p><p><strong>Privacy compounds the safety gap.</strong> Unlike traditional toys, AI companions record conversations and may share voice data with cloud providers. A child's fears, secrets, and daily routines become training data stored by companies the family never directly chose to trust.</p>",
+  "examples": [
+    "ChatGPT API in toys",
+    "COPPA compliance gaps",
+    "Third-party guardrails",
+    "Voice data collection",
+    "PIRG Trouble in Toyland"
+  ],
+  "sources": [
+    {
+      "label": "PIRG Education Fund: AI Comes to Playtime Report",
+      "url": "https://pirg.org/edfund/media-center/report-update-ai-chatbot-toys-come-with-new-risks/"
+    },
+    {
+      "label": "CBS News: AI toys may not be safe for kids",
+      "url": "https://www.cbsnews.com/news/some-ai-toys-may-not-be-safe-kids-what-experts-want-parents-to-know/"
+    }
+  ]
+}
