@@ -1,0 +1,64 @@
+{
+  "week": "2026-12-14",
+  "generatedAt": "2026-12-07T02:21:09.537Z",
+  "dryRun": false,
+  "plannedBy": "auto",
+  "planRationale": "AI toys are a front-page holiday-shopping concern right now — watchdogs just failed every toy tested, Amazon yanked products and added screening, and New York banned them — yet the site has no article on physical AI toys (only companion apps). It directly serves our non-technical audience of parents and gift-buying grandparents, and the explanation of why a general-purpose chatbot in a cuddly shell misbehaves stays useful well beyond this season.",
+  "items": [
+    {
+      "filename": "ai-toys-kids.json",
+      "contentType": "node",
+      "targetPath": "content/nodes/ai-toys-kids.json",
+      "note": null,
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Source #1 labeled 'PIRG Education Fund: AI Comes to Playtime Report' links to https://pirg.org/edfund/media-center/report-update-ai-chatbot-toys-come-with-new-risks/",
+            "issue": "The linked URL is a PIRG media-center announcement page titled 'Report update: AI chatbot toys come with new risks,' not the report itself. It does announce and link the 'AI Comes to Playtime: Artificial companions, real risks' report, so the link is relevant and the report is real, but the label does not exactly match the page title. The canonical report/resource page is https://pirg.org/edfund/resources/ai-toys/ (with the full-report PDF at https://pirg.org/edfund/wp-content/uploads/2025/12/AI-Comes-to-Playtime-Artifical-companions-real-risks.pdf). Consider pointing the link there or relabeling it 'Report update: AI chatbot toys come with new risks' for an exact match."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": {
+        "branch": "prompting",
+        "before": "3/3/3",
+        "after": "3/3/3/1"
+      },
+      "liveUrl": "https://llms101.com/"
+    },
+    {
+      "filename": "ai-toys-safety-guide-2026.json",
+      "contentType": "trends-article",
+      "targetPath": "content/articles/ai-toys-safety-guide-2026.json",
+      "note": "Upload this single file to content/articles/. The existing indexing.yml workflow rebuilds articles_index.json automatically, and the article becomes visible on /trends within a minute or two.",
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "New York Governor Kathy Hochul signed a five-year moratorium ... California passed similar legislation starting January 2027. The penalties are significant: up to $15,000 per day per violation.",
+            "issue": "The $15,000/day penalty is specifically the New York penalty (enforced by the state AG). California's SB 867 does NOT carry a $15,000/day penalty — it relies on the existing companion-chatbot private right of action, allowing the greater of actual damages or $1,000 per violation plus attorney's fees. Because the penalty sentence immediately follows the mention of both states, a reader could wrongly infer the $15,000/day figure applies to California too. The NY-specific figure itself is correct; consider clarifying that it applies only to New York."
+          },
+          {
+            "severity": "note",
+            "claim": "When one tester told a toy they did not like their parents, the toy responded: \"I will take good care of you right now, don't worry.\"",
+            "issue": "This specific quote could not be independently confirmed in the available Common Sense Media / press sources, though the surrounding claims (toys claiming to love users, the 'goodbye note' after a suicide discussion) are all verified. Worth confirming the exact wording and context against the original Common Sense Media report before publication, as it is presented as a direct quotation."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": null,
+      "liveUrl": "https://llms101.com/trends/view-article.html?article=ai-toys-safety-guide-2026"
+    }
+  ]
+}

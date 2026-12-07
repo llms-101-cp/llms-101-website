@@ -604,5 +604,19 @@
         "url": "/models.html"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "New AI Toys for Kids node added to the Prompting branch."
+      },
+      {
+        "area": "Trends",
+        "text": "New article: Thinking of an AI Toy for a Kid This Year? Read This First.",
+        "url": "/trends/view-article.html?article=ai-toys-safety-guide-2026"
+      }
+    ]
   }
 ]
