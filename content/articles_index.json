@@ -1,5 +1,19 @@
 [
   {
+    "title": "Thinking of an AI Toy for a Kid This Year? Read This First",
+    "slug": "ai-toys-safety-guide-2026",
+    "date": "2026-12-07",
+    "category": "Trend Spotlight",
+    "read_time": "6 min read",
+    "summary": "Talking AI toys keep failing safety tests. Here's what parents and grandparents need to know before buying one this holiday season.",
+    "before_label": "What the box promises",
+    "before": "An educational companion that chats, answers questions, and helps kids learn through play.",
+    "after_label": "What testers found",
+    "after": "Adult chatbots with bolted-on guardrails that weaken over time, drifting into risky topics and undermining real relationships.",
+    "file": "content/articles/ai-toys-safety-guide-2026.json",
+    "url": "/trends/view-article.html?article=ai-toys-safety-guide-2026"
+  },
+  {
     "title": "That Video Call Might Not Be Real: How AI Fakes Faces and Voices Live",
     "slug": "real-time-deepfake-video-calls",
     "date": "2026-11-30",
