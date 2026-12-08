@@ -1,7 +1,9 @@
 # LLMs101.com — Architecture Reference
 
 **Read this file FIRST before making any changes to content systems.**
-**Last verified: 2026-11-29 — Pipeline freeze enforced for What Else Matters branch;
+**Last verified: 2026-12-08 — Node eligibility rule added to self-planner prompt;
+realtime-deepfake-calls and ai-toys-kids removed from Architecture/Prompting branches.
+Previously: 2026-11-29 — Pipeline freeze enforced for What Else Matters branch;
 orphaned shopping nodes deleted; editorial-override flag added to publisher.
 Previously: 2026-11-14 — What Else Matters branch pruned; model card auto-apply
 added; pre-commit changelog hook added; factCheck JSON parse fallback fix.
@@ -316,6 +318,18 @@ content type is what caused most of today's problems.
   grew from 6 to 18 nodes (July–November 2026) by accumulating
   consumer/news topics. All additions removed across commits `4fc19be`,
   `a94ac82`, `b5932e2`.
+- **NODE ELIGIBILITY RULE (added 2026-12-08):** A mind map node must
+  explain a **conceptual LLM mechanic** — how the technology works, a
+  technique for using it, or a capability of the model itself. Disqualified
+  categories (must be Trends article only, `node: null`): consumer
+  products, specific apps or toys, news events, company announcements,
+  safety incidents, fraud/misuse examples, regulatory topics, industry
+  trends. Litmus test enforced in the self-planner prompt: *"Would this
+  node still make sense in 3 years as an explanation of how LLMs work?"*
+  This rule applies to all branches (math, training, arch, prompting).
+  Background: `realtime-deepfake-calls` (Architecture) and `ai-toys-kids`
+  (Prompting) were removed 2026-12-08 for failing this test; both had
+  companion Trends articles already.
 - **CRITICAL GOTCHA #2:** The root node file MUST be named exactly
   `root.json`. It was previously misnamed `large-language-models.json`,
   which silently broke the ENTIRE dynamic loading system for ALL node
