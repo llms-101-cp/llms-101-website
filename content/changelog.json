@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "Removed AI Toys for Kids node from the Prompting branch — a consumer product topic, not an LLM mechanic. The pipeline self-planner prompt now requires all mind map nodes to explain a conceptual LLM mechanic; product, news, and consumer topics must be Trends articles only."
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "items": [
       {

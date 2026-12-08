@@ -237,9 +237,16 @@ ${coverage.recentCompleted.map(w => `- node: ${w.nodeId ?? '—'} | article: ${w
 VALID node.theme VALUES and the map branch each one targets:
 ${Object.entries(THEME_TO_TREE_BRANCH).map(([t, b]) => `- "${t}" → TREE.${b}`).join('\n')}
 
-NOTE: the "What Else Matters" branch (TREE.themes) is FROZEN and not listed above.
-Do NOT assign theme "theme". If a topic would belong there, set node to null and
-publish only the article.
+MIND MAP NODE RULES — read carefully before deciding whether to include a node:
+- A node must explain a CONCEPTUAL LLM MECHANIC — how the technology works, a
+  technique for using it, or a capability of the model itself.
+- Do NOT create a node for: consumer products, news events, specific apps or toys,
+  company announcements, industry trends, safety incidents, or regulatory topics.
+  These belong in the Trends article only — set node to null.
+- Ask yourself: "Would this node still make sense in 3 years as an explanation of
+  how LLMs work?" If no, it is an article topic, not a node.
+- The "What Else Matters" branch (TREE.themes) is FROZEN — do NOT assign theme
+  "theme". If a topic would belong there, set node to null.
 
 Return ONLY valid JSON, no markdown fences, in exactly this shape (omit
 "node" entirely — set it to null — if no sensible new map node exists for
