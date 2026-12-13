@@ -1,5 +1,19 @@
 [
   {
+    "title": "Are Chinese AI Models Falling Behind? A Viral Chart, Fact-Checked",
+    "slug": "chinese-ai-models-falling-behind-fact-check",
+    "date": "2026-12-13",
+    "category": "Trend Spotlight",
+    "read_time": "6 min read",
+    "summary": "A viral leaderboard says China's AI models have dropped out of the top 10. The gap is real, but the chart leaves out a benchmark change, a weighting choice, and the cost and open-weight story.",
+    "before_label": "What the chart shows",
+    "before": "Chinese models stuck at 15th and 16th, 14 points behind the leader, with none in the top 10.",
+    "after_label": "What the fuller picture shows",
+    "after": "A gap of several months that has held steady all year, exaggerated by a new agentic-heavy benchmark and crowding from US model variants, with Chinese labs still leading on open weights and cost.",
+    "file": "content/articles/chinese-ai-models-falling-behind-fact-check.json",
+    "url": "/trends/view-article.html?article=chinese-ai-models-falling-behind-fact-check"
+  },
+  {
     "title": "Thinking of an AI Toy for a Kid This Year? Read This First",
     "slug": "ai-toys-safety-guide-2026",
     "date": "2026-12-07",
