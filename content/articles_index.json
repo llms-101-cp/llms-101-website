@@ -1,5 +1,19 @@
 [
   {
+    "title": "AI Can Now Watch and Listen, Not Just Read",
+    "slug": "native-video-audio-ai-models",
+    "date": "2026-12-14",
+    "category": "Trend Spotlight",
+    "read_time": "5 min read",
+    "summary": "The newest AI models process video and audio directly - catching tone, timing, and background sounds that transcripts miss. Here is what that means in practice.",
+    "before_label": "The old way",
+    "before": "AI converted your video to still frames and your audio to a transcript, then read the text. Tone, timing, and background sounds got lost.",
+    "after_label": "What is shipping now",
+    "after": "Models like GPT-6.3 Astra and Gemini take in sound and motion directly, so they catch who is speaking, how they sound, and what is happening in the scene.",
+    "file": "content/articles/native-video-audio-ai-models.json",
+    "url": "/trends/view-article.html?article=native-video-audio-ai-models"
+  },
+  {
     "title": "Are Chinese AI Models Falling Behind? A Viral Chart, Fact-Checked",
     "slug": "chinese-ai-models-falling-behind-fact-check",
     "date": "2026-12-13",
