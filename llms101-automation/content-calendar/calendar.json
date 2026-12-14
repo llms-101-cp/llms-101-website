@@ -372,6 +372,21 @@
       "_planned_by": "auto",
       "rationale": "AI toys are a front-page holiday-shopping concern right now — watchdogs just failed every toy tested, Amazon yanked products and added screening, and New York banned them — yet the site has no article on physical AI toys (only companion apps). It directly serves our non-technical audience of parents and gift-buying grandparents, and the explanation of why a general-purpose chatbot in a cuddly shell misbehaves stays useful well beyond this season.",
       "_completed_at": "2026-12-07T02:20:08.943Z"
+    },
+    {
+      "week_of": "2026-12-21",
+      "node": {
+        "id": "native-multimodal",
+        "parentContext": "Joins the Architecture branch alongside multimodal/dense/moe — explains how a model can take in sound and video directly, as tokens, instead of first converting them to transcripts and still frames",
+        "theme": "arch"
+      },
+      "trendsArticle": {
+        "topic": "AI Can Now Watch and Listen, Not Just Read: What 'Native' Video and Audio Mean for You",
+        "notes": "Angle: the newest flagship models no longer convert your video into still frames and your audio into a transcript before 'understanding' it — they take in sound and motion directly, so they can catch tone of voice, background noise, timing, and who's speaking. Tie it to the Dec 11 GPT-6.3 Astra launch as the concrete news hook, but keep the explainer evergreen (Gemini already did native audio/video, so this is an industry direction, not one company). Ground via live search: which consumer products actually expose this (ChatGPT/Codex uploads), the practical payoff (ask questions about a recorded meeting, a how-to video, a baby monitor clip) and the honest limits/cost. Also mention the companion 'persistent mode' idea — AI that keeps working on one task for up to a day — but keep it secondary. AVOID: deep benchmark/token/pricing tables, developer API syntax, and hype about 'AGI.' AVOID over-focusing on one company; frame as a capability shift."
+      },
+      "_planned_by": "auto",
+      "rationale": "Non-technical readers are being handed AI that can watch a video or listen to a recording and answer questions about it — a tangible everyday capability that just shipped in the Dec 11 GPT-6.3 Astra release and already exists in Gemini. The site explains multimodality and agents broadly but never the mechanic of 'native' perception, which will still be worth reading in a month as the whole industry moves this way. It's distinct from the site's existing voice/vision and agent articles because it explains the how, not a product or incident.",
+      "_completed_at": "2026-12-14T09:24:21.266Z"
     }
   ]
 }

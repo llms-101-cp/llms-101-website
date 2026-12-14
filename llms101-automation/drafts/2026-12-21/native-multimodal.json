@@ -1,0 +1,27 @@
+{
+  "label": "Native Multimodal",
+  "sub": "Audio & video as direct tokens",
+  "tag": "Architecture",
+  "theme": "arch",
+  "hasChildren": false,
+  "title": "Native Multimodal: Processing Sound and Video Directly",
+  "body": "<p><strong>Native multimodal</strong> means a model that processes text, images, audio, and video through the same neural network from the start—not by bolting separate tools together. Instead of converting a voice question to text first, or extracting still frames from video, the model receives raw audio waves and video frames directly as tokens alongside any text.</p><p>The key mechanism is <strong>unified tokenization</strong>: text uses standard word-piece tokens, images are split into patches, audio is encoded per frame or segment, and video combines spatial patches with timestamps. All these tokens land in one long sequence, and the same self-attention layers process them together. This lets the model spot connections across modalities—like matching a speaker's lip movements to their words—without needing a separate alignment step.</p><p>Why does this matter? Pipeline approaches lose information at every handoff. Native multimodal models like GPT-4o and Gemini can respond to voice in real time, understand what's happening in a video clip, and generate more coherent answers because every modality informs the others directly inside one unified system.</p>",
+  "examples": [
+    "GPT-4o",
+    "Gemini",
+    "Unified tokenization",
+    "Audio tokens",
+    "Video patches",
+    "Real-time voice"
+  ],
+  "sources": [
+    {
+      "label": "Gemini: A Family of Highly Capable Multimodal Models (Google DeepMind)",
+      "url": "https://arxiv.org/abs/2312.11805"
+    },
+    {
+      "label": "GPT-4o System Card (OpenAI)",
+      "url": "https://cdn.openai.com/gpt-4o-system-card.pdf"
+    }
+  ]
+}
