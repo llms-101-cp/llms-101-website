@@ -1,0 +1,64 @@
+{
+  "week": "2026-12-21",
+  "generatedAt": "2026-12-14T09:25:15.374Z",
+  "dryRun": false,
+  "plannedBy": "auto",
+  "planRationale": "Non-technical readers are being handed AI that can watch a video or listen to a recording and answer questions about it — a tangible everyday capability that just shipped in the Dec 11 GPT-6.3 Astra release and already exists in Gemini. The site explains multimodality and agents broadly but never the mechanic of 'native' perception, which will still be worth reading in a month as the whole industry moves this way. It's distinct from the site's existing voice/vision and agent articles because it explains the how, not a product or incident.",
+  "items": [
+    {
+      "filename": "native-multimodal.json",
+      "contentType": "node",
+      "targetPath": "content/nodes/native-multimodal.json",
+      "note": null,
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Native multimodal models like GPT-4o and Gemini can respond to voice in real time...",
+            "issue": "GPT-4o is now a legacy/superseded model: OpenAI retired it from ChatGPT on February 13, 2026, and its current flagship line is GPT-5.x (GPT-5.2 and later). The content uses GPT-4o only as an illustrative example of the native-multimodal concept (not as the 'current' or 'flagship' model), and that technical/historical claim remains accurate, so this is not blocking. However, the present-tense 'can respond to voice in real time' framing for GPT-4o reads as if it were a current model. Consider adding a current example (e.g., GPT-5.x, or a current Gemini 4 model) or framing GPT-4o historically to keep the node from aging poorly."
+          },
+          {
+            "severity": "note",
+            "claim": "Gemini (as a native multimodal example)",
+            "issue": "'Gemini' as an unqualified product line is still current (the live family as of Dec 2026 is Gemini 4, e.g. Gemini 4 Carbon/Neon/Hydrogen, plus a real-time Gemini 4 Live audio model). No correction needed since no specific stale version is named, but note that the cited source (arXiv:2312.11805) describes the original Gemini 1.0 generation from December 2023, which is now several generations old. The paper link is valid and correctly labeled; it is simply dated relative to the current lineup."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": {
+        "branch": "arch",
+        "before": "3/3/2",
+        "after": "3/3/3"
+      },
+      "liveUrl": "https://llms101.com/"
+    },
+    {
+      "filename": "native-video-audio-ai-models.json",
+      "contentType": "trends-article",
+      "targetPath": "content/articles/native-video-audio-ai-models.json",
+      "note": "Upload this single file to content/articles/. The existing indexing.yml workflow rebuilds articles_index.json automatically, and the article becomes visible on /trends within a minute or two.",
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "file size limits (typically 512 MB), supported formats (MP4, WebM, common codecs)",
+            "issue": "The specific 512 MB limit and exact format list could not be confirmed against OpenAI's official documentation in the search results. The claim is hedged ('typically') and low-stakes, so it is non-blocking, but ideally it should be sourced to OpenAI's upload-limits page before publication, as these values can vary by surface (ChatGPT vs. API) and change over time."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": null,
+      "liveUrl": "https://llms101.com/trends/view-article.html?article=native-video-audio-ai-models"
+    }
+  ]
+}

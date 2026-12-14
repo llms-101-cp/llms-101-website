@@ -637,5 +637,19 @@
         "url": "/trends/view-article.html?article=chinese-ai-models-falling-behind-fact-check"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "New Native Multimodal node added to the Architectures branch."
+      },
+      {
+        "area": "Trends",
+        "text": "New article: AI Can Now Watch and Listen, Not Just Read.",
+        "url": "/trends/view-article.html?article=native-video-audio-ai-models"
+      }
+    ]
   }
 ]
