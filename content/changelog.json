@@ -651,5 +651,19 @@
         "url": "/trends/view-article.html?article=native-video-audio-ai-models"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "New Hallucination node added to the Architectures branch."
+      },
+      {
+        "area": "Trends",
+        "text": "New article: Should You Ask ChatGPT for Medical Advice? Recent Events Say Be Careful.",
+        "url": "/trends/view-article.html?article=chatgpt-medical-advice-safety"
+      }
+    ]
   }
 ]

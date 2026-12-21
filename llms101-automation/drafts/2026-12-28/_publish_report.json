@@ -1,0 +1,64 @@
+{
+  "week": "2026-12-28",
+  "generatedAt": "2026-12-21T00:17:04.466Z",
+  "dryRun": false,
+  "plannedBy": "auto",
+  "planRationale": "Nearly a third of US adults already ask AI chatbots health questions, and a dense cluster of mid-December 2026 news (the Gallup survey, the medical-board regulation push, a wrongful-death lawsuit, and a drug-ad-bias study) makes this urgent and concrete for non-technical readers right now. The core takeaway — a chatbot can be fluently, confidently wrong because it generates plausible text rather than checked facts — is evergreen and will matter just as much in a month. It also fills a real gap: the site has no node explaining hallucination, the single most important thing a beginner needs to understand about trusting any AI answer.",
+  "items": [
+    {
+      "filename": "hallucination.json",
+      "contentType": "node",
+      "targetPath": "content/nodes/hallucination.json",
+      "note": null,
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Source labeled \"Survey on Hallucination in Large Language Models (ACM Computing Surveys, 2024)\" at https://dl.acm.org/doi/10.1145/3703155",
+            "issue": "The DOI, title, and link are correct and the paper exists, but the venue and year in the label are inaccurate. The paper (Huang et al.) was published in ACM Transactions on Information Systems (TOIS), Vol. 43, Issue 2, January 2025 — not ACM Computing Surveys, and the formal publication year is 2025 (arXiv preprint was 2023/2024). Note: ACM Computing Surveys is a different journal that does host a related but distinct work (Ji et al., 'Survey of Hallucination in Natural Language Generation', ACM Comput. Surv. 55, 2023), so the mislabeled venue could cause confusion. Recommend correcting label to 'ACM Transactions on Information Systems, 2025'."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": {
+        "branch": "arch",
+        "before": "3/3/3",
+        "after": "3/3/3/1"
+      },
+      "liveUrl": "https://llms101.com/"
+    },
+    {
+      "filename": "chatgpt-medical-advice-safety.json",
+      "contentType": "trends-article",
+      "targetPath": "content/articles/chatgpt-medical-advice-safety.json",
+      "note": "Upload this single file to content/articles/. The existing indexing.yml workflow rebuilds articles_index.json automatically, and the article becomes visible on /trends within a minute or two.",
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "The FSMB draft recommendations '...explicitly exclude general-purpose chatbots that patients consult on their own.'",
+            "issue": "Substantively correct — the FSMB draft's scope does not cover general-purpose consumer chatbots. Minor nuance: reporting characterizes these as 'unaddressed and flagged for further study' rather than an explicit carve-out/exclusion. The article's framing is defensible and not misleading, but 'explicitly exclude' slightly overstates how the draft handles them."
+          },
+          {
+            "severity": "note",
+            "claim": "The FSMB draft suggests that 'whenever an AI tool engages in assisting in delivery of care, it's the practice of medicine.'",
+            "issue": "The quote is accurate verbatim, but it was a statement by FSMB CEO Hank Chaudhry to Axios characterizing the draft's thesis, not necessarily a sentence quoted from the draft document itself. The article attributes it to 'the draft,' which is a slight sourcing imprecision; the substance accurately reflects the draft's position."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": null,
+      "liveUrl": "https://llms101.com/trends/view-article.html?article=chatgpt-medical-advice-safety"
+    }
+  ]
+}
