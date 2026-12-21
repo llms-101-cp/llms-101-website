@@ -1,5 +1,19 @@
 [
   {
+    "title": "Should You Ask ChatGPT for Medical Advice? Recent Events Say Be Careful",
+    "slug": "chatgpt-medical-advice-safety",
+    "date": "2026-12-21",
+    "category": "Trend Spotlight",
+    "read_time": "5 min read",
+    "summary": "About a third of US adults now use AI chatbots for health questions. Recent lawsuits, studies, and regulatory moves show why that requires caution.",
+    "before_label": "What many assume",
+    "before": "ChatGPT sounds confident and knowledgeable, so its medical answers must be reliable and well-sourced.",
+    "after_label": "The reality",
+    "after": "Chatbots predict plausible text, not verified truth. They can be wrong while sounding completely sure of themselves.",
+    "file": "content/articles/chatgpt-medical-advice-safety.json",
+    "url": "/trends/view-article.html?article=chatgpt-medical-advice-safety"
+  },
+  {
     "title": "AI Can Now Watch and Listen, Not Just Read",
     "slug": "native-video-audio-ai-models",
     "date": "2026-12-14",
