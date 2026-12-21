@@ -1,0 +1,27 @@
+{
+  "label": "Hallucination",
+  "sub": "Confident but incorrect outputs",
+  "tag": "Architecture",
+  "theme": "arch",
+  "hasChildren": false,
+  "title": "Hallucination: Why LLMs Can Sound Certain While Being Wrong",
+  "body": "<p><strong>Hallucination</strong> is when an LLM produces text that sounds fluent and confident but is factually incorrect, internally inconsistent, or entirely made up. The model might cite a nonexistent study, invent a historical date, or describe a product feature that doesn't exist — all while maintaining the same assured tone it uses for accurate information.</p><p>This happens because LLMs are trained to predict plausible next tokens, not to verify truth. The auto-regressive design prioritizes generating statistically likely sequences based on patterns in training data, rather than checking facts against reality. When the model encounters gaps in its knowledge or ambiguous prompts, it fills them with the most probable completion — which may be wrong. Training data quality, outdated information, and the model's inability to distinguish what it \"knows\" from what it's guessing all contribute.</p><p>Some researchers argue hallucination isn't just a bug to fix but an inherent feature of how these systems work. This matters enormously for real-world use: an LLM deployed in medicine, law, or finance can produce plausible-sounding misinformation with serious consequences.</p>",
+  "examples": [
+    "Factual errors",
+    "Fabricated citations",
+    "Retrieval-Augmented Generation (RAG)",
+    "Chain-of-Verification",
+    "SelfCheckGPT",
+    "Grounding mechanisms"
+  ],
+  "sources": [
+    {
+      "label": "Survey on Hallucination in Large Language Models (ACM Computing Surveys, 2024)",
+      "url": "https://dl.acm.org/doi/10.1145/3703155"
+    },
+    {
+      "label": "Hallucination is Inevitable: An Innate Limitation of LLMs (Xu et al., 2024)",
+      "url": "https://arxiv.org/abs/2401.11817"
+    }
+  ]
+}

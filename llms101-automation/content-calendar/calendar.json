@@ -387,6 +387,21 @@
       "_planned_by": "auto",
       "rationale": "Non-technical readers are being handed AI that can watch a video or listen to a recording and answer questions about it — a tangible everyday capability that just shipped in the Dec 11 GPT-6.3 Astra release and already exists in Gemini. The site explains multimodality and agents broadly but never the mechanic of 'native' perception, which will still be worth reading in a month as the whole industry moves this way. It's distinct from the site's existing voice/vision and agent articles because it explains the how, not a product or incident.",
       "_completed_at": "2026-12-14T09:24:21.266Z"
+    },
+    {
+      "week_of": "2026-12-28",
+      "node": {
+        "id": "hallucination",
+        "parentContext": "How the model works (TREE.arch) — alongside dense/MoE and reasoning, a core behavior of the model itself: why an LLM can produce fluent, confident answers that are simply false.",
+        "theme": "arch"
+      },
+      "trendsArticle": {
+        "topic": "Should You Ask ChatGPT for Medical Advice? What Just Happened Says Be Careful",
+        "notes": "Angle: a plain-language safety guide for the ~1 in 3 adults now using AI chatbots for health questions, pegged to a cluster of mid-December 2026 developments. Ground via live search: the West Health-Gallup survey (Dec 17) showing ~31% of US adults use AI tools like ChatGPT for health questions; the UCSF/BMC Medicine finding on educational-chatbot use (use for the broader 'AI isn't a substitute for learning/thinking' caution, but be explicit it's observational and can't prove causation); the Federation of State Medical Boards draft recommendations and FDA/'practice of medicine' regulation debate (Dec 17); the OpenAI lawsuit over Bowen Wan stopping seizure medication; and the late-November study showing drug ads can sway chatbot recommendations. Tie the WHY to the new 'hallucination' node: chatbots sound equally confident whether right or wrong because they predict plausible text, not verified truth. Give readers concrete rules (never change a prescription on a chatbot's say-so; no general chatbot is FDA-cleared as a medical device; use it to understand terms, not to diagnose). AVOID: giving any actual medical advice, naming specific drugs as recommendations, alarmism, or implying the UCSF study proves AI lowers intelligence. Keep it 'use it wisely,' not 'never use it.'"
+      },
+      "_planned_by": "auto",
+      "rationale": "Nearly a third of US adults already ask AI chatbots health questions, and a dense cluster of mid-December 2026 news (the Gallup survey, the medical-board regulation push, a wrongful-death lawsuit, and a drug-ad-bias study) makes this urgent and concrete for non-technical readers right now. The core takeaway — a chatbot can be fluently, confidently wrong because it generates plausible text rather than checked facts — is evergreen and will matter just as much in a month. It also fills a real gap: the site has no node explaining hallucination, the single most important thing a beginner needs to understand about trusting any AI answer.",
+      "_completed_at": "2026-12-21T00:16:12.530Z"
     }
   ]
 }
