@@ -1,0 +1,27 @@
+{
+  "label": "AI Notetakers",
+  "sub": "Speech to text, summaries, action items",
+  "tag": "Prompting",
+  "theme": "prompt",
+  "hasChildren": false,
+  "title": "AI Notetakers: From Audio to Action Items",
+  "body": "<p>An <strong>AI notetaker</strong> is a tool that records meetings, transcribes speech to text, and uses an LLM to generate summaries and action items. The pipeline typically runs in three stages: audio capture, speech-to-text transcription using models like OpenAI's Whisper, and finally summarisation by a language model that extracts key points and assigns tasks.</p><p>Accuracy depends heavily on audio quality. With clean audio, transcription accuracy typically reaches 85–95%, but drops to 70–85% with background noise, overlapping speakers, or strong accents. <strong>Speaker diarization</strong> — figuring out who said what — becomes especially unreliable during crosstalk. Some systems use <strong>voiceprints</strong> (compact digital fingerprints of a person's voice) to match speakers to known identities, raising both accuracy and privacy considerations.</p><p>The trickiest failure mode is <strong>hallucination</strong>: the AI inventing words or phrases that were never spoken. Research has found roughly 1% of transcriptions contain entirely fabricated content. Because summaries look authoritative — clean bullet points, confident action items — errors can slip through unnoticed. Always treat AI-generated notes as a draft, not a record.</p>",
+  "examples": [
+    "OpenAI Whisper",
+    "Speaker diarization",
+    "Voiceprint matching",
+    "Transcription accuracy",
+    "Meeting hallucinations",
+    "Action item extraction"
+  ],
+  "sources": [
+    {
+      "label": "Koenecke et al. — Careless Whisper: Speech-to-Text Hallucination Harms (ACM FAccT 2024)",
+      "url": "https://dl.acm.org/doi/10.1145/3630106.3658996"
+    },
+    {
+      "label": "pyannote — Speaker Diarization, Recognition, and Identification",
+      "url": "https://huggingface.co/blog/pyannote/speaker-diarization-recognition-and-identification"
+    }
+  ]
+}

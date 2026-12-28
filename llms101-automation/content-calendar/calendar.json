@@ -402,6 +402,21 @@
       "_planned_by": "auto",
       "rationale": "Nearly a third of US adults already ask AI chatbots health questions, and a dense cluster of mid-December 2026 news (the Gallup survey, the medical-board regulation push, a wrongful-death lawsuit, and a drug-ad-bias study) makes this urgent and concrete for non-technical readers right now. The core takeaway — a chatbot can be fluently, confidently wrong because it generates plausible text rather than checked facts — is evergreen and will matter just as much in a month. It also fills a real gap: the site has no node explaining hallucination, the single most important thing a beginner needs to understand about trusting any AI answer.",
       "_completed_at": "2026-12-21T00:16:12.530Z"
+    },
+    {
+      "week_of": "2027-01-04",
+      "node": {
+        "id": "ai-notetakers",
+        "parentContext": "Under the 'Working With AI' / prompting branch, alongside RAG and context-window: how LLMs turn live or recorded speech into transcripts, summaries, and action items, and the limits of that process (mishearing, hallucinated notes, speaker ID via voiceprints).",
+        "theme": "prompt"
+      },
+      "trendsArticle": {
+        "topic": "An AI Just Joined Your Meeting: What It's Recording and Whether Anyone Needs to Say Yes",
+        "notes": "Angle: ordinary readers increasingly see a bot (or now ChatGPT's own assistant) silently join their work, client, or even personal video calls and transcribe everything—explain what it captures, who it sends the audio to, and the surprising consent gap where only the host said yes. Ground via live search: ChatGPT's dot meeting-following feature (Dec 22, 2026), the new Fathom/Superhuman class action filed Dec 7, 2026, and the CNBC Dec 5 piece on Otter/Granola lawsuits and all-party consent states. Give readers the one practical move—announce it and ask before recording—and note transcripts can be wrong. Avoid legal advice, avoid endorsing specific tools, and keep it about what a participant should know, not an enterprise IT policy."
+      },
+      "_planned_by": "auto",
+      "rationale": "AI meeting notetakers have quietly become default infrastructure, and in just the last few weeks ChatGPT itself gained the ability to follow meetings while a fresh class-action lawsuit (Fathom, Dec 7) joined ongoing cases against Otter and Granola—so a non-technical reader may literally find one of these on their next call. The consent and privacy questions are concrete, personal, and unresolved, meaning the piece stays useful well beyond a month. It's absent from the existing map and doesn't near-duplicate any prior week.",
+      "_completed_at": "2026-12-28T00:43:14.304Z"
     }
   ]
 }
