@@ -1,5 +1,19 @@
 [
   {
+    "title": "An AI Just Joined Your Meeting: What It Records and Who Said Yes",
+    "slug": "ai-meeting-bots-consent-recording",
+    "date": "2026-12-28",
+    "category": "Trend Spotlight",
+    "read_time": "5 min read",
+    "summary": "AI notetakers are capturing your voice in meetings - but only the host agreed to it. What you need to know about consent, lawsuits, and protecting yourself.",
+    "before_label": "What most people assume",
+    "before": "The host clicked 'allow recording,' so everyone on the call consented.",
+    "after_label": "What is actually happening",
+    "after": "In 12 US states, every participant must agree - and lawsuits are now testing whether AI tools got that consent.",
+    "file": "content/articles/ai-meeting-bots-consent-recording.json",
+    "url": "/trends/view-article.html?article=ai-meeting-bots-consent-recording"
+  },
+  {
     "title": "Should You Ask ChatGPT for Medical Advice? Recent Events Say Be Careful",
     "slug": "chatgpt-medical-advice-safety",
     "date": "2026-12-21",
