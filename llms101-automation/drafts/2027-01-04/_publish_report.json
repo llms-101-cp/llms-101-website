@@ -1,0 +1,69 @@
+{
+  "week": "2027-01-04",
+  "generatedAt": "2026-12-28T00:43:58.083Z",
+  "dryRun": false,
+  "plannedBy": "auto",
+  "planRationale": "AI meeting notetakers have quietly become default infrastructure, and in just the last few weeks ChatGPT itself gained the ability to follow meetings while a fresh class-action lawsuit (Fathom, Dec 7) joined ongoing cases against Otter and Granola—so a non-technical reader may literally find one of these on their next call. The consent and privacy questions are concrete, personal, and unresolved, meaning the piece stays useful well beyond a month. It's absent from the existing map and doesn't near-duplicate any prior week.",
+  "items": [
+    {
+      "filename": "ai-notetakers.json",
+      "contentType": "node",
+      "targetPath": "content/nodes/ai-notetakers.json",
+      "note": null,
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "With clean audio, transcription accuracy typically reaches 85–95%, but drops to 70–85% with background noise, overlapping speakers, or strong accents.",
+            "issue": "Defensible but slightly conservative on the clean-audio end. Multiple 2026 industry benchmarks place leading systems at roughly 95–98% accuracy on clean, single-speaker audio, with noisy/accented real-world audio commonly in the 85–92% range (and dropping below 60% in worst cases). The draft's ranges are not wrong but understate clean-audio performance and would be more accurate framed as ~95–98% clean / ~70–90% challenging. Not embarrassing; no change strictly required."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": {
+        "branch": "prompting",
+        "before": "3/3/3",
+        "after": "3/3/3/1"
+      },
+      "liveUrl": "https://llms101.com/"
+    },
+    {
+      "filename": "ai-meeting-bots-consent-recording.json",
+      "contentType": "trends-article",
+      "targetPath": "content/articles/ai-meeting-bots-consent-recording.json",
+      "note": "Upload this single file to content/articles/. The existing indexing.yml workflow rebuilds articles_index.json automatically, and the article becomes visible on /trends within a minute or two.",
+      "status": "published",
+      "reasons": [],
+      "notes": [],
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Leading models achieve under 3% word error rate on clean audio",
+            "issue": "Benchmark literature typically cites 2-5% WER on clean, single-speaker studio audio; 'under 3%' sits at the optimistic edge of that range. Not wrong, but 'roughly 2-5%' or 'as low as 2-3%' would be more defensible. The companion claim that meeting conditions push error rates to 12%+ is well supported."
+          },
+          {
+            "severity": "note",
+            "claim": "As of 2026, twelve states require all-party consent to record: California, Connecticut, Delaware, Florida, Illinois, Maryland, Massachusetts, Montana, Nevada, New Hampshire, Pennsylvania, and Washington.",
+            "issue": "The list matches the most common current 12-state enumeration and is accurate. Minor caveat: several of these states (e.g., Connecticut, Nevada, Delaware, Montana) are all-party only for certain communication types or by interpretation of conflicting statutes, and some sources list as few as 9-11 'strict' all-party states. The claim is defensible as written and uses an explicit year, satisfying the date rule."
+          },
+          {
+            "severity": "note",
+            "claim": "OpenAI began rolling out meeting support for 'dots' on December 22, 2026 ... The feature can listen to discussions, prepare meeting notes, generate summaries and identify action items.",
+            "issue": "Confirmed accurate and current. Worth knowing for completeness: sources indicate this meeting feature initially rolled out only to eligible Business/Enterprise users on the macOS desktop app (admin-enabled), not to Plus/Pro or Windows. The article does not claim broader availability, so this is not an error."
+          }
+        ]
+      },
+      "originalFactCheck": null,
+      "repair": null,
+      "layout": null,
+      "liveUrl": "https://llms101.com/trends/view-article.html?article=ai-meeting-bots-consent-recording"
+    }
+  ]
+}
