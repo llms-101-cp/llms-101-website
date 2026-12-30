@@ -3,6 +3,10 @@
     "date": "2026-12-30",
     "items": [
       {
+        "area": "Tracker",
+        "text": "New Other Trackers page: Epoch AI's Capabilities Index (top ten models, with a link to Epoch so you can check the numbers) and a directory of independent AI model trackers showing what each one measures and where to find it."
+      },
+      {
         "area": "Mind Map",
         "text": "Removed the AI Notetakers node from the Prompting branch — a product category rather than an LLM mechanic; its topic stays covered by the Trends article. The weekly planner now runs a code-level eligibility check on every proposed node, and anything product, news or misuse-related is published as an article only."
       }

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Other AI Model Trackers — A Guide to Independent Leaderboards · LLMs 101</title>
+<meta name="description" content="Where else can you check how AI models compare? A plain-English directory of independent AI model trackers and leaderboards, plus a live look at Epoch AI's Capabilities Index with a link so you can verify it yourself.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://llms101.com/other-trackers">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://llms101.com/other-trackers">
+<meta property="og:title" content="Other AI Model Trackers — A Guide to Independent Leaderboards · LLMs 101">
+<meta property="og:description" content="A plain-English directory of independent AI model trackers and leaderboards, plus Epoch AI's Capabilities Index so you can verify the numbers yourself.">
+<meta property="og:image" content="https://llms101.com/og-image.png">
+<meta property="og:site_name" content="LLMs 101">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Other AI Model Trackers — A Guide to Independent Leaderboards">
+<meta name="twitter:image" content="https://llms101.com/og-image.png">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Other AI Model Trackers — A Guide to Independent Leaderboards",
+  "description": "A directory of independent AI model trackers and leaderboards, with a live view of Epoch AI's Capabilities Index.",
+  "url": "https://llms101.com/other-trackers",
+  "isPartOf": {"@type":"WebSite","url":"https://llms101.com/","name":"LLMs 101"},
+  "dateModified": "2026-12-30",
+  "isAccessibleForFree": true,
+  "inLanguage": "en-US"
+}
+</script>
+<style>
+:root{
+  --brown:#3d2a18;--gold:#B8860B;--tan:#D2B48C;--cream:#FAF8F4;
+  --muted:#9a7a5e;--light:#F5EDD8;--border:rgba(184,134,11,.18);--white:#fff;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;font-weight:300;background:var(--cream);color:var(--brown);line-height:1.7;font-size:16px}
+
+header{position:sticky;top:0;z-index:100;background:rgba(250,248,244,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:.9rem 2rem;display:flex;align-items:center;justify-content:space-between}
+.site-title{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:400;color:var(--brown);text-decoration:none;letter-spacing:.02em}
+.site-title span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap}
+nav a{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.3rem .7rem;border-radius:20px;transition:color .2s,background .2s}
+nav a:hover{color:var(--gold)}
+nav a.active{color:var(--brown);background:var(--light)}
+
+.hero{padding:4.5rem 2rem 2rem;max-width:960px;margin:0 auto;text-align:center}
+.hero-eyebrow{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4.5vw,3.2rem);font-weight:400;color:var(--brown);line-height:1.15;margin-bottom:1rem}
+.hero h1 span{color:var(--gold)}
+.hero-sub{font-size:.95rem;color:var(--muted);max-width:640px;margin:0 auto 1.5rem;line-height:1.75}
+.hero-rule{width:50px;height:2px;background:var(--gold);margin:0 auto 1.5rem}
+.updated-badge{display:inline-block;font-size:.7rem;letter-spacing:.06em;background:rgba(184,134,11,.1);border:1px solid rgba(184,134,11,.25);color:var(--gold);padding:3px 12px;border-radius:20px}
+
+.wrap{max-width:960px;margin:0 auto;padding:0 2rem 2rem}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:400;color:var(--brown);margin:2.5rem 0 .5rem}
+.section-intro{font-size:.88rem;color:var(--muted);line-height:1.7;margin-bottom:1.25rem;max-width:760px}
+.section-intro a,.note a,.footnote a,.table-credit a{color:var(--gold);text-decoration:none}
+.section-intro a:hover,.note a:hover,.footnote a:hover,.table-credit a:hover{text-decoration:underline}
+
+.note{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1rem 1.25rem;margin-bottom:1.25rem;font-size:.82rem;color:var(--muted);line-height:1.65}
+.note strong{font-weight:500;color:var(--brown)}
+
+.table-card{background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:.85rem}
+thead th{text-align:left;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:500;padding:.8rem 1rem;background:rgba(245,237,216,.5);border-bottom:1px solid var(--border)}
+tbody td{padding:.85rem 1rem;border-bottom:1px solid var(--border);vertical-align:top;color:var(--brown)}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:rgba(245,237,216,.25)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.strong{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:400;line-height:1.2}
+td a{color:var(--brown);text-decoration:none;border-bottom:1px solid rgba(184,134,11,.4)}
+td a:hover{color:var(--gold);border-bottom-color:var(--gold)}
+.url{font-size:.75rem;color:var(--muted);overflow-wrap:anywhere;min-width:11rem}
+.type-badge{display:inline-block;font-size:.66rem;letter-spacing:.04em;padding:2px 10px;border-radius:20px;background:rgba(184,134,11,.1);color:var(--gold);border:1px solid rgba(184,134,11,.25);white-space:nowrap}
+.table-credit{font-size:.74rem;color:var(--muted);line-height:1.6;margin-top:.9rem}
+
+.cta{display:inline-block;margin-top:1rem;font-size:.8rem;letter-spacing:.04em;color:var(--brown);background:var(--light);border:1px solid var(--border);padding:.45rem 1.1rem;border-radius:20px;text-decoration:none;transition:all .2s}
+.cta:hover{background:var(--brown);color:var(--light);border-color:var(--brown)}
+
+.footnote{font-size:.75rem;color:var(--muted);line-height:1.6;margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--border)}
+
+footer{background:var(--brown);color:var(--muted);text-align:center;padding:1.5rem 2rem;font-size:.78rem;letter-spacing:.04em}
+footer a{color:var(--gold);text-decoration:none}
+
+@media(max-width:700px){
+  header{padding:.75rem 1rem}
+  .hero{padding:3rem 1rem 1.5rem}
+  .wrap{padding-left:1rem;padding-right:1rem}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tbody tr{padding:.75rem 1rem;border-bottom:1px solid var(--border)}
+  tbody tr:last-child{border-bottom:none}
+  tbody td{border:none;padding:.2rem 0;text-align:left}
+  td.num{text-align:left}
+  td[data-label]::before{content:attr(data-label) ": ";font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+}
+</style>
+<script src="/scripts/render-nav.js" defer></script>
+</head>
+<body>
+
+<header>
+  <button class="hamburger" id="hamburger" aria-label="Menu" tabindex="0">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="/" class="site-title"><span>LLMs</span> 101</a>
+  <div id="site-nav-bar"></div>
+</header>
+<div id="nav-overlay"></div>
+<div id="nav-drawer"></div>
+
+<div class="hero">
+  <p class="hero-eyebrow">Beyond our tracker</p>
+  <h1>Other places to <span>check how AI models compare</span></h1>
+  <p class="hero-sub">No single tracker has the full picture. Here is one independent tracker you can check against the source, and a directory of the others — what each one measures, and where to find it.</p>
+  <div class="hero-rule"></div>
+  <span class="updated-badge">Links checked 30th December 2026</span>
+</div>
+
+<div class="wrap">
+
+  <h2 class="section-title">Epoch AI: Capabilities Index</h2>
+  <p class="section-intro">Epoch AI is an independent research organisation that studies AI trends. Its <strong>Epoch Capabilities Index (ECI)</strong> combines results from many different benchmarks into one score per model, so you can compare models that were never tested on the same exams. A higher score means a more capable model. The ten highest-scoring models are shown below; the table is refreshed from Epoch's published data, and every number can be checked at <a href="https://epoch.ai/eci" rel="noopener">epoch.ai/eci</a>.</p>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">#</th>
+          <th>Model</th>
+          <th>Organisation</th>
+          <th class="num">ECI score</th>
+          <th class="num">Likely range</th>
+          <th>Access</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- ECI-ROWS:START -->
+        <tr>
+          <td class="num">1</td>
+          <td class="strong">GPT-Ada</td>
+          <td data-label="Organisation">OpenAI</td>
+          <td class="num" data-label="ECI score">177.7</td>
+          <td class="num" data-label="Likely range">173–183</td>
+          <td data-label="Access">Limited access</td>
+        </tr>
+        <tr>
+          <td class="num">2</td>
+          <td class="strong">Claude Opus 5.6</td>
+          <td data-label="Organisation">Anthropic</td>
+          <td class="num" data-label="ECI score">176.5</td>
+          <td class="num" data-label="Likely range">172–182</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">3</td>
+          <td class="strong">GPT-6.3 Astra</td>
+          <td data-label="Organisation">OpenAI</td>
+          <td class="num" data-label="ECI score">174.5</td>
+          <td class="num" data-label="Likely range">171–179</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">4</td>
+          <td class="strong">Claude Fable 5.2</td>
+          <td data-label="Organisation">Anthropic</td>
+          <td class="num" data-label="ECI score">172.6</td>
+          <td class="num" data-label="Likely range">169–177</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">5</td>
+          <td class="strong">GPT-6.2 Astra</td>
+          <td data-label="Organisation">OpenAI</td>
+          <td class="num" data-label="ECI score">171.5</td>
+          <td class="num" data-label="Likely range">168–175</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">6</td>
+          <td class="strong">Gemini 4 Neon</td>
+          <td data-label="Organisation">Google DeepMind</td>
+          <td class="num" data-label="ECI score">171.2</td>
+          <td class="num" data-label="Likely range">168–175</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">7</td>
+          <td class="strong">Gemini 4 Carbon</td>
+          <td data-label="Organisation">Google DeepMind</td>
+          <td class="num" data-label="ECI score">169.8</td>
+          <td class="num" data-label="Likely range">167–173</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">8</td>
+          <td class="strong">GPT-6 Astra</td>
+          <td data-label="Organisation">OpenAI</td>
+          <td class="num" data-label="ECI score">169.7</td>
+          <td class="num" data-label="Likely range">167–173</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">9</td>
+          <td class="strong">Claude Sonnet 5.6</td>
+          <td data-label="Organisation">Anthropic</td>
+          <td class="num" data-label="ECI score">169.7</td>
+          <td class="num" data-label="Likely range">166–174</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <tr>
+          <td class="num">10</td>
+          <td class="strong">GPT-6.2 Sol</td>
+          <td data-label="Organisation">OpenAI</td>
+          <td class="num" data-label="ECI score">169.6</td>
+          <td class="num" data-label="Likely range">166–173</td>
+          <td data-label="Access">API access</td>
+        </tr>
+        <!-- ECI-ROWS:END -->
+      </tbody>
+    </table>
+  </div>
+
+  <p class="table-credit">Data: Epoch AI, <a href="https://epoch.ai/eci" rel="noopener">Epoch Capabilities Index</a>, published under the <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">Creative Commons Attribution</a> licence. Retrieved <!-- ECI-DATE:START -->30th December 2026<!-- ECI-DATE:END -->. "Likely range" is the interval Epoch reports around each score; models whose ranges overlap are effectively tied. We show the ten top-scoring models only; see Epoch for the full list. This is Epoch's ranking, not ours, and it can differ from our <a href="/tracker">Model Tracker</a>, which is an editorial review that weighs real-world use as well as benchmarks.</p>
+  <a class="cta" href="https://epoch.ai/eci" rel="noopener">View the full index at Epoch AI &rarr;</a>
+
+  <h2 class="section-title">Directory of other trackers</h2>
+  <p class="section-intro">Each tracker below measures something different, so they often disagree. That is useful: where several trackers point the same way, you can be more confident. Descriptions are based on each site's own description of itself.</p>
+
+  <div class="note">
+    <strong>How to read this list:</strong> "Human votes" trackers ask people which answer they prefer. "Benchmarks" score models on fixed tasks. "Usage" shows what people actually run. "Aggregators" collect other people's results. We are not affiliated with any of these sites and we do not copy their data; follow the links to see the current figures.
+  </div>
+
+  <div class="table-card">
+    <table>
+      <thead>
+        <tr>
+          <th>Tracker</th>
+          <th>Page</th>
+          <th>What it tracks</th>
+          <th>Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="strong"><a href="https://epoch.ai/benchmarks" rel="noopener">Epoch AI</a></td>
+          <td class="url" data-label="Page">epoch.ai/benchmarks</td>
+          <td data-label="Tracks">A database of benchmark results for leading models on challenging tasks, plus the Capabilities Index shown above. Data can be downloaded.</td>
+          <td data-label="Type"><span class="type-badge">Benchmarks</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://arena.ai/leaderboard/chat/text" rel="noopener">Arena</a></td>
+          <td class="url" data-label="Page">arena.ai/leaderboard</td>
+          <td data-label="Tracks">Rankings built from people choosing the better of two anonymous AI answers. Separate leaderboards for text, coding and web development, images, video, vision and search. Formerly LMArena; the site may ask you to complete a browser check before showing the leaderboards.</td>
+          <td data-label="Type"><span class="type-badge">Human votes</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://artificialanalysis.ai/" rel="noopener">Artificial Analysis</a></td>
+          <td class="url" data-label="Page">artificialanalysis.ai</td>
+          <td data-label="Tracks">Independent comparison of AI models and the companies that host them, covering quality, price, speed and latency.</td>
+          <td data-label="Type"><span class="type-badge">Benchmarks, cost &amp; speed</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://livebench.ai/" rel="noopener">LiveBench</a></td>
+          <td class="url" data-label="Page">livebench.ai</td>
+          <td data-label="Tracks">Long, realistic tasks such as building slide decks, writing research reports and fixing software bugs. Graded on the work the model hands back, and designed so models cannot have seen the questions in advance.</td>
+          <td data-label="Type"><span class="type-badge">Benchmarks</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://www.vals.ai/" rel="noopener">Vals AI</a></td>
+          <td class="url" data-label="Page">vals.ai</td>
+          <td data-label="Tracks">Independent tests of models on real-world professional work, including coding, finance and law.</td>
+          <td data-label="Type"><span class="type-badge">Benchmarks</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://labs.scale.com/leaderboard" rel="noopener">Scale Labs (SEAL)</a></td>
+          <td class="url" data-label="Page">labs.scale.com/leaderboard</td>
+          <td data-label="Tracks">Expert-designed benchmarks and model rankings across areas such as coding and reasoning.</td>
+          <td data-label="Type"><span class="type-badge">Benchmarks</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://www.swebench.com/" rel="noopener">SWE-bench</a></td>
+          <td class="url" data-label="Page">swebench.com</td>
+          <td data-label="Tracks">How well AI systems fix real bugs and issues from open-source software projects. A standard test of coding ability.</td>
+          <td data-label="Type"><span class="type-badge">Benchmarks (coding)</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://openrouter.ai/rankings" rel="noopener">OpenRouter Rankings</a></td>
+          <td class="url" data-label="Page">openrouter.ai/rankings</td>
+          <td data-label="Tracks">Which models developers actually use, ranked by the volume of text processed through OpenRouter. This measures popularity, not quality.</td>
+          <td data-label="Type"><span class="type-badge">Usage</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://llm-stats.com/" rel="noopener">LLM Stats</a></td>
+          <td class="url" data-label="Page">llm-stats.com</td>
+          <td data-label="Tracks">Rankings of 300+ models by intelligence, speed and price, using a combined score built from available evidence. Pricing and observed speed are shown separately.</td>
+          <td data-label="Type"><span class="type-badge">Aggregator</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://llmleaderboard.com/" rel="noopener">LLM Leaderboard</a></td>
+          <td class="url" data-label="Page">llmleaderboard.com</td>
+          <td data-label="Tracks">Compares models using publicly reported benchmark results, with pricing, latency and speed alongside.</td>
+          <td data-label="Type"><span class="type-badge">Aggregator</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://crfm.stanford.edu/helm/" rel="noopener">Stanford HELM</a></td>
+          <td class="url" data-label="Page">crfm.stanford.edu/helm</td>
+          <td data-label="Tracks">An academic "living benchmark" that evaluates language models on many measures at once, with the data and analysis open to explore.</td>
+          <td data-label="Type"><span class="type-badge">Academic benchmark</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://metr.org/" rel="noopener">METR</a></td>
+          <td class="url" data-label="Page">metr.org</td>
+          <td data-label="Tracks">A nonprofit that studies the most advanced AI agents, focused on whether their developers are on track to keep control of them.</td>
+          <td data-label="Type"><span class="type-badge">Safety research</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://hai.stanford.edu/ai-index" rel="noopener">Stanford AI Index</a></td>
+          <td class="url" data-label="Page">hai.stanford.edu/ai-index</td>
+          <td data-label="Tracks">An annual report collecting data on AI across research, industry, policy and society, not just model rankings.</td>
+          <td data-label="Type"><span class="type-badge">Annual report</span></td>
+        </tr>
+        <tr>
+          <td class="strong"><a href="https://huggingface.co/spaces/mteb/leaderboard" rel="noopener">MTEB</a></td>
+          <td class="url" data-label="Page">huggingface.co/spaces/mteb/leaderboard</td>
+          <td data-label="Tracks">Ranks embedding models, the kind that turn text, images or audio into numbers for search, across many tasks and languages. Not chat models.</td>
+          <td data-label="Type"><span class="type-badge">Embeddings</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footnote">
+    <p>Trackers change quickly: sites move, rename or stop updating. Links were checked on 30th December 2026; if one has broken, <a href="/contact">tell us</a>. Descriptions summarise each site's own wording and may not reflect later changes. Our own <a href="/tracker">Model Tracker</a> is a monthly editorial review; see our <a href="/methodology">Methodology &amp; Glossary</a> for how it works.</p>
+  </div>
+
+</div>
+
+<footer></footer>
+
+</body>
+</html>

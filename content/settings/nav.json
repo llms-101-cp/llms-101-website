@@ -14,6 +14,7 @@
         { "label": "AI Trends", "href": "/trends" },
         { "label": "Model Directory", "href": "/models" },
         { "label": "Model Tracker", "href": "/tracker" },
+        { "label": "Other Trackers", "href": "/other-trackers" },
         { "label": "Methodology", "href": "/methodology" },
         { "label": "Full Guide", "href": "/guide" },
         { "label": "Content Tracker", "href": "/updates" }
