@@ -1,7 +1,9 @@
 # LLMs101.com — Architecture Reference
 
 **Read this file FIRST before making any changes to content systems.**
-**Last verified: 2026-12-08 — Node eligibility rule added to self-planner prompt;
+**Last verified: 2026-12-30 — Code-level node eligibility gate (`gateNode`) added to
+plan-week.js; ai-notetakers removed.
+Previously: 2026-12-08 — Node eligibility rule added to self-planner prompt;
 realtime-deepfake-calls and ai-toys-kids removed from Architecture/Prompting branches.
 Previously: 2026-11-29 — Pipeline freeze enforced for What Else Matters branch;
 orphaned shopping nodes deleted; editorial-override flag added to publisher.
@@ -329,7 +331,21 @@ content type is what caused most of today's problems.
   This rule applies to all branches (math, training, arch, prompting).
   Background: `realtime-deepfake-calls` (Architecture) and `ai-toys-kids`
   (Prompting) were removed 2026-12-08 for failing this test; both had
-  companion Trends articles already.
+  companion Trends articles already. The prompt rule alone proved
+  insufficient — `ai-notetakers` (Prompting) slipped through on 2027-01-04
+  and was removed 2026-12-30.
+  **Code-level gate (2026-12-30):** `gateNode()` in `plan-week.js` runs in
+  `planWeek()` on every planned node, backlog and self-plan alike. Layer 1:
+  a deterministic denylist (`NODE_DENYLIST`, matched against id, label and
+  parentContext). Layer 2: a separate no-tools model call returning
+  `{mechanic: bool}` that fails closed on any error. A rejected node is
+  dropped, not thrown: the week proceeds article-only and the weekEntry
+  carries `_node_rejected: {id, reason}` for the report. A node with
+  `editorialOverride: true` skips the gate. Denylist false positives
+  (e.g. a legitimate mechanic whose id contains "stores") fall back to
+  article-only; extend the override or edit the list deliberately.
+  Not yet covered: hand-queued `calendar.json` entries bypass `planWeek()`
+  and so bypass the gate (manual review remains the control there).
 - **CRITICAL GOTCHA #2:** The root node file MUST be named exactly
   `root.json`. It was previously misnamed `large-language-models.json`,
   which silently broke the ENTIRE dynamic loading system for ALL node

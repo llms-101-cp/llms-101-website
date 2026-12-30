@@ -278,6 +278,63 @@ the topic; the article is the required part):
   return JSON.parse(cleaned);
 }
 
+// ─── Node eligibility gate ───────────────────────────────────────────────────
+// Code-level enforcement of ARCHITECTURE.md's NODE ELIGIBILITY RULE: a map
+// node must explain a conceptual LLM mechanic. Runs on every planned node
+// (backlog and self-plan alike). A failing node is dropped — the week
+// proceeds article-only — never thrown, so the Trends article still ships.
+// Layer 1 is a deterministic denylist; layer 2 is a separate no-tools model
+// call that fails closed (any error or unparseable verdict rejects the node).
+
+const NODE_DENYLIST = /\b(toys?|kids?|children|teens?|shopping|shoppers?|stores?|retail|notetakers?|note-?taking|meeting-?bots?|deepfakes?|scams?|fraud|phishing|election|political|ads?|stock|bubble|bills?|prices?|pricing|lawsuits?|layoffs?|jobs?|companions?|dating|browsers?|banking|fintech|health-?advice|cybersecurity|privacy|watermark\w*|provenance)\b/i;
+
+export function denylistHit(node) {
+  const text = [node.id, node.label, node.parentContext].filter(Boolean).join(' ').replace(/-/g, ' ');
+  const m = text.match(NODE_DENYLIST);
+  return m ? m[0] : null;
+}
+
+async function classifyNode(client, node, trendsArticle) {
+  const prompt = `You are a strict gatekeeper for a mind map that explains HOW LARGE LANGUAGE MODELS WORK to beginners.
+
+A node is eligible ONLY if it explains a conceptual LLM mechanic: how the technology works internally, a technique for using it, or a capability of the model itself. It must still make sense as an explanation of how LLMs work in 3 years.
+
+A node is NOT eligible if it is mainly about: a consumer product or product category, a specific app, toy or device, a news event, a company announcement, a safety incident, fraud or misuse, a regulatory or legal topic, or an industry trend — even if it mentions how an LLM is used inside it.
+
+Proposed node:
+- id: ${node.id}
+- branch context: ${node.parentContext}
+- companion Trends article topic: ${trendsArticle?.topic ?? '(none)'}
+
+Return ONLY JSON: {"mechanic": true|false, "reason": "one sentence"}`;
+  const message = await callWithRetry(
+    () => client.messages.create({
+      model: 'claude-opus-4-8',
+      max_tokens: 300,
+      messages: [{ role: 'user', content: prompt }]
+    }),
+    'node-eligibility',
+    { log }
+  );
+  const raw = lastTextBlock(message);
+  const verdict = JSON.parse(extractJsonObject(raw) ?? raw);
+  if (typeof verdict.mechanic !== 'boolean') throw new Error('classifier returned no boolean verdict');
+  return verdict;
+}
+
+/** Returns { ok, reason }. editorialOverride on the node skips both layers. */
+export async function gateNode(node, trendsArticle, client) {
+  if (node.editorialOverride === true) return { ok: true, reason: 'editorialOverride' };
+  const hit = denylistHit(node);
+  if (hit) return { ok: false, reason: `denylist term "${hit}" — product/news/misuse topics are Trends articles, not nodes` };
+  try {
+    const v = await classifyNode(client, node, trendsArticle);
+    return v.mechanic ? { ok: true, reason: v.reason } : { ok: false, reason: `classifier: ${v.reason}` };
+  } catch (err) {
+    return { ok: false, reason: `classifier failed closed: ${err.message}` };
+  }
+}
+
 // ─── Main entry point ────────────────────────────────────────────────────────
 
 /**
@@ -317,12 +374,27 @@ export async function planWeek({ client = null, forceSource = null } = {}) {
     throw new Error(`planned week failed validation (source: ${source}): ${problems.join('; ')}`);
   }
 
+  let nodeRejected = null;
+  if (planned.node) {
+    if (!client) client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+    const gate = await gateNode(planned.node, planned.trendsArticle, client);
+    if (!gate.ok) {
+      log(`NODE ELIGIBILITY GATE rejected '${planned.node.id}': ${gate.reason} — continuing article-only.`);
+      nodeRejected = { id: planned.node.id, reason: gate.reason };
+      planned.node = null;
+    }
+  }
+  if (!planned.node && !planned.trendsArticle) {
+    throw new Error(`node rejected by eligibility gate and no trendsArticle to fall back on: ${nodeRejected?.reason}`);
+  }
+
   const weekEntry = {
     week_of: computeWeekOf(),
     ...(planned.node ? { node: planned.node } : {}),
     ...(planned.trendsArticle ? { trendsArticle: planned.trendsArticle } : {}),
     _planned_by: source,
-    rationale
+    rationale,
+    ...(nodeRejected ? { _node_rejected: nodeRejected } : {})
   };
 
   const result = { weekEntry, plannedBy: source, rationale };

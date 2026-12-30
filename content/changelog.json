@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-30",
+    "items": [
+      {
+        "area": "Mind Map",
+        "text": "Removed the AI Notetakers node from the Prompting branch — a product category rather than an LLM mechanic; its topic stays covered by the Trends article. The weekly planner now runs a code-level eligibility check on every proposed node, and anything product, news or misuse-related is published as an article only."
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "items": [
       {
