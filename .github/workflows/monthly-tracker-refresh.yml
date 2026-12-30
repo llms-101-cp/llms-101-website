@@ -68,6 +68,16 @@ jobs:
         run: node scripts/generate-tracker.js
         working-directory: ./llms101-automation
 
+      # Refresh the Epoch ECI table on other-trackers.html. Deterministic: no
+      # LLM, no API key, just Epoch's published CSV. continue-on-error so an
+      # Epoch outage or format change never blocks the tracker PR — the script
+      # leaves the file untouched on any failure, so the page just keeps last
+      # month's table.
+      - name: Refresh Other Trackers page (Epoch ECI table)
+        continue-on-error: true
+        run: node scripts/refresh-other-trackers.js
+        working-directory: ./llms101-automation
+
       # Only reached if generate-tracker.js succeeded — any validation
       # failure, JSON parse failure, or max_tokens truncation throws and
       # exits non-zero, which fails this whole job before any commit
@@ -81,7 +91,7 @@ jobs:
         run: |
           BRANCH="tracker-refresh-$(date +%Y-%m-%d)"
           git checkout -b "$BRANCH"
-          git add tracker.html content/changelog.json
+          git add tracker.html other-trackers.html content/changelog.json
 
           if git diff --staged --quiet; then
             echo "tracker.html is unchanged after generation — nothing to PR this month."
