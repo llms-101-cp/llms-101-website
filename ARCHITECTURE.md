@@ -992,6 +992,34 @@ date are NOT refreshed automatically — re-verify those by hand periodically.
 
 ---
 
+## AI Courses (`ai-courses.html`) — STATIC, hand-maintained (added 2026-12-30)
+
+URL `/ai-courses` (`_redirects`, `sitemap.xml`, nav group "The Basics", after
+Interesting Resources). Two tables, Free (9 courses) and Paid (7, all Coursera),
+each filterable by level (Beginner / Intermediate / Advanced) with a small inline
+script. Rows are plain HTML. There is NO generator and the full-site review does
+not cover this page, so **its contents go stale** (prices, availability, level).
+
+Rules used when it was built — keep them when editing:
+- A course is labelled **Free** only if its own page says so (or the materials are
+  openly published); **Paid** only for Coursera courses whose pages show the paid
+  certificate/subscription model. Courses whose page does not state a price were left
+  out (DeepLearning.AI short courses, OpenAI Academy, Google ML Crash Course).
+- Summaries paraphrase the provider's own description; lengths are quoted only where
+  the page states them.
+- The Paid note's "$49 a month" figure came from one specialization page and is
+  flagged as a point-in-time quote. Update or remove it when re-checking.
+- `/resources` (content/pages/resources.json) also has a "Courses & Interactive
+  Learning" section that overlaps (fast.ai, Karpathy). Both exist deliberately;
+  the new page links to `/resources` for papers and reading.
+- To re-check links: every `href` on the page should return 200 (Coursera and
+  Google Cloud pages may need a real browser). Also compare the final URL after
+  redirects: at build time `anthropic.com/learn` had moved to `academy.claude.com`
+  and Google AI Essentials had become a 5-course specialization, so a "200" can hide
+  changed content. Re-read the course page, not just its status.
+
+---
+
 ## Full-Site Review — hybrid cadence (added 2026-07-21; restructured 2026-07-22)
 
 > Cadence note: this ran every 2 weeks at first. Since 2026-07-22 it is a

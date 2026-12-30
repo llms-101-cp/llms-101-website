@@ -5,7 +5,8 @@
       "group": "The Basics",
       "children": [
         { "label": "AI for Beginners", "href": "/beginners", "page": "beginners" },
-        { "label": "Interesting Resources", "href": "/resources", "page": "resources" }
+        { "label": "Interesting Resources", "href": "/resources", "page": "resources" },
+        { "label": "AI Courses", "href": "/ai-courses" }
       ]
     },
     {

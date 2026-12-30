@@ -3,6 +3,10 @@
     "date": "2026-12-30",
     "items": [
       {
+        "area": "Site",
+        "text": "New AI Courses page under The Basics: a checked list of free and paid courses for learning about AI, sorted by beginner, intermediate and advanced, with a summary and link for each."
+      },
+      {
         "area": "Tracker",
         "text": "New Other Trackers page: Epoch AI's Capabilities Index (top ten models, with a link to Epoch so you can check the numbers) and a directory of independent AI model trackers showing what each one measures and where to find it."
       },
