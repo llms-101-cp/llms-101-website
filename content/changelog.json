@@ -3,6 +3,10 @@
     "date": "2026-12-31",
     "items": [
       {
+        "area": "Tracker",
+        "text": "Added Tidelines, which tracks AI model usage, to the Other Trackers directory."
+      },
+      {
         "area": "Site",
         "text": "The AI Courses page is now checked as part of the monthly review, and the 3Blue1Brown link has been updated to its new address."
       }
