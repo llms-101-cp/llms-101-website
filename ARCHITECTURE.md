@@ -997,8 +997,16 @@ date are NOT refreshed automatically — re-verify those by hand periodically.
 URL `/ai-courses` (`_redirects`, `sitemap.xml`, nav group "The Basics", after
 Interesting Resources). Two tables, Free (9 courses) and Paid (7, all Coursera),
 each filterable by level (Beginner / Intermediate / Advanced) with a small inline
-script. Rows are plain HTML. There is NO generator and the full-site review does
-not cover this page, so **its contents go stale** (prices, availability, level).
+script. Rows are plain HTML; there is NO generator.
+
+**Monthly check (added 2026-12-31):** the full-site review runs
+`scripts/check-courses.js`: a link check (dead / moved) plus one web_search call
+on whether each course still exists and its Free/Paid, level and summary hold.
+It is REPORT ONLY (results go in the review email; edit the page by hand). The
+"Checked <date>" badge is bumped only when nothing is dead, moved, flagged or
+unverified. The parser relies on `table id="free-table"/"paid-table"` and
+`tr data-level` markup. Web search does not read every page in full, so it can
+miss price changes.
 
 Rules used when it was built — keep them when editing:
 - A course is labelled **Free** only if its own page says so (or the materials are

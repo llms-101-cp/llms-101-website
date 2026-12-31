@@ -22,6 +22,7 @@
  *      replacement block written to drafts/ for manual review and paste;
  *      a card that's still stale while a prior-run draft it doesn't match
  *      exists is flagged UNAPPLIED (the generated→reviewed→applied checkpoint).
+ *   2b. `ai-courses.html` — link and fact check, report only (check-courses.js).
  *   3. Report email + one commit covering static-page corrections + drafts.
  *
  * LIGHT mode (`--light`; runs mid-month, the 15th, in fortnightly-review.yml):
@@ -68,6 +69,7 @@ import { callWithRetry } from './api-retry.js';
 import { appendToChangelog } from './changelog-append.js';
 import { validateSchema, factCheck, repairDraft } from './validate-and-publish.js';
 import { gatherCoverage } from './plan-week.js';
+import { checkCourses, courseReportLines } from './check-courses.js';
 import { buildModelCardPrompt, validateModelCardVocab } from '../prompts/track2-trends.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -78,6 +80,7 @@ const APPLIED_LOG_PATH = path.join(DRAFTS_DIR, '.applied-log.json');
 const PAGES_DIR = path.join(REPO_ROOT, 'content', 'pages');
 const MODELS_HTML = path.join(REPO_ROOT, 'models.html');
 const TRACKER_HTML = path.join(REPO_ROOT, 'tracker.html');
+const COURSES_HTML = path.join(REPO_ROOT, 'ai-courses.html');
 
 const SITE_BASE = 'https://llms101.com';
 const WEB_SEARCH_TOOL = { type: 'web_search_20250305', name: 'web_search' };
@@ -662,7 +665,7 @@ function titleCase(id) {
   return id.charAt(0).toUpperCase() + id.slice(1);
 }
 
-async function sendReportEmail(weekLabel, { pageResults, modelCardResults, spotAuditFindings, trackerPRs, commitSha, fatalError }) {
+async function sendReportEmail(weekLabel, { pageResults, modelCardResults, spotAuditFindings, courseResult, trackerPRs, commitSha, fatalError }) {
   if (!process.env.RESEND_API_KEY || !process.env.REVIEW_EMAIL) {
     log('No email config — skipping fortnightly report email.');
     return;
@@ -741,6 +744,9 @@ async function sendReportEmail(weekLabel, { pageResults, modelCardResults, spotA
       for (const d of unappliedPriors) sections.push(`          unapplied draft: ${d.path}`);
     }
   }
+  sections.push('');
+
+  sections.push(...courseReportLines(courseResult));
   sections.push('');
 
   sections.push('TRACKER + TRENDS SPOT-AUDIT (report only — corrections go through their own pipelines):');
@@ -946,6 +952,25 @@ async function updateTrackerBadge(todayISO) {
   }
 }
 
+// ─── ai-courses.html "Checked …" badge ──────────────────────────────────────
+// Unlike the badges above, only bumped when the course check came back clean.
+async function updateCoursesBadge(todayISO) {
+  try {
+    const d = new Date(todayISO + 'T12:00:00Z');
+    const month = d.toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' });
+    const dateStr = `${ordinal(d.getUTCDate())} ${month} ${d.getUTCFullYear()}`;
+    const html = await fs.readFile(COURSES_HTML, 'utf8');
+    const updated = html.replace(/(<span class="updated-badge">Checked )[^<]+(<\/span>)/, `$1${dateStr}$2`);
+    if (updated === html) return false;
+    await fs.writeFile(COURSES_HTML, updated, 'utf8');
+    log(`ai-courses.html badge updated to "Checked ${dateStr}"`);
+    return true;
+  } catch (err) {
+    log(`WARNING: could not update ai-courses.html badge — ${err.message}`);
+    return false;
+  }
+}
+
 // ─── Main ────────────────────────────────────────────────────────────────────
 
 async function runLight({ offline, todayISO }) {
@@ -999,6 +1024,7 @@ async function main() {
   let fatalError = null;
   let commitSha = null;
   let changelogWarning = null;
+  let courseResult = null;
 
   if (offline) {
     log('OFFLINE mode — skipping every web_search-dependent check (no ANTHROPIC_API_KEY call made).');
@@ -1012,6 +1038,13 @@ async function main() {
     } catch (err) {
       fatalError = err.message;
       log(`ERROR during review: ${err.stack}`);
+    }
+
+    // Isolated so a failure here never affects the other checks, or vice versa.
+    try {
+      courseResult = await checkCourses(client, await fs.readFile(COURSES_HTML, 'utf8'), { log });
+    } catch (err) {
+      log(`WARNING: course page check failed — ${err.message}`);
     }
 
     // Runs regardless of whether the API checks above threw — it's a cheap
@@ -1038,17 +1071,19 @@ async function main() {
       await fs.mkdir(reportDir, { recursive: true });
       await fs.writeFile(
         path.join(reportDir, '_fortnightly_report.json'),
-        JSON.stringify({ week: todayISO, pageResults, modelCardResults, spotAuditFindings, trackerPRs, fatalError }, null, 2),
+        JSON.stringify({ week: todayISO, pageResults, modelCardResults, spotAuditFindings, courseResult, trackerPRs, fatalError }, null, 2),
         'utf8'
       );
       // Update models.html and tracker.html badges to today every monthly run.
       const badgeUpdated = await updateModelsBadge(todayISO);
       const trackerBadgeUpdated = await updateTrackerBadge(todayISO);
+      const coursesBadgeUpdated = courseResult?.clean ? await updateCoursesBadge(todayISO) : false;
       try {
         const relReportDir = path.relative(REPO_ROOT, reportDir);
         git('add', relReportDir);
         if (badgeUpdated) git('add', 'models.html');
         if (trackerBadgeUpdated) git('add', 'tracker.html');
+        if (coursesBadgeUpdated) git('add', 'ai-courses.html');
         const draftsStatus = git('status', '--porcelain');
         if (draftsStatus) {
           git('commit', '-m', `fortnightly review: drafts + report (${todayISO})`);
@@ -1158,7 +1193,7 @@ async function main() {
   }
 
   if (!offline) {
-    await sendReportEmail(todayISO, { pageResults, modelCardResults, spotAuditFindings, trackerPRs, commitSha, fatalError });
+    await sendReportEmail(todayISO, { pageResults, modelCardResults, spotAuditFindings, courseResult, trackerPRs, commitSha, fatalError });
   }
 
   log('Monthly full-site review complete.');
