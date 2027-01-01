@@ -1,0 +1,821 @@
+{
+  "week": "2027-01-01",
+  "pageResults": [
+    {
+      "id": "about",
+      "status": "clean",
+      "reasons": [],
+      "linkRot": [],
+      "originalFactCheck": null,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Colour palette inspired by the [Sahel theme](https://sahel.qodeinteractive.com/landing) by Qode Interactive",
+            "issue": "The Sahel theme by Qode Interactive is real, but the exact linked path `sahel.qodeinteractive.com/landing` may not resolve directly; the current landing demo is served at `sahel.qodeinteractive.com/elementor/landing/`. Worth confirming the link resolves, though this is not a factual error."
+          }
+        ]
+      },
+      "newData": null
+    },
+    {
+      "id": "beginners",
+      "status": "clean",
+      "reasons": [],
+      "linkRot": [],
+      "originalFactCheck": null,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Image caption: \"Image created with Google Gemini Pro\" (linking to gemini.google.com).",
+            "issue": "Minor imprecision, not blocking. Google's image-generation capability in Gemini is branded \"Nano Banana\" (e.g., Nano Banana 2/3), while \"Gemini Pro\" denotes the text/reasoning tier rather than the image model. The attribution is plausible shorthand and would not embarrass the site, but naming the specific image feature (or just \"Google Gemini\") would be more accurate."
+          },
+          {
+            "severity": "note",
+            "claim": "\"One token is roughly 0.75 words on average.\"",
+            "issue": "Accurate as a widely-cited rule of thumb, and appropriately hedged with \"roughly/on average.\" Worth knowing that empirical analysis finds this is an oversimplification that varies by tokenizer, content type (code pushes token counts higher), and language. No change required given the hedged framing."
+          }
+        ]
+      },
+      "newData": null
+    },
+    {
+      "id": "contact",
+      "status": "clean",
+      "reasons": [],
+      "linkRot": [],
+      "originalFactCheck": null,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": []
+      },
+      "newData": null
+    },
+    {
+      "id": "resources",
+      "status": "corrected",
+      "reasons": [],
+      "linkRot": [
+        {
+          "url": "https://www.deeplearning.ai/courses/",
+          "detail": "HTTP 403"
+        },
+        {
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "detail": "HTTP 403"
+        }
+      ],
+      "originalFactCheck": {
+        "verdict": "fail",
+        "findings": [
+          {
+            "severity": "blocking",
+            "claim": "https://www.deeplearning.ai/courses/",
+            "issue": "link appears dead (HTTP 403)"
+          },
+          {
+            "severity": "blocking",
+            "claim": "https://www.deeplearning.ai/the-batch/",
+            "issue": "link appears dead (HTTP 403)"
+          }
+        ]
+      },
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "As of 2026-12-02 the [Karpathy] course is a set of roughly seven video lectures",
+            "issue": "The official karpathy/nn-zero-to-hero repo currently lists eight lectures (micrograd, five makemore parts, 'Let's build GPT', and 'Let's build the GPT tokenizer'); some descriptions cite nine counting 'Let's reproduce GPT-2'. 'Roughly seven' is slightly low. Consider 'roughly eight' (or 'seven to nine') for precision. Not embarrassing given the hedge 'roughly', hence a note."
+          }
+        ]
+      },
+      "newData": {
+        "body": "A curated collection of the best places to learn more about AI, large language models, and the broader landscape.\n\n### **Foundational Reading**\n\n<div class=\"resource-card\">\n\n  <h4>Attention Is All You Need — Original Transformer Paper</h4>\n\n  <p>The 2017 Google research paper that introduced the Transformer architecture which underpins every modern LLM.</p>\n\n  <div><span class=\"tag-pill\">Academic</span><span class=\"tag-pill\">Architecture</span></div>\n\n  <br><a href=\"https://arxiv.org/abs/1706.03762\" target=\"_blank\">arxiv.org/abs/1706.03762 ↗</a>\n\n</div>\n\n<div class=\"resource-card\">\n\n  <h4>The Illustrated Transformer — Jay Alammar</h4>\n\n  <p>The clearest visual explanation of how transformers work. Essential reading for anyone wanting to understand the mechanics without heavy maths.</p>\n\n  <div><span class=\"tag-pill\">Visual</span><span class=\"tag-pill\">Beginner-friendly</span></div>\n\n  <br><a href=\"https://jalammar.github.io/illustrated-transformer/\" target=\"_blank\">jalammar.github.io ↗</a>\n\n</div>\n\n<div class=\"resource-card\">\n\n  <h4>Language Models are Few-Shot Learners (GPT-3 Paper)</h4>\n\n  <p>OpenAI's landmark 2020 paper introducing GPT-3 and the concept of few-shot learning at scale.</p>\n\n  <div><span class=\"tag-pill\">Academic</span><span class=\"tag-pill\">OpenAI</span></div>\n\n  <br><a href=\"https://arxiv.org/abs/2005.14165\" target=\"_blank\">arxiv.org/abs/2005.14165 ↗</a>\n\n</div>\n\n### **Courses & Interactive Learning**\n\n<div class=\"resource-card\">\n\n  <h4>fast.ai — Practical Deep Learning for Coders</h4>\n\n  <p>Free, hands-on course that takes you from basics to building real neural networks. No heavy maths prerequisites.</p>\n\n  <div><span class=\"tag-pill\">Free</span><span class=\"tag-pill\">Course</span><span class=\"tag-pill\">Practical</span></div>\n\n  <br><a href=\"https://course.fast.ai\" target=\"_blank\">course.fast.ai ↗</a>\n\n</div>\n\n<div class=\"resource-card\">\n\n  <h4>Andrej Karpathy — Neural Networks: Zero to Hero</h4>\n\n  <p>Free YouTube series by Andrej Karpathy, former director of AI at Tesla and a founding member of OpenAI. It builds neural networks from scratch in Python, starting with backpropagation and working all the way up to building a GPT. As of 2026-12-02 the course is a set of roughly seven video lectures, each paired with runnable notebooks and exercises hosted in the official companion repo at github.com/karpathy/nn-zero-to-hero. Prerequisites are modest: solid Python and intro-level maths. One of the best free resources available.</p>\n\n  <div><span class=\"tag-pill\">Free</span><span class=\"tag-pill\">YouTube</span><span class=\"tag-pill\">Coding</span></div>\n\n  <br><a href=\"https://github.com/karpathy/nn-zero-to-hero\" target=\"_blank\">github.com/karpathy/nn-zero-to-hero ↗</a>\n\n</div>\n\n<div class=\"resource-card\">\n\n  <h4>DeepLearning.AI Courses</h4>\n\n  <p>A large catalogue of short, focused courses on LLMs, prompt engineering, RAG, and agents. As of 2027-01-01 the homepage still advertises 130+ courses, and the course-type filters on the catalogue show roughly 111 short courses, around 15 longer courses, and 11 professional certificates — many taught by Andrew Ng and built with industry partners like Anthropic, NVIDIA, Google, and Meta. Short courses typically run from under an hour to about two hours each. You can browse the catalogue without an account, and most short courses are free to start — the gate is usually an email address and a login, not a credit card — while DeepLearning.AI also offers longer paid courses, professional certificates, and a paid Pro plan. Pricing and what sits behind any paywall change over time, so check the course page for the current terms. Ideal for non-technical learners who want to start watching and experimenting quickly.</p>\n\n  <div><span class=\"tag-pill\">Mostly free</span><span class=\"tag-pill\">Course</span><span class=\"tag-pill\">Beginner-friendly</span></div>\n\n  <br><a href=\"https://www.deeplearning.ai/courses\" target=\"_blank\">deeplearning.ai/courses ↗</a>\n\n</div>\n\n### **News & Commentary**\n\n<div class=\"resource-card\">\n\n  <h4>The Batch — DeepLearning.AI Newsletter</h4>\n\n  <p>Free AI news and commentary from DeepLearning.AI, written and curated by Andrew Ng's team, with a personal letter from Ng opening each issue. It curates the stories that actually matter — new model releases, research, industry deals, and policy shifts — and explains why they matter, so readers can keep up without being misled by hype. Historically a weekly, as of 2027-01-01 it has at times been publishing roughly twice a week. Clear, balanced, and written to be accessible for both beginners and experts.</p>\n\n  <div><span class=\"tag-pill\">Newsletter</span><span class=\"tag-pill\">Free</span><span class=\"tag-pill\">Beginner-friendly</span></div>\n\n  <br><a href=\"https://www.deeplearning.ai/the-batch\" target=\"_blank\">deeplearning.ai/the-batch ↗</a>\n\n</div>\n\n<div class=\"resource-card\">\n\n  <h4>Import AI — Jack Clark</h4>\n\n  <p>Detailed weekly newsletter from Jack Clark, co-founder of Anthropic. As of 2026-11-01 his role at Anthropic is Head of Public Benefit — a title he took on around March 2026 to lead the Anthropic Institute, the lab's in-house research effort on AI's societal, economic, and legal impacts. He previously served as Anthropic's Head of Policy and, before that, as Policy Director at OpenAI. Running since 2016, the newsletter covers frontier research, policy, and the strategic AI landscape, and as of 2026-11-01 has over 147,000 subscribers. It's free with an optional paid tier; published from jack-clark.net and mirrored on Substack.</p>\n\n  <div><span class=\"tag-pill\">Newsletter</span><span class=\"tag-pill\">Research</span></div>\n\n  <br><a href=\"https://jack-clark.net\" target=\"_blank\">jack-clark.net ↗</a>\n\n</div>\n\n<div class=\"resource-card\">\n\n  <h4>Simon Willison's Blog</h4>\n\n  <p>Practical, technically sharp commentary on LLM developments — how they actually work, what they are good at, and where they fail. Written by an independent researcher and open-source maintainer.</p>\n\n  <div><span class=\"tag-pill\">Blog</span><span class=\"tag-pill\">Technical</span></div>\n\n  <br><a href=\"https://simonwillison.net\" target=\"_blank\">simonwillison.net ↗</a>\n\n</div>\n\n### **Model Playgrounds**\n\n<div class=\"resource-card\">\n\n  <h4>Ollama — Run models locally</h4>\n\n  <p>Download and run open-weight models on your own computer. Free, private, no API costs.</p>\n\n  <div><span class=\"tag-pill\">Free</span><span class=\"tag-pill\">Local</span><span class=\"tag-pill\">Open source</span></div>\n\n  <br><a href=\"https://ollama.com\" target=\"_blank\">ollama.com ↗</a>\n\n</div>\n\n<div class=\"resource-card\">\n\n  <h4>Hugging Face — Model Hub</h4>\n\n  <p>The GitHub of AI models. Browse, download, and test thousands of open models. Essential reference for the open AI ecosystem.</p>\n\n  <div><span class=\"tag-pill\">Free</span><span class=\"tag-pill\">Models</span><span class=\"tag-pill\">Community</span></div>\n\n  <br><a href=\"https://huggingface.co\" target=\"_blank\">huggingface.co ↗</a>\n\n</div>",
+        "title": "Interesting Resources"
+      }
+    }
+  ],
+  "modelCardResults": [
+    {
+      "company": "OpenAI",
+      "name": "GPT-6.2 (Astra & Sol)",
+      "stale": true,
+      "factCheck": {
+        "verdict": "fail",
+        "findings": [
+          {
+            "severity": "blocking",
+            "claim": "GPT-6.2 is OpenAI's current frontier family",
+            "issue": "This presents a superseded lineup as current — the pipeline's primary failure mode. GPT-6.2 Astra was replaced by GPT-6.3 Astra, OpenAI's new flagship, released December 11, 2026 (keeping the same $8/$40 pricing, adding native audio/video input and a 24-hour Persistent mode). As of today (2027-01-01), GPT-6.3 Astra is the current frontier Astra model, not GPT-6.2 Astra. The 'current frontier family' claim must be corrected or reframed historically (e.g., 'as of its November 17, 2026 release')."
+          },
+          {
+            "severity": "blocking",
+            "claim": "The lineup supersedes the earlier ... GPT-6.1 Sol/Terra models",
+            "issue": "Incorrect and internally contradictory. GPT-6.1 Terra (released October 26, 2026) was NOT superseded by GPT-6.2 — it remains a current, separately-listed model in OpenAI's lineup (Dec 2026 sources list GPT-6.1 Terra alongside GPT-6.2 Astra/Sol and GPT-6 Luna). The draft's own 'models' field lists 'GPT-6.1 Terra' as a current model, directly contradicting the claim that it was superseded. GPT-6.2 Sol does succeed GPT-6.1 Sol, but Terra should be removed from the 'superseded' list."
+          },
+          {
+            "severity": "note",
+            "claim": "released on November 17, 2026",
+            "issue": "Correct — confirmed by the OpenAI announcement, OpenAI API release notes, and multiple outlets (November 17, 2026). One Wikipedia page states November 18, but this appears to be a minor error/timezone artifact; the weight of authoritative sources supports November 17. No change needed, but flagging the source discrepancy."
+          },
+          {
+            "severity": "note",
+            "claim": "roughly a 1-million-token context window",
+            "issue": "Accurate. Sources specify the more precise figure of 1.05M tokens for the GPT-6.2 family; 'roughly 1 million' is a fair characterization."
+          }
+        ]
+      },
+      "draftFile": "llms101-automation/drafts/fortnightly-2027-01-01/model-card-gpt-6-2-astra-sol.html",
+      "priorDrafts": [],
+      "unappliedPriorDrafts": [],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": true,
+      "autoApplyHtml": "<div class=\"mcard\" data-tags=\"closed reasoning\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">OpenAI</span>\n      <span class=\"status-badge status-dominant\">Market Leader</span>\n    </div>\n    <div class=\"mcard-name\">GPT-6.2 (Astra &amp; Sol)</div>\n    <div class=\"mcard-models\">GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">At its November 17, 2026 release, GPT-6.2 Astra was OpenAI's top model for the hardest code, research, and long-project reasoning, with Sol delivering near-Astra quality at roughly a quarter of the price.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">GPT-6.2 Astra was superseded as flagship by GPT-6.3 Astra on December 11, 2026, yet still charges the same $8/$40 per million tokens for a lower benchmark score — so you pay top-tier prices for a model that's no longer the best.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:65%\"></div></div>\n        <span class=\"bar-score\">6.5/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:90%\"></div></div>\n        <span class=\"bar-score\">9/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:45%\"></div></div>\n        <span class=\"bar-score\">Premium</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Drafting and polishing plain-language copy a customer will actually read — Sol and Astra tied for the clearest rewrites in independent testing — while Sol handles demanding everyday work at a fraction of Astra's cost.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div></div>\n      <span class=\"cost-tier-name\">Premium</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p><a href=\"https://www.yottalabs.ai/post/gpt-6-3-astra-release-date-pricing-benchmarks\">OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17, 2026</a>, across ChatGPT Work, Codex, and the API, with a context window of roughly 1.05 million tokens. Astra was the flagship tier for the hardest coding and research tasks at $8/$40 per million tokens, while Sol offered near-flagship capability for demanding professional work at $2/$10. As of January 2027, GPT-6.2 Astra has been <a href=\"https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/\">succeeded as flagship by GPT-6.3 Astra (released December 11, 2026)</a>, though GPT-6.2 Sol, GPT-6.1 Terra, and GPT-6 Luna remain current, separately-listed tiers in OpenAI's lineup.</p>\n  </div>\n</div>",
+      "originalCardHtml": "<div class=\"mcard\" data-tags=\"closed reasoning budget\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">OpenAI</span>\n      <span class=\"status-badge status-dominant\">Market Leader</span>\n    </div>\n    <div class=\"mcard-name\">GPT-6.2 (Astra & Sol)</div>\n    <div class=\"mcard-models\">GPT-6.2 Astra, GPT-6.2 Sol, GPT-6 Luna, GPT-6.1 Terra</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">The Astra tier handles the hardest multi-step professional work — long documents, data analysis, and big coding projects — while Sol delivers near-Astra quality on everyday tasks for a fraction of the cost.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">This is a crowded, fast-moving lineup, and OpenAI ships new minor versions every few weeks — so picking the wrong tier (or using a model that's already been superseded) can quietly cost you several times more for the same job.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:75%\"></div></div>\n        <span class=\"bar-score\">7.5/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:94%\"></div></div>\n        <span class=\"bar-score\">9.4/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:55%\"></div></div>\n        <span class=\"bar-score\">Varies by tier</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Reach for Astra when you need a polished, high-stakes deliverable like a board presentation or a careful research summary — and default to the cheaper Sol for routine writing, planning, and email.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot\"></div></div>\n      <span class=\"cost-tier-name\">Premium</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p>GPT-6.2 is OpenAI's current frontier family, released on November 17, 2026, in two main variants: GPT-6.2 Astra for demanding professional work and GPT-6.2 Sol for cheaper everyday tasks, both with roughly a 1-million-token context window. Astra is priced at $8 per million input tokens and $40 per million output tokens, while Sol runs at $2 input and $10 output. The lineup supersedes the earlier GPT-6 Astra (September 2026) and GPT-6.1 Sol/Terra models, and sits alongside the budget-oriented GPT-6 Luna for high-volume, cost-sensitive use.</p>\n  </div>\n</div>",
+      "draftFactCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Source link (yottalabs.ai/post/gpt-6-3-astra-release-date-pricing-benchmarks) is used to support 'OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17, 2026'.",
+            "issue": "The cited page is actually titled and focused on GPT-6.3 Astra (its release date, pricing, and benchmarks), not the GPT-6.2 Astra/Sol launch. The page does mention the Nov 17, 2026 GPT-6.2 date in passing, so the fact is supported, but the link's subject does not cleanly match its label as the primary source for the 6.2 release. A better-matching source (e.g. OpenAI's 'Introducing GPT-6.2 Astra and Sol' announcement) would be more appropriate. Non-blocking."
+          },
+          {
+            "severity": "note",
+            "claim": "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol on November 17, 2026.",
+            "issue": "The Nov 17, 2026 date is well supported by the OpenAI developer community announcement and multiple secondary sources. Note for awareness: Wikipedia's 'GPT-6' article states Nov 18, 2026, while the dedicated 'GPT-6.2' Wikipedia article and OpenAI's own announcement post give Nov 17. The Nov 17 date used in the draft is the better-supported one (the Nov 18 figure appears to reflect press coverage the following day). Not blocking."
+          }
+        ]
+      }
+    },
+    {
+      "company": "Anthropic",
+      "name": "Claude",
+      "stale": true,
+      "factCheck": {
+        "verdict": "fail",
+        "findings": [
+          {
+            "severity": "blocking",
+            "claim": "Alongside these, the broader lineup includes Opus 5.5, Sonnet 5.5, and Haiku 5.5",
+            "issue": "Opus 5.5 and Sonnet 5.5 are no longer current. Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026 (same $4/$20 and $2/$10 prices), superseding the 5.5 versions. Although the draft is framed 'as of December 2, 2026' (when 5.5 was accurate), the content is being published to the live site today (2027-01-01) as the current lineup, which is precisely the pipeline's #1 failure mode: presenting a superseded model lineup as current. The current lineup is Fable 5.2, Opus 5.6, Sonnet 5.6, and Haiku 5.5. Haiku 5.5 is still current."
+          },
+          {
+            "severity": "blocking",
+            "claim": "As of December 2, 2026, the top generally-available Claude model is Fable 5.2...",
+            "issue": "The 'as of December 2, 2026' snapshot is now ~30 days stale at publication time (2027-01-01) and does not reflect the December 21, 2026 release of Opus 5.6/Sonnet 5.6. The date satisfies the house rule that an explicit date be present, but the underlying world-state has changed since that date, so publishing it as-is describes a stale state as current. The 'as of' date should be updated to the current date and the lineup refreshed to Opus 5.6/Sonnet 5.6. Note: Fable 5.2 itself remains the top generally-available model as of today, so that specific claim is still correct."
+          },
+          {
+            "severity": "note",
+            "claim": "priced at $8 per million input tokens and $40 per million output tokens with a 1M-token context window (Fable 5.2, released November 9, 2026, model ID claude-fable-5-2)",
+            "issue": "Verified correct. Fable 5.2 released November 9, 2026 as claude-fable-5-2 at $8/$40 with a 1M-token context window, alongside Mythos 5.2, which is the same underlying model with safeguards lifted, restricted to organizations verified through Anthropic's verification programs. These parts of the draft are accurate; flagged only to confirm."
+          }
+        ]
+      },
+      "draftFile": "llms101-automation/drafts/fortnightly-2027-01-01/model-card-claude.html",
+      "priorDrafts": [
+        {
+          "date": "2026-07-21",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-21/model-card-claude.html"
+        },
+        {
+          "date": "2026-07-22",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-22/model-card-claude.html"
+        },
+        {
+          "date": "2026-08-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-08-01/model-card-claude.html"
+        },
+        {
+          "date": "2026-09-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-09-01/model-card-claude.html"
+        },
+        {
+          "date": "2026-10-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-01/model-card-claude.html"
+        },
+        {
+          "date": "2026-10-03",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-03/model-card-claude.html"
+        },
+        {
+          "date": "2026-11-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-11-01/model-card-claude.html"
+        },
+        {
+          "date": "2026-12-02",
+          "path": "llms101-automation/drafts/fortnightly-2026-12-02/model-card-claude.html"
+        }
+      ],
+      "unappliedPriorDrafts": [
+        {
+          "date": "2026-07-21",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-21/model-card-claude.html"
+        },
+        {
+          "date": "2026-07-22",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-22/model-card-claude.html"
+        },
+        {
+          "date": "2026-08-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-08-01/model-card-claude.html"
+        },
+        {
+          "date": "2026-09-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-09-01/model-card-claude.html"
+        },
+        {
+          "date": "2026-10-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-01/model-card-claude.html"
+        },
+        {
+          "date": "2026-10-03",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-03/model-card-claude.html"
+        },
+        {
+          "date": "2026-11-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-11-01/model-card-claude.html"
+        }
+      ],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": true,
+      "autoApplyHtml": "<div class=\"mcard\" data-tags=\"closed reasoning\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">Anthropic</span>\n      <span class=\"status-badge status-dominant\">Market Leader</span>\n    </div>\n    <div class=\"mcard-name\">Claude</div>\n    <div class=\"mcard-models\">Fable 5.2, Opus 5.6, Sonnet 5.6, Haiku 5.5</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">Careful, reliable reasoning and writing that holds up across long, complex tasks without going off the rails.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">The top Opus tier is genuinely expensive per token, and recent releases now reroute some research requests (like AI pretraining and cryptography work) to older models.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:70%\"></div></div>\n        <span class=\"bar-score\">7/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:93%\"></div></div>\n        <span class=\"bar-score\">9.3/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:48%\"></div></div>\n        <span class=\"bar-score\">Premium</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Drafting, editing, and fact-checking long documents — like reviewing a contract or report and flagging inconsistencies you might have missed.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot\"></div></div>\n      <span class=\"cost-tier-name\">Premium</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p>Claude is Anthropic's family of AI models, spanning the lightweight Haiku 5.5, the balanced Sonnet 5.6, the high-end Opus 5.6, and the top generally-available Fable 5.2. On December 21, 2026, Anthropic released Opus 5.6 and Sonnet 5.6 — replacing the 5.5 versions at the same prices ($4/$20 and $2/$10 per million input/output tokens) — with Sonnet 5.6 now the default on the free Claude plan. With a 1M-token context window on Opus, Claude is built for long-document analysis, careful writing, and reasoning-heavy knowledge work.</p>\n  </div>\n</div>",
+      "originalCardHtml": "<div class=\"mcard\" data-tags=\"closed reasoning\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">Anthropic</span>\n      <span class=\"status-badge status-strong\">Highly Competitive</span>\n    </div>\n    <div class=\"mcard-name\">Claude</div>\n    <div class=\"mcard-models\">Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">Careful, reliable reasoning on long, complex tasks — strong at writing, analysis, and coding over big documents without losing the thread.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">The most capable tier is premium-priced, and the top-end models aren't the fastest or cheapest choice for simple, high-volume work.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:70%\"></div></div>\n        <span class=\"bar-score\">7/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:93%\"></div></div>\n        <span class=\"bar-score\">9.3/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:48%\"></div></div>\n        <span class=\"bar-score\">Premium</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Working through a long report, contract, or research pile — summarizing, drafting, and answering questions while keeping track of the whole document.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div></div>\n      <span class=\"cost-tier-name\">Premium</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p>As of December 2, 2026, the top generally-available Claude model is Fable 5.2 (claude-fable-5-2), released November 9, 2026, priced at $8 per million input tokens and $40 per million output tokens with a 1M-token context window. A restricted-access model, Mythos 5.2, shipped the same day as the same underlying model with some safeguards lifted, available only to organizations verified through Anthropic's verification programs. Alongside these, the broader lineup includes Opus 5.5, Sonnet 5.5, and Haiku 5.5, making Claude a strong fit for long-document analysis, writing, and coding assistance.</p>\n  </div>\n</div>",
+      "draftFactCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "the top generally-available Fable 5.2 ... the high-end Opus 5.6",
+            "issue": "The tier hierarchy (Fable positioned above Opus as the top generally-available tier) is correct and matches Anthropic's lineup. However, note that on some published intelligence-index benchmarks Opus 5.6 (released Dec 21, 2026, after Fable 5.2 on Nov 9, 2026) scores at or above Fable 5.2. The 'top' framing refers to tier/capability positioning rather than every benchmark, so it is defensible, but readers may find the 'top vs high-end' wording slightly counterintuitive given the benchmark overlap."
+          }
+        ]
+      }
+    },
+    {
+      "company": "Google DeepMind",
+      "name": "Gemini",
+      "stale": true,
+      "factCheck": {
+        "verdict": "fail",
+        "findings": [
+          {
+            "severity": "blocking",
+            "claim": "As of December 2026 the frontier tier is the Gemini 4 generation, built around Gemini 4 Carbon... alongside Gemini 4 Argon... plus the faster Hydrogen and Neon variants.",
+            "issue": "Presents a superseded lineup as current — the pipeline's #1 failure mode. As of late December 2026, Google DeepMind's newest model is Gemini Helium (generally available since 18 December 2026, successor to Gemini 4 Hydrogen), and Gemini Titanium (a cyber-defence model, 16 December 2026) also shipped after the Gemini 4 wave. The draft's 'as of December 2026' frontier framing is stale by roughly two weeks. It should name Helium as the newest model, or at minimum be reframed historically."
+          },
+          {
+            "severity": "blocking",
+            "claim": "Gemini 4 Carbon, released on October 28.",
+            "issue": "Incorrect date. October 28, 2026 was the announcement, when Carbon was restricted to a subset of cyber defenders via the Fairwind Program. General availability (gemini-4-carbon on the paid API, AI Studio, AI Ultra) was November 10, 2026. Presenting Oct 28 as the 'release' date conflates announcement with GA."
+          },
+          {
+            "severity": "blocking",
+            "claim": "Below the frontier, the older but still-current Gemini 3.8 Flash... and the ultra-cheap Gemini 3.5 Flash-Lite serve as fast, efficient workhorses.",
+            "issue": "The 'still-current' Flash framing is part of the broader staleness problem. These remain listed as current in late-December 2026 sources, so the Flash claim itself is acceptable, BUT it sits inside the stale 'frontier = Gemini 4' structure. Flag only as part of the reframing needed above; not independently wrong on the Flash-Lite/3.8 status."
+          },
+          {
+            "severity": "note",
+            "claim": "Gemini 4 Argon (generally available October 13, 2026).",
+            "issue": "Accurate. Argon was announced Sep 30, 2026 and reached GA October 13, 2026. Note that Argon has since been routed/retired into Carbon (API routing took effect around Dec 15, 2026), which further dates the 'current' framing."
+          },
+          {
+            "severity": "note",
+            "claim": "Gemini 3.8 Flash (released September 2, 2026).",
+            "issue": "Date is correct — Gemini 3.8 Flash launched September 2, 2026."
+          },
+          {
+            "severity": "note",
+            "claim": "All four Gemini 4 variants share an identical 1 million-token context window and offer adjustable reasoning effort levels.",
+            "issue": "The 1M-token context window is corroborated for the Gemini 4 variants. The 'adjustable reasoning effort' / shared-thinking-level claim is broadly consistent with documented 'thinking level' controls (e.g., Carbon's default MEDIUM), but the specific wording that workloads can 'move between models without rebuilding inputs' is not directly verifiable from available sources; treat as unverified marketing phrasing rather than a confirmed fact."
+          }
+        ]
+      },
+      "draftFile": "llms101-automation/drafts/fortnightly-2027-01-01/model-card-gemini.html",
+      "priorDrafts": [
+        {
+          "date": "2026-07-21",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-21/model-card-gemini.html"
+        },
+        {
+          "date": "2026-07-22",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-22/model-card-gemini.html"
+        },
+        {
+          "date": "2026-08-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-08-01/model-card-gemini.html"
+        },
+        {
+          "date": "2026-09-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-09-01/model-card-gemini.html"
+        },
+        {
+          "date": "2026-10-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-01/model-card-gemini.html"
+        },
+        {
+          "date": "2026-10-03",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-03/model-card-gemini.html"
+        },
+        {
+          "date": "2026-12-02",
+          "path": "llms101-automation/drafts/fortnightly-2026-12-02/model-card-gemini.html"
+        }
+      ],
+      "unappliedPriorDrafts": [
+        {
+          "date": "2026-07-21",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-21/model-card-gemini.html"
+        },
+        {
+          "date": "2026-07-22",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-22/model-card-gemini.html"
+        },
+        {
+          "date": "2026-08-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-08-01/model-card-gemini.html"
+        },
+        {
+          "date": "2026-09-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-09-01/model-card-gemini.html"
+        },
+        {
+          "date": "2026-10-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-01/model-card-gemini.html"
+        },
+        {
+          "date": "2026-10-03",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-03/model-card-gemini.html"
+        }
+      ],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": false,
+      "autoApplyHtml": null,
+      "originalCardHtml": null,
+      "draftFactCheck": {
+        "verdict": "fail",
+        "findings": [
+          {
+            "severity": "blocking",
+            "claim": "above it sit the frontier Gemini 4 models Carbon ... and Argon, plus the cheaper Gemini 3.8 Flash and ultra-low-cost Gemini 3.5 Flash-Lite",
+            "issue": "The prose describes the current frontier lineup as only 'Carbon and Argon' and omits Gemini 4 Neon entirely, even though Neon IS listed in the 'models' field. Neon (released November 18, 2026) is a current frontier model positioned between Carbon and Hydrogen and is described by independent sources as the highest-scoring Gemini model on benchmarks. By naming only Carbon and Argon as the frontier Gemini 4 models and never mentioning Neon in the description, the card presents a stale/incomplete picture of the current lineup. The current GA models as of mid-December 2026 are Gemini 4 Carbon, Neon, Hydrogen, and Argon (plus Helium, 3.8 Flash, and 3.5 Flash-Lite)."
+          },
+          {
+            "severity": "blocking",
+            "claim": "Gemini 4 Carbon ... and Argon",
+            "issue": "The description omits Gemini 4 Hydrogen, which was a current Gemini 4 model (released November 12, 2026). While Helium succeeded Hydrogen in the consumer app, Hydrogen's model ID (gemini-4-hydrogen) remained available via the API through late December 2026 and is part of the Gemini 4 family. More importantly, combined with the Neon omission, the description's characterization of the Gemini 4 family is materially incomplete and misrepresents the current lineup."
+          },
+          {
+            "severity": "note",
+            "claim": "spanning a 1-million-token context window across every tier",
+            "issue": "Slight overgeneralization. Most current Gemini models (including Helium at 1,048,576 tokens and the Gemini 4 tiers) do offer ~1M-token context, but 'across every tier' is a sweeping claim that is not verified for literally every model/variant. Acceptable as approximate but worth tightening."
+          },
+          {
+            "severity": "note",
+            "claim": "Gemini 3.8 Flash ... and ultra-low-cost Gemini 3.5 Flash-Lite",
+            "issue": "Both models exist and are still supported (3.8 Flash released Sept 2, 2026; 3.5 Flash-Lite released July 21, 2026), but they are previous-generation Flash tiers. Google now lists Gemini 3.8 Flash as its 'previous-generation' Flash model. Presenting them alongside the frontier models without noting they are prior-generation is mildly misleading but not independently blocking."
+          }
+        ]
+      }
+    },
+    {
+      "company": "xAI",
+      "name": "Grok",
+      "stale": true,
+      "factCheck": {
+        "verdict": "fail",
+        "findings": [
+          {
+            "severity": "blocking",
+            "claim": "As of late 2026 the current flagship is Grok 4.7, released September 21, 2026, which xAI calls its best model to date.",
+            "issue": "Stale state-of-the-world presented as current. As of today (January 1, 2027), xAI/SpaceXSI has announced Grok 5 as its new frontier flagship (announced Dec 30-31, 2026), which independent tests show beats Grok 4.7. Grok 5 is currently only in a closed/enterprise-gated beta, and xAI's own model page still directs general developers to Grok 4.7 unless they have beta access — so Grok 4.7 remains the generally-available default. But the flat claim that Grok 4.7 is THE current flagship 'as of late 2026' no longer reflects reality on the publication date and will mislead readers. At minimum the content must acknowledge Grok 5's beta existence and be reframed. The release date (Sep 21, 2026), price ($2/$6 per M tokens), 500K context, and 'best model to date' framing for Grok 4.7 itself are all accurate."
+          },
+          {
+            "severity": "blocking",
+            "claim": "Grok 4.3 and 4.20 held 1M-token context windows while Grok 4.7, 4.6, and 4.5 hold 500K.",
+            "issue": "The Grok 4.20 context window is incorrect. Grok 4.3 is correctly 1M tokens, and Grok 4.7/4.6/4.5 are correctly 500K. However, Grok 4.20 is widely documented with a 2M-token context window (the reasoning/non-reasoning/Fast variants), not 1M. Grouping 4.20 with 4.3 at '1M' is a factual error on a quantitative spec."
+          },
+          {
+            "severity": "note",
+            "claim": "'As of late 2026' ... (and the house rule on explicit dates)",
+            "issue": "The phrase 'As of late 2026' is a vague period rather than an explicit calendar date. It is not a bare 'as of writing/as of today' (so not strictly blocking under the house rule's literal wording), but given the content is stale relative to the publication date of 2027-01-01, the 'as of' anchor should be replaced with an explicit, current date to avoid ambiguity."
+          },
+          {
+            "severity": "note",
+            "claim": "Earlier versions such as Grok 4.5 (July 2026), Grok 4.3 (April 2026), and the Grok 4.20 variants (March 2026)",
+            "issue": "Dates are broadly correct at the month level (Grok 4.5 ~July 8, 2026; Grok 4.3 beta April 17 / GA April 30, 2026; Grok 4.20 API ~March 10, 2026). No correction needed, but note that the 'models' field lists 'Grok 4.7, Grok 4.7 Fast, Grok 4.6, Grok 4.5' — 'Grok 4.7 Fast' could not be confirmed as a shipped model in sources, and the field omits 4.3/4.20 which the description discusses; worth a human glance."
+          }
+        ]
+      },
+      "draftFile": "llms101-automation/drafts/fortnightly-2027-01-01/model-card-grok.html",
+      "priorDrafts": [
+        {
+          "date": "2026-07-21",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-21/model-card-grok.html"
+        },
+        {
+          "date": "2026-07-22",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-22/model-card-grok.html"
+        },
+        {
+          "date": "2026-09-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-09-01/model-card-grok.html"
+        },
+        {
+          "date": "2026-10-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-01/model-card-grok.html"
+        },
+        {
+          "date": "2026-10-03",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-03/model-card-grok.html"
+        },
+        {
+          "date": "2026-11-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-11-01/model-card-grok.html"
+        }
+      ],
+      "unappliedPriorDrafts": [
+        {
+          "date": "2026-07-21",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-21/model-card-grok.html"
+        },
+        {
+          "date": "2026-07-22",
+          "path": "llms101-automation/drafts/fortnightly-2026-07-22/model-card-grok.html"
+        },
+        {
+          "date": "2026-09-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-09-01/model-card-grok.html"
+        },
+        {
+          "date": "2026-10-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-01/model-card-grok.html"
+        },
+        {
+          "date": "2026-10-03",
+          "path": "llms101-automation/drafts/fortnightly-2026-10-03/model-card-grok.html"
+        }
+      ],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": true,
+      "autoApplyHtml": "<div class=\"mcard\" data-tags=\"closed reasoning budget\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">xAI</span>\n      <span class=\"status-badge status-strong\">Highly Competitive</span>\n    </div>\n    <div class=\"mcard-name\">Grok</div>\n    <div class=\"mcard-models\">Grok 4.7, Grok 4.6, Grok 4.5, Grok 4.3, Grok 4.20, Grok 5 (beta)</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">Strong reasoning at a low price, paired with live access to real-time data from X, plus unusually large context windows on some variants.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">The newest and strongest model, Grok 5, is locked behind an application-only beta, so most people are still steered to the older Grok 4.7 as the real default.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:80%\"></div></div>\n        <span class=\"bar-score\">8/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:85%\"></div></div>\n        <span class=\"bar-score\">8.5/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:78%\"></div></div>\n        <span class=\"bar-score\">Low</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Asking questions about breaking news and current conversations, since Grok can pull live, up-to-the-minute information from X that most rival chatbots can't.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div></div>\n      <span class=\"cost-tier-name\">Low</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p>Grok is xAI's family of large language models. The generally available default is <strong>Grok 4.7</strong>, released September 21, 2026, which xAI calls its best model to date; it runs a 500K-token context window at $2 per million input tokens and $6 per million output tokens. <a href=\"https://ai-tldr.dev/releases/xai-grok-5/\">On December 30–31, 2026, xAI (now operating as SpaceX Super Intelligence) announced <strong>Grok 5</strong>, a new frontier flagship that independent index scores show meaningfully beats Grok 4.7</a> — but it launched as an application-only beta limited largely to selected enterprise teams, so Grok 4.7 remains the standard choice for most developers for now. Context windows vary by variant: <a href=\"https://council-ai.app/models/grok-4-20\">Grok 4.7, 4.6 and 4.5 hold 500K tokens, Grok 4.3 holds 1M, and Grok 4.20 is the long-context variant at 2M tokens</a>, making it well suited to reading entire codebases, document archives, or long contracts in a single pass.</p>\n  </div>\n</div>",
+      "originalCardHtml": "<div class=\"mcard\" data-tags=\"closed reasoning\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">xAI</span>\n      <span class=\"status-badge status-strong\">Highly Competitive</span>\n    </div>\n    <div class=\"mcard-name\"><a href=\"https://x.ai/grok\" target=\"_blank\" rel=\"noopener\">Grok</a></div>\n    <div class=\"mcard-models\">Grok 4.7, Grok 4.7 Fast, Grok 4.6, Grok 4.5</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">A fast-moving reasoning model with real-time access to X's live data stream, plus strong coding and long-running agentic work at a low price.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">The lineup changes almost monthly, so the \"current\" model is a moving target — guides and even some third-party pages routinely name versions that are already superseded.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:85%\"></div></div>\n        <span class=\"bar-score\">8.5/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:84%\"></div></div>\n        <span class=\"bar-score\">8.4/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:70%\"></div></div>\n        <span class=\"bar-score\">Low</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Asking about breaking news or a live conversation on X and getting an answer grounded in what's happening right now, not just older training data.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot active\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div></div>\n      <span class=\"cost-tier-name\">Low</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p>Grok is xAI's family of reasoning models. \nAs of late 2026 the current flagship is Grok 4.7, released September 21, 2026, which xAI calls its best model to date.\n \nIt has a 500,000-token context window, four reasoning levels, and costs $2/$6 per million tokens.\n Earlier versions such as Grok 4.5 (July 2026), Grok 4.3 (April 2026), and the Grok 4.20 variants (March 2026) are now older models, not the current standouts; note that \nGrok 4.3 and 4.20 held 1M-token context windows while Grok 4.7, 4.6, and 4.5 hold 500K.\n \nGrok 4.7 is the current flagship for code, agentic work, and general knowledge tasks, and a sensible default for most everyday requests.\n</p>\n  </div>\n</div>",
+      "draftFactCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Grok 4.7 ... which xAI calls its best model to date",
+            "issue": "Grok 4.7 is the best generally-available model, which the draft makes clear, but with Grok 5 (beta) now announced (Dec 30-31, 2026) and described by xAI/independent indices as beating Grok 4.7, the unqualified phrase 'best model to date' is slightly stale. The draft's surrounding context resolves this (it frames 4.7 as the GA default and notes Grok 5 beats it), so this is non-blocking, but tightening to 'best generally available model' would be cleaner."
+          },
+          {
+            "severity": "note",
+            "claim": "On December 30–31, 2026, xAI (now operating as SpaceX Super Intelligence) announced Grok 5",
+            "issue": "Accurate. For precision: the company's current trade name is SpaceXSI / SpaceX Super Intelligence LLC (renamed from SpaceXAI in October 2026), and the Grok 5 announcement page is signed 'SpaceX Super Intelligence LLC.' The 'maker' field still lists 'xAI', which is the legacy name; this is acceptable as xAI remains the widely-recognized originating name, but the two fields use different naming conventions."
+          }
+        ]
+      }
+    },
+    {
+      "company": "Meta AI",
+      "name": "Llama",
+      "stale": false,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Meta's frontier flagship work now runs through its Muse line... Muse Spark launched proprietary in April 2026",
+            "issue": "Accurate but incomplete. By the 'as of November 2026' reference date, the Muse line had expanded beyond Spark to include a higher API tier, Muse Wonder (introduced October 12, 2026), plus Muse Ember (November 2026). Describing the frontier work via Spark alone is slightly stale as a characterization of the flagship tier, though every specific dated fact cited in the draft is correct. Muse Spark itself was introduced April 8, 2026 (the draft's 'April 2026' is consistent)."
+          }
+        ]
+      },
+      "draftFile": null,
+      "priorDrafts": [],
+      "unappliedPriorDrafts": [],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": false,
+      "autoApplyHtml": null,
+      "originalCardHtml": null,
+      "draftFactCheck": null
+    },
+    {
+      "company": "Meta Superintelligence Labs",
+      "name": "Muse Wonder",
+      "stale": false,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "superseding the earlier lightweight Muse Spark 1.3 (September 2, 2026) as the company's flagship",
+            "issue": "Release date (September 2, 2026), tier ('lightweight'), and maker are all correct, and Muse Wonder/Wonder Full (Oct 12, 2026) is confirmed as the current frontier family by sources as recent as late Dec 2026/Jan 2027. However, the 'flagship' framing is slightly loose: Muse Wonder is widely described as Meta Superintelligence Labs' FIRST frontier-class model, and Muse Spark was the lightweight/low-latency tier rather than a prior frontier flagship. Calling Spark 1.3 the previous 'flagship' that Wonder 'supersedes' overstates Spark's positioning. Consider rephrasing to 'succeeding the lightweight Muse Spark line' to avoid implying Spark 1.3 was a frontier flagship. Not blocking as the lineup and dates are current and correct."
+          },
+          {
+            "severity": "note",
+            "claim": "Muse Spark 1.3 ... lightweight tier (listed as a current model entry)",
+            "issue": "Spark 1.3 (Sep 2, 2026) was the current Spark version at the Wonder launch, but the Spark line has continued to evolve since (e.g., reporting of a 'Muse Glimmer 1.5' in December 2026). Listing Spark 1.3 as the representative current lightweight tier is acceptable for an Oct 2026-anchored card but may become stale; verify the lightweight tier is still 1.3 at publication time. Not embarrassing/borderline, hence note only."
+          }
+        ]
+      },
+      "draftFile": null,
+      "priorDrafts": [],
+      "unappliedPriorDrafts": [],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": false,
+      "autoApplyHtml": null,
+      "originalCardHtml": null,
+      "draftFactCheck": null
+    },
+    {
+      "company": "DeepSeek",
+      "name": "DeepSeek V4.1",
+      "stale": true,
+      "factCheck": {
+        "verdict": "fail",
+        "findings": [
+          {
+            "severity": "blocking",
+            "claim": "As of November 1, 2026, DeepSeek's current fast-tier model is DeepSeek-V4.1-Flash-1017, the October 17, 2026 refresh of the V4.1-Flash model.",
+            "issue": "This presents a superseded lineup as current. While the statement is scoped to 'as of November 1, 2026' (satisfying the explicit-date house rule), it would publish on 2027-01-01 presenting 1017 as the current fast-tier model with no indication it has been superseded. DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, 2026, which is now the current fast-tier checkpoint served under 'deepseek-flash'. The page should be updated to reflect 1214 as current (or explicitly note that 1017 has since been superseded by the Dec 14, 2026 '1214' refresh)."
+          },
+          {
+            "severity": "note",
+            "claim": "DeepSeek-V4.1-Flash-1017 (served as 'deepseek-flash')",
+            "issue": "Accurate as of the 1017 era, but the 'deepseek-flash' API ID now resolves to the newer 1214 checkpoint (released Dec 14, 2026). The model ID mapping described is no longer current as of publication date."
+          }
+        ]
+      },
+      "draftFile": "llms101-automation/drafts/fortnightly-2027-01-01/model-card-deepseek-v4-1.html",
+      "priorDrafts": [
+        {
+          "date": "2026-11-01",
+          "path": "llms101-automation/drafts/fortnightly-2026-11-01/model-card-deepseek-v4-1.html"
+        }
+      ],
+      "unappliedPriorDrafts": [],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": true,
+      "autoApplyHtml": "<div class=\"mcard\" data-tags=\"open budget reasoning\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">DeepSeek</span>\n      <span class=\"status-badge status-disruptor\">Disruptor</span>\n    </div>\n    <div class=\"mcard-name\">DeepSeek V4.1 Flash</div>\n    <div class=\"mcard-models\">V4.1-Flash-1214 (current, served as deepseek-flash), V4.1-Flash-1017, V4.1-Flash</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">Near-frontier agentic and coding performance at an open-weights, ultra-cheap price, now with computer use and parallel tool calls that cut the wall-clock time of long agent tasks.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">Headline benchmark gains are vendor-reported, it still trails the very best closed models on most tests, and DeepSeek's China-based hosting carries data-privacy and censorship concerns that have drawn regulatory scrutiny.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:85%\"></div></div>\n        <span class=\"bar-score\">8.5/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:78%\"></div></div>\n        <span class=\"bar-score\">7.8/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:94%\"></div></div>\n        <span class=\"bar-score\">Ultra-low</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Running long, multi-step automated tasks cheaply — like having an assistant click through web pages, fill forms, and gather information across a big batch of documents.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div></div>\n      <span class=\"cost-tier-name\">Ultra-low</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p>DeepSeek V4.1 Flash is DeepSeek's fast-tier, MIT-licensed open model, served through the API name deepseek-flash. \nOn December 14, 2026, DeepSeek updated it with the DeepSeek-V4.1-Flash-1214 checkpoint, which now serves its web chat, app and API under the unchanged model name deepseek-flash; the current checkpoint is DeepSeek-V4.1-Flash-1214.\n \nThe 1017 snapshot (October 17, 2026) followed the September 10 release; the API model ID and token pricing stayed the same across all three.\n \nDeepSeek released V4.1-Flash-1214 on December 14, 2026: open weights under the MIT licence, parallel tool calls, computer use and a 1M-token context.\n It's aimed at cheap, long-horizon agentic work such as coding and tool-using automation.</p>\n  </div>\n</div>",
+      "originalCardHtml": "<div class=\"mcard\" data-tags=\"open budget reasoning\">\n  <div class=\"mcard-header\">\n    <div class=\"mcard-top\">\n      <span class=\"mcard-company\">DeepSeek</span>\n      <span class=\"status-badge status-disruptor\">Disruptor</span>\n    </div>\n    <div class=\"mcard-name\"><a href=\"https://www.deepseek.com/\" target=\"_blank\" rel=\"noopener\">DeepSeek V4.1</a></div>\n    <div class=\"mcard-models\">DeepSeek-V4.1-Flash-1017 (served as \"deepseek-flash\"), DeepSeek-V4.1-Flash (original Sept 10 checkpoint)</div>\n  </div>\n  <div class=\"mcard-body\">\n    <div class=\"superpower-label\">Core superpower</div>\n    <div class=\"superpower\">Near-frontier coding and agentic task performance at a tiny fraction of the usual price, with open weights you can download and self-host.</div>\n    <div class=\"tradeoff-label\">Key trade-off</div>\n    <div class=\"tradeoff\">It still trails the top closed models on the hardest reasoning and coding tests, and its benchmark numbers are self-reported by DeepSeek rather than independently verified.</div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Speed</span>\n        <div class=\"bar-track\"><div class=\"bar-fill speed\" style=\"width:90%\"></div></div>\n        <span class=\"bar-score\">9/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Reasoning</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:75%\"></div></div>\n        <span class=\"bar-score\">7.5/10</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-label\">Cost</span>\n        <div class=\"bar-track\"><div class=\"bar-fill cost\" style=\"width:97%\"></div></div>\n        <span class=\"bar-score\">Ultra-low</span>\n      </div>\n    </div>\n    <div class=\"bestfor\">\n      <div class=\"bestfor-label\">Best non-technical use</div>\n      <div class=\"bestfor-text\">Dropping an entire stack of contracts, reports, or a long document into one prompt for summarizing, extraction, or Q&A without worrying about per-use cost.</div>\n    </div>\n    <div class=\"cost-tier\">\n      <span class=\"cost-label\">Cost tier</span>\n      <div class=\"cost-dots\"><div class=\"cost-dot active\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div><div class=\"cost-dot\"></div></div>\n      <span class=\"cost-tier-name\">Ultra-low</span>\n    </div>\n  </div>\n  <div class=\"seo-content\">\n    <p>As of November 1, 2026, DeepSeek's current fast-tier model is <strong>DeepSeek-V4.1-Flash-1017</strong>, the October 17, 2026 refresh of the V4.1-Flash model that first launched September 10, 2026. <span>It is served through the DeepSeek API under the same \"deepseek-flash\" model ID at unchanged pricing, and DeepSeek also released it as open weights on Hugging Face.</span> The 1017 update reports notably higher scores than the original September checkpoint — for example, <span>Humanity's Last Exam (without tools) rising from 36.8 to 42.6 and Terminal-Bench 4.0 from 31.2 to 42.3</span> — alongside shorter, faster outputs. With a 1-million-token context window, it's well suited to high-volume chat, document analysis, and coding or agentic workflows where latency and per-token cost matter most.</p>\n  </div>\n</div>",
+      "draftFactCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "DeepSeek released V4.1-Flash-1214 ... the 1017 snapshot (October 17, 2026) followed the September 10 release",
+            "issue": "Dates and lineup are correct and current (V4.1-Flash-1214 is the current checkpoint served as deepseek-flash as of the Dec 14, 2026 changelog; 1017 = Oct 17, 2026; original launch = Sep 10, 2026). Minor caveat: at least one serving/recipe source lists the original launch checkpoint with a '0909' / Sep 9, 2026 tag, but DeepSeek's own changelog and the majority of sources give Sep 10, 2026 as the release date, so 'September 10' is well-supported. Not blocking."
+          },
+          {
+            "severity": "note",
+            "claim": "the API model ID and token pricing stayed the same across all three",
+            "issue": "Accurate per DeepSeek's changelog (API calling method and pricing unchanged across the 1017 and 1214 updates; all served as deepseek-flash). No correction needed; flagged only because the content presents it as an absolute and pricing details can drift over time."
+          }
+        ]
+      }
+    },
+    {
+      "company": "Alibaba",
+      "name": "Qwen",
+      "stale": false,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Qwen4-Max is a sparse mixture-of-experts model with 2.4 trillion total parameters and roughly 71 billion active per token.",
+            "issue": "The 71B-active and MoE/1M-context figures are correct, but several sources describe the 2.4T figure as the 'backbone' parameter count, with an additional ~328B n-gram embedding parameters on top, so '2.4 trillion total' is a slight simplification. The figure is nonetheless widely reported as-is (including by honeyhive and neurohive), so this is a minor precision note, not a blocking error."
+          }
+        ]
+      },
+      "draftFile": null,
+      "priorDrafts": [],
+      "unappliedPriorDrafts": [],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": false,
+      "autoApplyHtml": null,
+      "originalCardHtml": null,
+      "draftFactCheck": null
+    },
+    {
+      "company": "Moonshot AI",
+      "name": "Kimi",
+      "stale": false,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Kimi K3.1 Pro is Moonshot AI's current flagship.",
+            "issue": "Accurate as of today (2027-01-01): K3.1 Pro launched Oct 23, 2026 and remains the newest flagship in sources dated as recently as mid-December 2026. The draft correctly anchors its chronology to the explicit Oct 23, 2026 launch date rather than a bare 'as of writing', so it satisfies the house date rule. No action needed, but because this pipeline's top failure mode is stale flagships, re-verify before each republish in case a K3.2/K4 ships."
+          },
+          {
+            "severity": "note",
+            "claim": "About $2 per million input tokens and $10 per million output tokens.",
+            "issue": "Correct for K3.1 Pro standard ($2/$10). Note the Highspeed variant is priced higher than the standard model, so the cited prices apply to K3.1 Pro, not to the Highspeed variant mentioned in the same sentence. Not misleading as written, but worth knowing."
+          }
+        ]
+      },
+      "draftFile": null,
+      "priorDrafts": [],
+      "unappliedPriorDrafts": [],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": false,
+      "autoApplyHtml": null,
+      "originalCardHtml": null,
+      "draftFactCheck": null
+    },
+    {
+      "company": "Mistral AI",
+      "name": "Mistral",
+      "stale": false,
+      "factCheck": {
+        "verdict": "pass",
+        "findings": [
+          {
+            "severity": "note",
+            "claim": "Mistral published its open weights on Hugging Face on October 29, 2026, under the Mistral Ecosystem Open-Weight License (link: https://cellcog.ai/blog/mistral-large-4/)",
+            "issue": "The factual claim is correct — weights landed on Hugging Face Oct 29, 2026 under the Mistral Ecosystem Open-Weight License. However, the cited source (cellcog.ai) could not be located or verified in searches. The authoritative source for this exact claim is the Hugging Face blog post 'Welcome Le Chonk: Mistral Large 4 on Hugging Face' (huggingface.co/blog/mistral-large4). Consider swapping to a verifiable link."
+          },
+          {
+            "severity": "note",
+            "claim": "The lineup also includes the balanced Mistral Medium 3.5 (released April 2026)",
+            "issue": "Date is correct (April 28–29, 2026). Worth knowing: both Mistral Medium 3.5 and Mistral Large 3 were deprecated on October 31, 2026, with an API retirement date of April 30, 2027, and Mistral names Large 4 as their replacement. They remain accessible until retirement, so presenting them in the current lineup is defensible, but the deprecation status is a borderline freshness concern."
+          }
+        ]
+      },
+      "draftFile": null,
+      "priorDrafts": [],
+      "unappliedPriorDrafts": [],
+      "error": null,
+      "justApplied": false,
+      "slug": null,
+      "appliedDraftDate": null,
+      "autoApplied": false,
+      "autoApplyHtml": null,
+      "originalCardHtml": null,
+      "draftFactCheck": null
+    }
+  ],
+  "spotAuditFindings": [
+    {
+      "area": "Tracker",
+      "issue": "GPT-6.3 Astra (OpenAI's new flagship, released Dec 11, 2026) is missing. It topped multiple independent leaderboards (Vals Index, Terminal-Bench, Epoch Capabilities Index) on launch and supersedes the GPT-6.1 Sol/Terra and GPT-6 rows currently tracked. Note GPT-6.2 Astra (mid-November) also came and went, so the tracker's GPT flagship is two generations stale."
+    },
+    {
+      "area": "Tracker",
+      "issue": "Claude Opus 5.6 and Claude Sonnet 5.6 (released Dec 21, 2026) are missing. They are direct successors to the tracked Opus 5.5 and Sonnet 5.5, released at identical per-token pricing, and Claude Code made them the defaults the next day. Also, current Anthropic flagship Claude Fable 5.2 supersedes the tracked Fable 5.1."
+    },
+    {
+      "area": "Tracker",
+      "issue": "Gemini Helium (Google, released Dec 18, 2026, replacing Gemini 4 Hydrogen at the same $1.50/$7.50) is missing, as is the earlier Gemini 4 Neon (Nov 18). The tracked Gemini rows (Gemini 4 Argon, 3.8/3.5 Flash) are several releases behind Google's current lineup."
+    }
+  ],
+  "courseResult": {
+    "total": 16,
+    "dead": [],
+    "moved": [],
+    "unverified": [],
+    "facts": [
+      {
+        "name": "Elements of AI",
+        "url": "https://www.elementsofai.com/",
+        "status": "ok",
+        "note": "Course exists and remains free. Confirmed free online course by University of Helsinki and MinnaLearn for non-experts, no programming or complex math required, matching tier/level/summary. (Note: some sources credit Reaktor rather than MinnaLearn as co-creator, but official site and recent sources confirm MinnaLearn.)"
+      },
+      {
+        "name": "Claude Academy",
+        "url": "https://academy.claude.com/",
+        "status": "ok",
+        "note": "Claude Academy exists and is free (Anthropic). Confirmed AI Fluency: Framework and foundations course with 14 lessons, ~4 hours, plus an 'AI capabilities and limitations' course on what LLMs can and cannot do. Some content is Claude-specific. Matches tier/level/summary."
+      },
+      {
+        "name": "Neural Networks",
+        "url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "status": "ok",
+        "note": "3Blue1Brown neural networks video series exists and is free to watch (creator accepts optional support). Animated visual lessons on how neural networks work. Matches tier/level/summary."
+      },
+      {
+        "name": "Generative AI for Beginners",
+        "url": "https://github.com/microsoft/generative-ai-for-beginners",
+        "status": "ok",
+        "note": "Exists on GitHub (v3), 21 lessons on building with generative AI with Python/TypeScript code examples, MIT license. Last pushed Nov 2026. Matches free/beginner tier and summary."
+      },
+      {
+        "name": "LLM Course",
+        "url": "https://huggingface.co/learn/llm-course",
+        "status": "ok",
+        "note": "Hugging Face LLM Course exists at the given URL, free and open-source, hands-on with Hugging Face tools, classified intermediate. Matches tier/level/summary."
+      },
+      {
+        "name": "Practical Deep Learning for Coders",
+        "url": "https://course.fast.ai/",
+        "status": "ok",
+        "note": "fast.ai Practical Deep Learning for Coders exists and is free. Part 2 ('Deep Learning Foundations to Stable Diffusion') contains over 30 hours of video building Stable Diffusion from scratch. Matches free/intermediate tier and summary."
+      },
+      {
+        "name": "CS50's Introduction to AI with Python",
+        "url": "https://cs50.harvard.edu/ai/",
+        "status": "ok",
+        "note": "CS50's Introduction to AI with Python exists, free to take online (fully open on cs50.harvard.edu and free to audit on edX), 7 weeks, verified certificate optional/paid, assumes CS50x or ~1 year of Python. Matches tier/level/summary."
+      },
+      {
+        "name": "Neural Networks: Zero to Hero",
+        "url": "https://karpathy.ai/zero-to-hero.html",
+        "status": "ok",
+        "note": "Karpathy's Neural Networks: Zero to Hero exists, free video lectures building neural networks from scratch in code up to a GPT, MIT-licensed, needs Python and intro math. Matches free/advanced tier and summary."
+      },
+      {
+        "name": "CS224N: Natural Language Processing with Deep Learning",
+        "url": "https://web.stanford.edu/class/cs224n/",
+        "status": "ok",
+        "note": "Stanford CS224N exists at the given URL. Complete lecture videos from prior years (e.g. 2024 YouTube playlist) are publicly available for free; the current class is for enrolled students. Matches free/advanced tier and summary."
+      },
+      {
+        "name": "AI for Everyone",
+        "url": "https://www.coursera.org/learn/ai-for-everyone",
+        "status": "ok",
+        "note": "AI for Everyone by DeepLearning.AI (Andrew Ng) on Coursera exists, ~7 hours/4 modules, beginner, no prior experience required. Certificate costs $49 (paid tier accurate, though videos can be streamed free on DeepLearning.AI). Matches tier/level/summary."
+      },
+      {
+        "name": "Google AI Essentials",
+        "url": "https://www.coursera.org/specializations/ai-essentials-google",
+        "status": "ok",
+        "note": "Google AI Essentials exists as a five-course beginner Specialization on Coursera by Google, about using AI tools for daily tasks. Requires paid Coursera enrollment (cannot be taken free). Matches paid/beginner tier and summary."
+      },
+      {
+        "name": "AI Foundations for Everyone",
+        "url": "https://www.coursera.org/specializations/ai-foundations-for-everyone",
+        "status": "issue",
+        "note": "Specialization exists (IBM on Coursera), beginner, no prior AI background, ~4 weeks at 10 hours/week, paid — all consistent. Discrepancy: the summary calls it 'multi-course'; current listings describe it as a 4-course series (some older sources say 3 courses). Course count/content has shifted over time, so the generic 'multi-course' summary is broadly accurate but imprecise."
+      },
+      {
+        "name": "Prompt Engineering for ChatGPT",
+        "url": "https://www.coursera.org/learn/prompt-engineering",
+        "status": "issue",
+        "note": "Course exists (Vanderbilt, Jules White), beginner, covers getting better results from ChatGPT/LLMs. However, tier listed as 'paid' is questionable: multiple sources confirm the course is free to audit, with only the optional certificate costing $49. Per the 'free = can be followed without paying' rule, it is arguably free. Duration '2 weeks at 10 hours/week' is roughly consistent with ~18 hours."
+      },
+      {
+        "name": "Machine Learning Specialization",
+        "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+        "status": "ok",
+        "note": "Machine Learning Specialization by Stanford Online and DeepLearning.AI (Andrew Ng) exists, three-course beginner-friendly program on ML fundamentals. Coursera labels it beginner; paid via Coursera (videos free on DeepLearning.AI, certificate paid). Matches tier/level/summary."
+      },
+      {
+        "name": "Deep Learning Specialization",
+        "url": "https://www.coursera.org/specializations/deep-learning",
+        "status": "ok",
+        "note": "Deep Learning Specialization by DeepLearning.AI exists, five-course series on deep learning fundamentals, intermediate, ~3 months at 10 hours/week, paid on Coursera. Matches tier/level/summary."
+      },
+      {
+        "name": "Generative AI with Large Language Models",
+        "url": "https://www.coursera.org/learn/generative-ai-with-llms",
+        "status": "ok",
+        "note": "Generative AI with Large Language Models exists (DeepLearning.AI + AWS; instructors include Chris Fregly), intermediate, covers how generative AI works and deploying it, ~2-3 weeks at 10 hours/week. Free to audit but certificate/Coursera paid, consistent with intermediate/paid listing. Matches tier/level/summary."
+      }
+    ],
+    "error": null,
+    "clean": false
+  },
+  "trackerPRs": [
+    {
+      "number": 58,
+      "title": "Monthly Model Tracker refresh (2026-12-02)",
+      "url": "https://github.com/llms-101-cp/llms-101-website/pull/58",
+      "createdAt": "2026-12-02T06:55:42Z",
+      "ageDays": 30
+    }
+  ],
+  "fatalError": null
+}
