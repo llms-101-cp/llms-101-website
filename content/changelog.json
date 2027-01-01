@@ -749,5 +749,15 @@
         "url": "/models.html"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "area": "Tracker",
+        "text": "Monthly Model Tracker updated — top models include GPT-6.3 Astra, Gemini 4 Carbon, Claude Opus 5.6 and 17 more.",
+        "url": "/tracker"
+      }
+    ]
   }
 ]
