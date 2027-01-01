@@ -709,5 +709,35 @@
         "url": "/trends/view-article.html?article=ai-meeting-bots-consent-recording"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "items": [
+      {
+        "area": "Site",
+        "text": "Resources page updated — corrected stale facts found during the fortnightly review.",
+        "url": "/resources"
+      },
+      {
+        "area": "Models",
+        "text": "OpenAI — GPT-6.2 (Astra & Sol) card updated (monthly review auto-applied).",
+        "url": "/models.html"
+      },
+      {
+        "area": "Models",
+        "text": "Anthropic — Claude card updated (monthly review auto-applied).",
+        "url": "/models.html"
+      },
+      {
+        "area": "Models",
+        "text": "xAI — Grok card updated (monthly review auto-applied).",
+        "url": "/models.html"
+      },
+      {
+        "area": "Models",
+        "text": "DeepSeek — DeepSeek V4.1 card updated (monthly review auto-applied).",
+        "url": "/models.html"
+      }
+    ]
   }
 ]

@@ -1,13 +1,14 @@
 {
   "gpt-amp-o-series": "2026-07-21",
-  "claude": "2026-12-02",
+  "claude": "2027-01-01",
   "gemini": "2026-12-02",
-  "grok": "2026-11-01",
+  "grok": "2027-01-01",
   "muse-spark": "2026-10-01",
   "qwen": "2026-12-02",
   "kimi": "2026-11-01",
   "llama": "2026-11-01",
-  "deepseek-v4-1": "2026-11-01",
+  "deepseek-v4-1": "2027-01-01",
   "mistral": "2026-11-01",
-  "gpt-6-astra-sol-luna-amp-o-series": "2026-12-02"
+  "gpt-6-astra-sol-luna-amp-o-series": "2026-12-02",
+  "gpt-6-2-astra-sol": "2027-01-01"
 }
