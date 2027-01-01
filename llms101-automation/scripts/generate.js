@@ -122,8 +122,8 @@ async function generateJSON(prompt, label, maxTokens = 3500) {
   log(`Generating (web_search enabled): ${label}`);
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-5',
-      max_tokens: maxTokens,
+      model: 'claude-sonnet-5-6',
+      max_tokens: Math.max(maxTokens, 16000),
       system: prompt.system,
       messages: [{ role: 'user', content: prompt.user }],
       tools: [WEB_SEARCH_TOOL]
@@ -153,8 +153,8 @@ async function generateHTML(prompt, label) {
   log(`Generating (web_search enabled): ${label}`);
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-5',
-      max_tokens: 8000,
+      model: 'claude-sonnet-5-6',
+      max_tokens: 16000,
       system: prompt.system,
       messages: [{ role: 'user', content: prompt.user }],
       tools: [WEB_SEARCH_TOOL]

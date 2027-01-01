@@ -1028,6 +1028,17 @@ Rules used when it was built — keep them when editing:
 
 ---
 
+## Models used (changed 2027-01-02)
+
+Weekly planning, node gate and writing: `claude-sonnet-5-6`. All fact-checks,
+repairs, full-site review, course check, spot check and tracker: `claude-opus-5-6`.
+Every call logs a `USAGE {...}` line with tokens, searches and estimated cost.
+In a same-draft test, Sonnet 5.6 fact-checking cost no less than Opus 5.6.
+`tracker.html`'s "Updated" date is set only by `generate-tracker.js`. The monthly
+workflow accepts `tracker_only=true` (skip the review) and `tracker_model`.
+
+---
+
 ## Full-Site Review — hybrid cadence (added 2026-07-21; restructured 2026-07-22)
 
 > Cadence note: this ran every 2 weeks at first. Since 2026-07-22 it is a

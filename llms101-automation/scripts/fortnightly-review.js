@@ -199,10 +199,10 @@ function allTextBlocks(message) {
   return message.content.filter(b => b.type === 'text').map(b => b.text).join('\n');
 }
 
-async function generateWithWebSearch(client, prompt, label, { maxTokens = 4000 } = {}) {
+async function generateWithWebSearch(client, prompt, label, { maxTokens = 16000 } = {}) {
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-8',
+      model: 'claude-opus-5-6',
       max_tokens: maxTokens,
       system: prompt.system,
       messages: [{ role: 'user', content: prompt.user }],
@@ -598,8 +598,8 @@ An empty findings array is the expected result most fortnights.`;
 
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-8',
-      max_tokens: 2000,
+      model: 'claude-opus-5-6',
+      max_tokens: 16000,
       system,
       messages: [{ role: 'user', content: user }],
       tools: [WEB_SEARCH_TOOL]
@@ -922,36 +922,6 @@ async function updateModelsBadge(todayISO) {
   }
 }
 
-// ─── tracker.html "Updated …" badge auto-updater ─────────────────────────────
-async function updateTrackerBadge(todayISO) {
-  try {
-    const d = new Date(todayISO + 'T12:00:00Z');
-    const day = d.getUTCDate();
-    const v = day % 100;
-    const s = ['th', 'st', 'nd', 'rd'];
-    const ord = day + (s[(v - 20) % 10] || s[v] || s[0]);
-    const month = d.toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' });
-    const year = d.getUTCFullYear();
-    const dateStr = `${ord} ${month} ${year}`;
-
-    const html = await fs.readFile(TRACKER_HTML, 'utf8');
-    const updated = html.replace(
-      /(<span class="updated-badge">Updated )[^<]+(< *\/span>)/,
-      `$1${dateStr}$2`
-    );
-    if (updated === html) {
-      log('tracker.html badge: no match found for update pattern — skipping.');
-      return false;
-    }
-    await fs.writeFile(TRACKER_HTML, updated, 'utf8');
-    log(`tracker.html badge updated to "Updated ${dateStr}"`);
-    return true;
-  } catch (err) {
-    log(`WARNING: could not update tracker.html badge — ${err.message}`);
-    return false;
-  }
-}
-
 // ─── ai-courses.html "Checked …" badge ──────────────────────────────────────
 // Unlike the badges above, only bumped when the course check came back clean.
 async function updateCoursesBadge(todayISO) {
@@ -1074,15 +1044,13 @@ async function main() {
         JSON.stringify({ week: todayISO, pageResults, modelCardResults, spotAuditFindings, courseResult, trackerPRs, fatalError }, null, 2),
         'utf8'
       );
-      // Update models.html and tracker.html badges to today every monthly run.
+      // Update the models.html badge. tracker.html's date is left to generate-tracker.js.
       const badgeUpdated = await updateModelsBadge(todayISO);
-      const trackerBadgeUpdated = await updateTrackerBadge(todayISO);
       const coursesBadgeUpdated = courseResult?.clean ? await updateCoursesBadge(todayISO) : false;
       try {
         const relReportDir = path.relative(REPO_ROOT, reportDir);
         git('add', relReportDir);
         if (badgeUpdated) git('add', 'models.html');
-        if (trackerBadgeUpdated) git('add', 'tracker.html');
         if (coursesBadgeUpdated) git('add', 'ai-courses.html');
         const draftsStatus = git('status', '--porcelain');
         if (draftsStatus) {

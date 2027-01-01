@@ -533,9 +533,8 @@ findings array with verdict "pass" is the expected result for clean content.`;
   const label = `fact-check: ${entry.filename}`;
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-8', // same convention as generate-tracker.js — re-check against
-                                // docs.claude.com if this errors model-not-found after a while
-      max_tokens: 4000,
+      model: 'claude-opus-5-6',
+      max_tokens: 16000,
       system,
       messages: [{ role: 'user', content: user }],
       tools: [{ type: 'web_search_20250305', name: 'web_search' }]
@@ -633,8 +632,8 @@ Requirements:
   const label = `repair: ${entry.filename}`;
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-8', // same convention as the fact-check pass
-      max_tokens: 8000,
+      model: 'claude-opus-5-6',
+      max_tokens: 16000,
       system,
       messages: [{ role: 'user', content: user }],
       tools: [{ type: 'web_search_20250305', name: 'web_search' }]

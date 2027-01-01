@@ -21,7 +21,16 @@ name: Monthly Tracker Refresh + Full-Site Review
 on:
   schedule:
     - cron: '0 9 1 * *' # 9am UTC on the 1st of each month
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      tracker_only:
+        description: "'true' = skip the full-site review and just refresh the tracker pages"
+        required: false
+        default: ''
+      tracker_model:
+        description: 'Optional one-off model for the tracker refresh'
+        required: false
+        default: ''
 
 jobs:
   monthly-review-and-tracker:
@@ -53,6 +62,7 @@ jobs:
       # validate-and-publish.js). continue-on-error so a review failure never
       # blocks the tracker refresh below; the review sends its own report email.
       - name: Run monthly full-site review (models.html + static pages)
+        if: ${{ github.event.inputs.tracker_only != 'true' }}
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -62,8 +72,13 @@ jobs:
         run: node scripts/fortnightly-review.js
         working-directory: ./llms101-automation
 
+      # continue-on-error so a failure here still lets the Other Trackers
+      # refresh run and reach a PR; the last step fails the job afterwards.
       - name: Generate refreshed tracker.html (web_search-enabled)
+        id: tracker
+        continue-on-error: true
         env:
+          MODEL_TRACKER: ${{ github.event.inputs.tracker_model }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/generate-tracker.js
         working-directory: ./llms101-automation
@@ -78,13 +93,9 @@ jobs:
         run: node scripts/refresh-other-trackers.js
         working-directory: ./llms101-automation
 
-      # Only reached if generate-tracker.js succeeded — any validation
-      # failure, JSON parse failure, or max_tokens truncation throws and
-      # exits non-zero, which fails this whole job before any commit
-      # happens. That's deliberate: matches generate-indices.js's existing
-      # "fail loudly, don't write bad content" pattern. The branch is cut
-      # from main AFTER the review step pushed its corrections, so the PR
-      # diff is only tracker.html + the tracker's own changelog entry.
+      # generate-tracker.js writes tracker.html only after validation passes, so
+      # after a failed refresh this PR holds just the Other Trackers update. The
+      # branch is cut from main AFTER the review step pushed its corrections.
       - name: Create branch, commit, and open PR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -94,7 +105,7 @@ jobs:
           git add tracker.html other-trackers.html content/changelog.json
 
           if git diff --staged --quiet; then
-            echo "tracker.html is unchanged after generation — nothing to PR this month."
+            echo "No tracker changes this run — nothing to PR."
             exit 0
           fi
 
@@ -116,9 +127,15 @@ jobs:
       # throw) only exists on this ephemeral runner — upload it so it's not
       # lost the moment the job ends.
       - name: Upload error details if generation failed
-        if: failure()
+        if: steps.tracker.outcome == 'failure'
         uses: actions/upload-artifact@v4
         with:
           name: tracker-generation-error
           path: llms101-automation/drafts/errors/tracker-error-*.txt
           if-no-files-found: ignore
+
+      - name: Fail the run if the tracker refresh failed
+        if: steps.tracker.outcome == 'failure'
+        run: |
+          echo "::error::Tracker refresh failed — tracker.html was not updated."
+          exit 1

@@ -259,8 +259,8 @@ the topic; the article is the required part):
 
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-8',
-      max_tokens: 4000,
+      model: 'claude-sonnet-5-6',
+      max_tokens: 16000,
       system,
       messages: [{ role: 'user', content: user }],
       tools: [{ type: 'web_search_20250305', name: 'web_search' }]
@@ -309,8 +309,8 @@ Proposed node:
 Return ONLY JSON: {"mechanic": true|false, "reason": "one sentence"}`;
   const message = await callWithRetry(
     () => client.messages.create({
-      model: 'claude-opus-4-8',
-      max_tokens: 300,
+      model: 'claude-sonnet-5-6',
+      max_tokens: 4000,
       messages: [{ role: 'user', content: prompt }]
     }),
     'node-eligibility',

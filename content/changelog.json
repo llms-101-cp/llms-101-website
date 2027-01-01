@@ -1,5 +1,15 @@
 [
   {
+    "date": "2027-01-02",
+    "items": [
+      {
+        "area": "Tracker",
+        "text": "Corrected the date on the Model Tracker: its figures were last refreshed on 1 November 2026, not 1 January.",
+        "url": "/tracker"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "items": [
       {

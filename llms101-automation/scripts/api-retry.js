@@ -19,6 +19,19 @@ const TRANSIENT_STATUSES = new Set([429, 500, 502, 503, 529]);
 const BASE_DELAYS_MS = [30_000, 90_000, 270_000]; // per-attempt wait, before jitter
 const MAX_ATTEMPTS = 3;
 
+// Per-call token and estimated cost logging ($ per million input/output tokens,
+// plus $10 per 1,000 web searches). Update PRICES when a model changes.
+const PRICES = { 'claude-opus-5-6': [4, 20], 'claude-sonnet-5-6': [2, 10] };
+function logUsage(msg, label, log) {
+  const u = msg?.usage;
+  if (!u) return;
+  const [pin, pout] = PRICES[msg.model] ?? [NaN, NaN];
+  const input = u.input_tokens + (u.cache_creation_input_tokens ?? 0) + (u.cache_read_input_tokens ?? 0);
+  const searches = u.server_tool_use?.web_search_requests ?? 0;
+  const cost = (input * pin + u.output_tokens * pout) / 1e6 + searches * 0.01;
+  log(`USAGE ${JSON.stringify({ model: msg.model, label, input, output: u.output_tokens, searches, stop: msg.stop_reason, cost: +cost.toFixed(4) })}`);
+}
+
 export function sleep(ms) {
   return new Promise(r => setTimeout(r, ms));
 }
@@ -32,7 +45,9 @@ export function sleep(ms) {
 export async function callWithRetry(fn, label, { log = console.log } = {}) {
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
     try {
-      return await fn();
+      const result = await fn();
+      logUsage(result, label, log);
+      return result;
     } catch (err) {
       const status = err.status ?? err.statusCode ?? null;
       const isTransient = status === null || TRANSIENT_STATUSES.has(status);

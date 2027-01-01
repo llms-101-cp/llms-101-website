@@ -70,7 +70,7 @@ Return ONLY JSON, no markdown fences, one entry per course:
   let message;
   for (let i = 0; i <= MAX_CONTINUATIONS; i++) {
     message = await callWithRetry(
-      () => client.messages.create({ model: 'claude-opus-4-8', max_tokens: 16000, system, messages, tools: [WEB_SEARCH_TOOL] }),
+      () => client.messages.create({ model: 'claude-opus-5-6', max_tokens: 16000, system, messages, tools: [WEB_SEARCH_TOOL] }),
       'course check',
       { log }
     );

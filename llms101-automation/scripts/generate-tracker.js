@@ -20,6 +20,7 @@ import { fileURLToPath } from 'url';
 import Anthropic from '@anthropic-ai/sdk';
 import { buildModelTrackerPrompt, validateTrackerRows, TRACKER_ROW_COUNT } from '../prompts/track2-trends.js';
 import { appendToChangelog } from './changelog-append.js';
+import { callWithRetry } from './api-retry.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, '..', '..'); // repo root (this file lives in llms101-automation/scripts/)
@@ -174,18 +175,17 @@ async function generateTrackerRows(previousRowsSummary) {
   const prompt = buildModelTrackerPrompt(previousRowsSummary);
   log('Calling Anthropic API with web_search enabled...');
 
-  const message = await client.messages.create({
-    model: 'claude-opus-5-5', // updated 2026-10-03; re-check against docs.anthropic.com
-                              // if this errors with model-not-found
+  const message = await callWithRetry(() => client.messages.create({
+    model: process.env.MODEL_TRACKER || 'claude-opus-5-6',
     // Raised to 12000 on 2026-10-03 when tracker expanded from 12 to 20 rows.
     // 8000 was comfortable for 12 rows; 20 rows ≈ 67% more JSON output so
     // headroom increased proportionally. Higher ceiling only affects truncating
     // runs, never a clean one.
-    max_tokens: 12000,
+    max_tokens: 20000,
     system: prompt.system,
     messages: [{ role: 'user', content: prompt.user }],
     tools: [{ type: 'web_search_20250305', name: 'web_search' }]
-  });
+  }), 'tracker', { log });
 
   if (message.stop_reason === 'max_tokens') {
     throw new Error('Generation hit max_tokens — likely truncated. Not safe to parse.');
