@@ -1,7 +1,10 @@
 # LLMs101.com — Architecture Reference
 
 **Read this file FIRST before making any changes to content systems.**
-**Last verified: 2026-12-30 — Code-level node eligibility gate (`gateNode`) added to
+**Last verified: 2027-01-02 — AI Courses page and its monthly check; weekly
+writing moved to Sonnet 5.6 and all checks to Opus 5.6; tracker date fix;
+Tidelines added to Other Trackers. Model names, costs and workflow notes updated.
+Previously: 2026-12-30 — Code-level node eligibility gate (`gateNode`) added to
 plan-week.js; ai-notetakers removed.
 Previously: 2026-12-08 — Node eligibility rule added to self-planner prompt;
 realtime-deepfake-calls and ai-toys-kids removed from Architecture/Prompting branches.
@@ -645,7 +648,7 @@ llms101-automation/
      during a `--plan-only` dry run). Reorder or edit the backlog freely;
      order is priority.
   3. **Self-plan** — only when queue AND backlog are both empty. One
-     `web_search`-enabled Anthropic call (claude-opus-4-8) with live
+     `web_search`-enabled Anthropic call (claude-sonnet-5-6) with live
      coverage context (existing TREE ids, article index, standalone
      slugs, recent completed weeks) proposes a topic that matters to a
      non-technical audience and doesn't near-duplicate existing coverage.
@@ -709,7 +712,7 @@ goes in the report email:
    schema (`label, sub, tag, theme, hasChildren, title, body, examples,
    sources`) plus JSON parse. Pages validate `{title, body}`.
 2. **Fact-check pass.** One `web_search`-enabled API call per item
-   (claude-opus-4-8, same convention as generate-tracker.js) acting as a
+   (claude-opus-5-6, same convention as generate-tracker.js) acting as a
    critic: current model names/versions, dates, quantitative claims, and
    "as of" statements (house rule: explicit dates required — bare "as of
    writing" is a blocking finding). Structured pass/fail + findings;
@@ -720,7 +723,7 @@ goes in the report email:
    terminal outcome meant the site got no update that week, so hold is
    demoted from expected outcome to alarm bell).** Pipeline shape is now
    `validate → publish | repair → re-validate → publish | hold`. On a
-   fact-check FAIL, the item is regenerated ONCE (claude-opus-4-8 with
+   fact-check FAIL, the item is regenerated ONCE (claude-opus-5-6 with
    `web_search`), passing the blocking findings in as **pointers to what
    to re-research, never as replacement facts**. The operating principle:
    **the critic's verdicts are reliable; its specific "current state"
@@ -912,7 +915,8 @@ practice.
   a publishing-automation upgrade. (Since 2026-07-04, `generate.js` and
   `validate-and-publish.js` use `web_search` too — the tracker's pattern
   became the pipeline-wide standard.) If this script's API calls ever start
-  failing with a model-not-found error, check whether `claude-opus-4-8` has
+  failing with a model-not-found error, check whether the model named there (see
+  "Models used") has
   been superseded (Anthropic ships new Opus versions roughly every 6-10
   weeks) and update the model string in `generateTrackerRows()`.
 - **GOTCHA — workflow-file push race (2026-07-22).** Don't merge a PR that
@@ -982,7 +986,8 @@ without checking its terms first.**
 
 **Refresh cadence:** monthly, inside `monthly-tracker-refresh.yml` (added
 2026-12-30). A `continue-on-error` step runs `refresh-other-trackers.js` after
-the tracker generates, and the PR step stages `other-trackers.html` alongside
+the tracker step, even if that step failed (changed 2027-01-02: the PR then
+holds only this table, and the run is marked failed at the end), and the PR step stages `other-trackers.html` alongside
 `tracker.html`, so the same human merge covers both. If Epoch is down or the CSV
 format changes, the step fails quietly, the file is untouched, and the PR simply
 carries last month's table (check the step's log if the "Retrieved" date on the
@@ -1180,16 +1185,21 @@ its `--force` flag) is **retired** — two fixed calendar-day crons (1st + 15th)
 are simpler and less bug-prone than parity math. `firstOfMonthISO()` replaced
 `isScheduledWeek()`.
 
-**Expected monthly API spend under the hybrid structure** (Opus 4.8 $5/$25
-per 1M tok; web search $10/1k): full review monthly ≈ $8–16; light spot-check
-≈ $1–2; weekly content pipeline (unchanged) ≈ $8–12; tracker generation
-(unchanged, now same run) ≈ $1–2 → **~$18–32/mo total on the shared key**,
-down from ~$27–49/mo when the full review ran fortnightly. The review portion
-roughly halves with zero coverage loss — the same checks run, just monthly +
-a cheap mid-month nudge. Weekly content and the tracker were deliberately left
-weekly/monthly (Craig's call 2026-07-22): dropping weekly→fortnightly would
-save ~$4–6/mo more but halve content output, an editorial decision to make
-separately.
+**Monthly API spend (updated 2027-01-02).** Credit history 7 June 2026 to
+1 January 2027 averaged about **$35/month**, including re-runs and testing.
+Measured or estimated per job:
+
+| Job | Per month | Basis |
+|---|---|---|
+| Weekly content (Sonnet 5.6 writes, Opus 5.6 checks) | ~$5-9 | Same-draft test, 4-5 runs; more if repairs are needed |
+| Full-site review | ~$8 or more | $8.12 measured on Sonnet 5.6; Opus 5.6 not yet measured |
+| Tracker refresh | ~$3-6 | $2.86 measured on Sonnet 5.6; Opus 5.6 not yet measured |
+| Mid-month spot check | under $1 | $0.34 measured on Sonnet 5.6 |
+
+Check the `USAGE` lines in run logs for real figures, and replace the unmeasured
+rows after the 2027-02-01 run. Opus 5.6 is $4/$20 and Sonnet 5.6 $2/$10 per
+million tokens; web search $10 per 1,000. The weekly/monthly cadence is Craig's
+2026-07-22 call.
 
 
 **Known rough edge, not blocking:** the corrected `resources.json` lost
@@ -1213,8 +1223,10 @@ dynamic-rendering files and again (as `formatOrdinalDate`) in
 `generate-tracker.js` — same manual-sync-across-files convention already
 used for `REQUIRED_ARTICLE_FIELDS`, since these are inline `<script>`
 blocks and a standalone Node script with no shared module system between
-them. `generate-tracker.js`'s `applyTrackerUpdate()` now also rewrites
-tracker.html's `.updated-badge` on every monthly run (previously a static
+them. `generate-tracker.js`'s `applyTrackerUpdate()` rewrites
+tracker.html's `.updated-badge` on every successful refresh, and nothing else
+does (the monthly review stopped bumping it 2027-01-02, after it showed a date
+for a refresh that had failed). It runs on every monthly run (previously a static
 string this script never touched, despite refreshing the tracker's row
 content every month) — `models.html`'s badge stays a manual edit, updated
 whenever a card is actually pasted in, consistent with models.html staying
